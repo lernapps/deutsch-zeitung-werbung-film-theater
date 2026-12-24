@@ -111,7 +111,7 @@ kommt sonst nicht mehr zum Schwimmen.
 
 - Aufgabe: Ordne die Sätze wie in einer Nachricht: das Wichtigste zuerst, die Einzelheiten danach.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Sportverein hat am Samstag sein Sommerfest gefeiert, 300 Gäste kamen auf den Platz hinter der Turnhalle., 2. Höhepunkt war ein Staffellauf, bei dem vier Jugendmannschaften antraten., 3. Für den Kuchenstand hatten Eltern 20 Bleche gebacken., 4. Die Plakate zum Fest hingen seit Anfang Juni an den Bushaltestellen.
+- Lösung: 1. Der Sportverein feierte am Samstag sein Fest mit 300 Gästen., 2. Höhepunkt war ein Staffellauf mit vier Jugendteams., 3. Eltern hatten 20 Bleche Kuchen gebacken., 4. Die Plakate hingen seit Anfang Juni aus.
 - Erklärung: Zuerst Wer, was, wann, wo. Danach, was am meisten zählt, und zuletzt Nebensachen wie die Plakate.
 - Link: [../?via=tutor#wichtigstes-zuerst](../?via=tutor#wichtigstes-zuerst)
 

@@ -68,10 +68,10 @@ Der zweite Regler: links informiert ein Satz (was es ist, was es kostet), rechts
 ### Ein Spot im Drehbuch
 
 Ein kurzes Drehbuch:
-- Szene | Bild | Ton
-- 1 | Regen, eine Pfütze, ein gelber Stiefel springt hinein. | Lautes Platschen.
-- 2 | Nahaufnahme: trockene Socke. | Kind: „Immer noch trocken!“
-- 3 | Der Stiefel im Laden, Preisschild 25 Euro. | Sprecherin: „Pfützenhopser. Jetzt im Laden.“
+- Szene und Bild | Ton
+- 1: Regen, ein gelber Stiefel springt in eine Pfütze. | Lautes Platschen.
+- 2: Nah: eine trockene Socke. | Kind: „Immer noch trocken!“
+- 3: Der Stiefel im Laden, Preis 25 Euro. | Sprecherin: „Jetzt im Laden.“
 
 - Aufgabe `spot` (unten)
 
@@ -79,7 +79,7 @@ Ein kurzes Drehbuch:
 
 - Aufgabe: Ein Spot für die Rollrakete. Ordne, was er nacheinander erreichen will (AIDA).
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Ein Kind saust an der Kamera vorbei, es knallt ein Trommelschlag., 2. Man sieht die zwei Bremsen aus der Nähe., 3. Das Kind lacht mit Freunden: „So will ich auch fahren!“, 4. Unten steht: „Jetzt im Laden holen.“
+- Lösung: 1. Trommelschlag, ein Kind saust vorbei., 2. Nah: die zwei Bremsen., 3. Freunde lachen: „Will ich auch!“, 4. Schrift: „Jetzt im Laden.“
 - Erklärung: Erst hinschauen (Aufmerksamkeit), dann mehr wissen wollen (Interesse), dann haben wollen (Wunsch), dann etwas tun (Handlung).
 - Link: [../?via=tutor#aida-schritte](../?via=tutor#aida-schritte)
 

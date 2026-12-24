@@ -54,12 +54,12 @@ Interaktiv: Die Kamera zum Ausprobieren zeigt fünf Perspektiven: Vogelperspekti
 - **Kameraperspektive**: Die Höhe, aus der die Kamera auf das Gezeigte blickt.
 
 Fünf Perspektiven:
-- Perspektive | Blick | Kann wirken
-- Vogelperspektive | senkrecht von oben | verloren, klein
-- Aufsicht | schräg von oben | unterlegen
-- Normalsicht | auf Augenhöhe | nüchtern, gleich auf gleich
-- Untersicht | schräg von unten | groß, mächtig
-- Froschperspektive | vom Boden aus | riesig, bedrohlich
+- Perspektive | Blick, kann wirken
+- Vogelperspektive | senkrecht von oben: verloren, klein
+- Aufsicht | schräg von oben: unterlegen
+- Normalsicht | auf Augenhöhe: nüchtern, gleich auf gleich
+- Untersicht | schräg von unten: groß, mächtig
+- Froschperspektive | vom Boden aus: riesig, bedrohlich
 
 - Aufgabe `kein-gesetz` (unten)
 
