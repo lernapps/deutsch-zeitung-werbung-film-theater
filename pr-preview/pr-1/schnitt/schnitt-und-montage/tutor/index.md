@@ -73,8 +73,8 @@ Ein Film besteht aus vielen Einstellungen. Der **Schnitt** entscheidet, was du d
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ ein Schnitt – Beim Schnitt wechselt das Bild auf einmal.
-  - ✓ eine Überblendung – Die Bilder gehen ineinander über.
   - ✗ eine Parallelmontage – Parallelmontage zeigt zwei Handlungen abwechselnd, nicht übereinander.
+  - ✓ eine Überblendung – Die Bilder gehen ineinander über.
 - Lösung: eine Überblendung
 - Erklärung: Bei der Überblendung sind für einen Moment zwei Bilder sichtbar.
 - Link: [../?via=tutor#ueberblendung-schnitt](../?via=tutor#ueberblendung-schnitt)

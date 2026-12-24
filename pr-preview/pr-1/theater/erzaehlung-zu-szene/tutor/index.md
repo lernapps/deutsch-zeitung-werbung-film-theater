@@ -139,9 +139,9 @@ Drama und Erzählung vergleichen und eine Erzählstelle zur Szene umschreiben.
 - Aufgabe: In der Erzählung steht „Lina hatte Angst“. Wie kann ein Drama das zeigen, ohne eine Erzählstimme?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Lina sagt leise, was sie fürchtet, oder eine Regieanweisung zeigt ihr Zögern. – Rede oder Handlung machen die Angst sichtbar.
   - ✗ Man schreibt „Lina hatte Angst“ als Figurenrede hinter ihren Namen. – So redet niemand über sich. Das wäre ein Erzählersatz als Rede.
   - ✗ Man lässt es weg, ein Drama kennt keine Gefühle. – Dramen zeigen Gefühle durch Rede und Handeln.
+  - ✓ Lina sagt leise, was sie fürchtet, oder eine Regieanweisung zeigt ihr Zögern. – Rede oder Handlung machen die Angst sichtbar.
 - Lösung: Lina sagt leise, was sie fürchtet, oder eine Regieanweisung zeigt ihr Zögern.
 - Erklärung: Was die Erzählstimme sagt, muss eine Figur sagen oder man muss es sehen.
 - Link: [../?via=tutor#angst](../?via=tutor#angst)

@@ -68,8 +68,8 @@ Vergleiche Jonna im Buch mit Jonna im Film. Sortiere zuerst beide Karten, dann s
 - Aufgabe: Welches Urteil über die Änderung „Jonna liest die Briefe allein statt mit ihrem Bruder“ ist begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Film ist doof, weil er nicht wie das Buch ist. – Das sagt nur, dass er anders ist, nicht was das bewirkt.
   - ✓ Jonna wirkt dadurch selbstständiger, aber die Versöhnung mit dem Bruder fällt weg. – Änderung und Wirkung stehen beide da, auch ein Verlust.
+  - ✗ Der Film ist doof, weil er nicht wie das Buch ist. – Das sagt nur, dass er anders ist, nicht was das bewirkt.
   - ✗ Der Film ist besser, weil er neuer ist. – Neu ist kein Grund für gut.
 - Lösung: Jonna wirkt dadurch selbstständiger, aber die Versöhnung mit dem Bruder fällt weg.
 - Erklärung: Ein begründetes Urteil verbindet die Änderung mit ihrer Wirkung.

@@ -83,9 +83,9 @@ Sprachliche Mittel in der Werbung:
 - Aufgabe: In der Anzeige steht „Mit 30 % Birnensaft, 0,5 Liter, 1,20 Euro“. Was tun diese Angaben?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie informieren, denn man kann sie nachprüfen. – Saftanteil, Menge und Preis kann man messen oder nachschauen.
   - ✗ Sie beeinflussen, weil alles in einer Anzeige Werbung ist. – Auch in Anzeigen stehen nachprüfbare Angaben. Frag bei jedem Satz neu.
   - ✗ Sie sind der Slogan der Marke. – Ein Slogan ist ein einprägsamer Spruch. Hier steht eine Liste von Angaben.
+  - ✓ Sie informieren, denn man kann sie nachprüfen. – Saftanteil, Menge und Preis kann man messen oder nachschauen.
 - Lösung: Sie informieren, denn man kann sie nachprüfen.
 - Erklärung: Eine Anzeige mischt Angaben und Werbewirkung. Beides kannst du trennen.
 - Link: [../?via=tutor#angabe-oder-wirkung](../?via=tutor#angabe-oder-wirkung)

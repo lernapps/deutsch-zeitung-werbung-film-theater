@@ -82,8 +82,8 @@ Fünf Perspektiven:
 - Aufgabe: Eine Figur ist in Untersicht gefilmt. Was kann man sicher sagen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie ist im Film der Bösewicht. – Untersicht allein sagt nicht, wer gut oder böse ist.
   - ✓ Die Kamera schaut von unten; sie kann dadurch groß wirken. – Die Höhe sieht man. Die Wirkung hängt auch von Handlung, Ton und Schnitt ab.
+  - ✗ Sie ist im Film der Bösewicht. – Untersicht allein sagt nicht, wer gut oder böse ist.
   - ✗ Sie wirkt immer mächtig. – Sie kann mächtig wirken, muss es aber nicht. Ein Kind, das auf der Leiter steht, kann auch komisch wirken.
 - Lösung: Die Kamera schaut von unten; sie kann dadurch groß wirken.
 - Erklärung: Perspektiven legen Wirkungen nahe, sie bestimmen sie nicht allein.

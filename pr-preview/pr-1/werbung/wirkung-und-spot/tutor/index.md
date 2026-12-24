@@ -88,8 +88,8 @@ Ein kurzes Drehbuch:
 - Aufgabe: Der Spot zeigt Kinder, die mit dem Roller zur Schule fahren, und am Ende sagt eine Mutter: „Zwei Bremsen, damit du sicher bist.“ Wen soll er vor allem ansprechen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nur Kinder, weil man Kinder sieht. – Kinder sind im Bild, aber der letzte Satz richtet sich an jemanden, der auf Sicherheit achtet.
   - ✓ Kinder, die es cool finden, und Eltern, die bezahlen und auf Sicherheit achten. – Bild für die Kinder, Satz zur Sicherheit für die Eltern.
+  - ✗ Nur Kinder, weil man Kinder sieht. – Kinder sind im Bild, aber der letzte Satz richtet sich an jemanden, der auf Sicherheit achtet.
   - ✗ Erwachsene, die selbst Roller fahren. – Es geht um Kinder auf dem Schulweg.
 - Lösung: Kinder, die es cool finden, und Eltern, die bezahlen und auf Sicherheit achten.
 - Erklärung: Eine Werbung kann mehrere Zielgruppen ansprechen: wer benutzt und wer bezahlt.

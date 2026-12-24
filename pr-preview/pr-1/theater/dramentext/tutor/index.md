@@ -184,8 +184,8 @@ Friedrich Schiller hat 1804 das Drama „Wilhelm Tell“ geschrieben. Tell musst
 - Aufgabe: Warum ist das ein Monolog?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil Tell allein ist und seine Gedanken ausspricht. – Niemand antwortet. So erfahren die Zuschauer, was er plant.
   - ✗ Weil Tell mit dem Landvogt redet. – Gessler ist noch nicht da.
+  - ✓ Weil Tell allein ist und seine Gedanken ausspricht. – Niemand antwortet. So erfahren die Zuschauer, was er plant.
   - ✗ Weil eine Erzählstimme berichtet, was Tell denkt. – In einem Drama erzählt keine Stimme. Tell spricht selbst.
 - Lösung: Weil Tell allein ist und seine Gedanken ausspricht.
 - Erklärung: Im Monolog spricht eine Figur allein. So zeigt das Drama Gedanken.

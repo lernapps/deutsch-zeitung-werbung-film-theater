@@ -98,8 +98,8 @@ Drei Texte zum selben Ereignis. Die Nachricht steht bei „informieren“, der K
 - Aufgabe: „Die Sonne steigt, die Körbe füllen sich.“ Lena sagt: „So lebendig geschrieben, das ist ein Kommentar.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja, weil lebendige Sprache immer eine Meinung zeigt. – Lebendig schreiben heißt noch nicht urteilen.
   - ✓ Nein, der Satz beschreibt, was zu sehen ist, und urteilt nicht. – Der Satz zeigt ein Bild, aber keine Meinung darüber.
+  - ✗ Ja, weil lebendige Sprache immer eine Meinung zeigt. – Lebendig schreiben heißt noch nicht urteilen.
   - ✗ Ja, weil ein Text im Präsens immer ein Kommentar ist. – Präsens ist in Reportagen häufig. Es sagt nichts über eine Meinung.
 - Lösung: Nein, der Satz beschreibt, was zu sehen ist, und urteilt nicht.
 - Erklärung: Die Reportage ist anschaulich, aber kein Kommentar: Sie urteilt nicht.

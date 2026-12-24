@@ -137,9 +137,9 @@ Bild: Storyboard mit vier Feldern: 1 Halbtotale, eine Figur vor einer Tür. 2 Gr
 - Aufgabe: Gerade lief laute Musik. Plötzlich ist es still, und die Figur öffnet langsam eine Tür. Was kann die Stille bewirken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie kann Spannung erzeugen, weil man auf das nächste Geräusch wartet. – Die Stille lenkt die Aufmerksamkeit auf das, was gleich kommt.
   - ✗ Sie zeigt, dass der Ton kaputt ist. – In einem Film ist Stille meist gewollt.
   - ✗ Sie sagt, dass die Figur taub ist. – Davon sagt das Bild nichts.
+  - ✓ Sie kann Spannung erzeugen, weil man auf das nächste Geräusch wartet. – Die Stille lenkt die Aufmerksamkeit auf das, was gleich kommt.
 - Lösung: Sie kann Spannung erzeugen, weil man auf das nächste Geräusch wartet.
 - Erklärung: Auch Stille gehört zum Ton und kann Spannung machen.
 - Link: [../?via=tutor#stille-wirkung](../?via=tutor#stille-wirkung)

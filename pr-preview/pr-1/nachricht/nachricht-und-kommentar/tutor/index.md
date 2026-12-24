@@ -100,8 +100,8 @@ kommt sonst nicht mehr zum Schwimmen.
 - Aufgabe: Welcher Satz steht am besten am Anfang einer Nachricht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Viele Eltern waren am Ende sehr überrascht. – Wer, was, wann? Das erfährst du nicht.
   - ✓ Am Dienstag hat der Stadtrat in der Sitzung den neuen Radweg beschlossen. – Wer (der Stadtrat), was (Radweg beschlossen), wann (am Dienstag), wo (in der Sitzung).
+  - ✗ Viele Eltern waren am Ende sehr überrascht. – Wer, was, wann? Das erfährst du nicht.
   - ✗ Der Radweg war ein langes Thema mit vielen Gesprächen. – Das ist Hintergrund. Er kommt später, wenn überhaupt.
 - Lösung: Am Dienstag hat der Stadtrat in der Sitzung den neuen Radweg beschlossen.
 - Erklärung: Die Nachricht beginnt mit dem Wichtigsten und beantwortet die W-Fragen.

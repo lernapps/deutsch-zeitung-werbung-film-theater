@@ -112,8 +112,8 @@ Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu we
 - Aufgabe: Die Redaktion braucht einen Satz für eine Nachricht. Welcher passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Stadtrat hat endlich den Radweg beschlossen. – „Endlich“ sagt, dass jemand schon lange darauf gewartet hat. Das ist eine Meinung.
   - ✓ Der Stadtrat hat am Dienstag den Radweg beschlossen. – Jeder, der bei der Sitzung war, würde diesen Satz genauso sagen.
+  - ✗ Der Stadtrat hat endlich den Radweg beschlossen. – „Endlich“ sagt, dass jemand schon lange darauf gewartet hat. Das ist eine Meinung.
   - ✗ Der Stadtrat hat den tollen Radweg beschlossen. – „Tollen“ sagt, wie jemand den Radweg findet.
 - Lösung: Der Stadtrat hat am Dienstag den Radweg beschlossen.
 - Erklärung: Eine Nachricht informiert. Sie sagt, was geschehen ist, und überlässt das Urteil den Lesenden.

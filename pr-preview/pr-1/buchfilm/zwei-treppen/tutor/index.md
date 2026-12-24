@@ -108,8 +108,8 @@ So vergleichst du Ereignis für Ereignis:
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein hinzugefügtes Ereignis, denn die Hände stehen nicht im Buch. – Die Angst steht im Buch. Der Film zeigt sie nur.
-  - ✓ Dasselbe, gezeigt statt erzählt. – Der Film übersetzt Gefühle oft in sichtbare Zeichen.
   - ✗ Ein weggelassenes Gefühl, weil niemand „Angst“ sagt. – Das Gefühl ist da, nur ohne das Wort.
+  - ✓ Dasselbe, gezeigt statt erzählt. – Der Film übersetzt Gefühle oft in sichtbare Zeichen.
 - Lösung: Dasselbe, gezeigt statt erzählt.
 - Erklärung: Ein Film zeigt Gedanken oft mit Gesicht, Gesten, Musik oder Stimme aus dem Off.
 - Link: [../?via=tutor#gezeigt](../?via=tutor#gezeigt)

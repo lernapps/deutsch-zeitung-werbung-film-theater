@@ -146,9 +146,9 @@ Wie unterscheiden sich gedruckte und Online-Zeitung?:
 - Aufgabe: In einem Online-Artikel steht plötzlich eine neue Zahl. Unten: „aktualisiert um 14 Uhr“. Was bedeutet das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Zeitung hat den Text nachträglich geändert und sagt es. – Online kann man ändern. Ein Hinweis macht es sichtbar.
   - ✗ Die gedruckte Ausgabe wurde heute neu gedruckt. – Gedrucktes ändert sich nicht mehr.
   - ✗ Jemand hat den Text heimlich umgeschrieben, ohne dass man es merkt. – Der Hinweis „aktualisiert“ macht die Änderung gerade sichtbar.
+  - ✓ Die Zeitung hat den Text nachträglich geändert und sagt es. – Online kann man ändern. Ein Hinweis macht es sichtbar.
 - Lösung: Die Zeitung hat den Text nachträglich geändert und sagt es.
 - Erklärung: Online-Texte können nachträglich geändert werden. Seriöse Redaktionen weisen darauf hin.
 - Link: [../?via=tutor#fehler-online](../?via=tutor#fehler-online)

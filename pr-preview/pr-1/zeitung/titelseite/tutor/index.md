@@ -75,8 +75,8 @@ Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein Lehrer hat sich eine neue Kaffeetasse gekauft. – Das betrifft fast niemanden an der Schule.
-  - ✓ Ab Montag fällt der Nachmittagsunterricht wegen der Heizung aus. – Es ist neu und betrifft viele, und sie müssen jetzt handeln.
   - ✗ Vor drei Jahren wurde der Fahrradkeller gestrichen. – Das ist alt. Eine Titelseite zeigt, was jetzt wichtig ist.
+  - ✓ Ab Montag fällt der Nachmittagsunterricht wegen der Heizung aus. – Es ist neu und betrifft viele, und sie müssen jetzt handeln.
 - Lösung: Ab Montag fällt der Nachmittagsunterricht wegen der Heizung aus.
 - Erklärung: Ein Aufmacher ist neu und betrifft viele.
 - Link: [../?via=tutor#aufmacher](../?via=tutor#aufmacher)
@@ -86,8 +86,8 @@ Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind 
 - Aufgabe: Über der Schlagzeile „Wasser für alle“ steht „Neuer Trinkbrunnen auf dem Hof“. Wozu dient diese Zeile?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie ist die Bildunterschrift und erklärt das Foto. – Eine Bildunterschrift steht unter dem Foto.
   - ✓ Sie sagt als Dachzeile, worum es bei der Schlagzeile geht. – Die Schlagzeile weckt Neugier, die Dachzeile ordnet ein.
+  - ✗ Sie ist die Bildunterschrift und erklärt das Foto. – Eine Bildunterschrift steht unter dem Foto.
   - ✗ Sie ist der Vorspann und fasst den ganzen Text zusammen. – Der Vorspann steht unter den Überschriften und ist länger.
 - Lösung: Sie sagt als Dachzeile, worum es bei der Schlagzeile geht.
 - Erklärung: Dachzeile, Schlagzeile und Unterzeile gehören zusammen.
