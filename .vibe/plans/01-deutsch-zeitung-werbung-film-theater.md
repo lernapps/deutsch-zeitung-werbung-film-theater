@@ -29,6 +29,7 @@ Kinder erkennen, wie Zeitung, Werbung, Film und Theater ihren Blick lenken: info
 - Alles Gezeigte ist erfunden und selbst gezeichnet (SVG). Kein Ton, kein Video, keine fremden Marken, Zeitungen, Filme, Personen.
 - Freigabe, Rechte und Stil entscheidet der Mensch, Fachliches und Didaktik der Orchestrator.
 - Commits gehen laufend auf `work` (Auftrag des Orchestrators, wegen Nutzungslimits; die Planregel „push nothing before Commit“ weicht dem).
+- `scope` je Seite und in `app.yaml`: ja, weil die App offene Aufgaben hat (structure.md).
 
 ## Notes
 
@@ -258,7 +259,7 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
 - [x] Load skill `lernapps-explainer`.
 - [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Komponente Regler kopieren und um Bauplan erweitern, Daten und Tests; Seite nachricht/informieren-oder-werten mit Regler, Markierübung, Pflichtfrage und offener Aufgabe (Musterseite).
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

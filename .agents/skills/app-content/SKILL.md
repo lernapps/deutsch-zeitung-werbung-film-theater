@@ -65,8 +65,26 @@ Quelle „eigene Zeichnung“; Alt-Text beschreibt, ohne die Lösung zu verraten
 
 ## Sources
 
-Fachbegriffe werden an öffentlichen Quellen geprüft (bpb, Vision Kino, Landesmedienzentren, Lehrpläne). Die Liste je
-Begriff folgt nach der Recherche und steht dann hier. Zitiert werden nur gemeinfreie Theatertexte.
+Je Begriff an diesen Seiten geprüft (gelesen 2026-12-24 von einem Rechercheagenten):
+
+- Film: kinofenster-Glossar (bpb/Vision Kino, https://www.kinofenster.de/lehrmaterial/glossar); LMZ Baden-Württemberg,
+  Reader Filmanalyse (https://www.lmz-bw.de/fileadmin/user_upload/Downloads/Handouts/reader-filmanalyse.pdf); GMK,
+  Einstellungsgrößen
+  (https://medien-und-vielfalt.gmk-net.de/wp-content/uploads/2019/05/MdV_2-2_Theorie-Einstellungsgr%C3%B6%C3%9Fen.pdf);
+  bpb, Kamera und Licht (https://www.bpb.de/lernen/filmbildung/56054/kamera-licht-das-objektive-auge/); bpb, Schnitt
+  und Montage (https://www.bpb.de/lernen/filmbildung/56103/schnitt-schneiden-und-montieren/).
+- Zeitung: journalistikon.de (Nachricht, Reportage, Aufmacher, Lead, Bildunterschrift, Ressort, Teaser, Zeitungskopf,
+  Überschrift); bpb, Artikel für die Schülerzeitung schreiben (Kommentar, Reportage). Dachzeile und Unterzeile: nur
+  Wikipedia (Notnagel).
+- Werbung: Glossar Werbung, Realschule Bayern (AIDA, Slogan, Zielgruppe; nennt AIDA „veraltet“); Medienkompetenz
+  Hessen, Werbeanzeige analysieren (AIDA). „Fließtext“ ist nur schwach belegt.
+- Drama: Klett-Arbeitsblatt S. 220 (Akt, Szene, Dialog, Monolog, Regieanweisung); planet-schule, literarische
+  Gattungen. Haupttext/Nebentext: Wikipedia und ein Verlagsblatt (schwach). Regieanweisung ist nur ein Teil des
+  Nebentexts.
+
+Entscheidungen aus den Abweichungen: Einstellungsgrößen „Amerikanisch“ ab etwa Hüfte/Oberschenkel; Halbnah und
+Amerikanisch nicht als trennscharfe Frage gegeneinander. „Spitzmarke“ kommt nicht vor. Wirkung immer als „kann wirken“.
+Zitiert werden nur gemeinfreie Theatertexte.
 
 ## Adding a chapter or round
 
