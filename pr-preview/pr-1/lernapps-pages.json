@@ -61,6 +61,20 @@
       "competencies": [
         "werbung-untersuchen"
       ]
+    },
+    {
+      "path": "kamera/einstellungsgroessen/",
+      "title": "Einstellungsgrößen",
+      "competencies": [
+        "einstellungsgroessen-und-perspektive"
+      ]
+    },
+    {
+      "path": "kamera/perspektive/",
+      "title": "Kameraperspektive",
+      "competencies": [
+        "einstellungsgroessen-und-perspektive"
+      ]
     }
   ]
 }

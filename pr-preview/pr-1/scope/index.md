@@ -6,7 +6,8 @@ findet. Signale sind wertende Adjektive, Wörter wie „endlich“, „leider“
 und Aufforderungen. Die Nachricht berichtet sachlich, der Kommentar sagt begründet die Meinung einer genannten Person,
 die Reportage macht ein wirkliches Ereignis miterlebbar. In Kapitel 2 geht es um die Titelseite (Aufmacher,
 Schlagzeile, Vorspann), die Ressorts und die Online-Zeitung. In Kapitel 3 geht es um Werbung: Teile einer Anzeige,
-sprachliche Mittel, informieren oder beeinflussen, Zielgruppe und Drehbuch.
+sprachliche Mittel, informieren oder beeinflussen, Zielgruppe und Drehbuch. In Kapitel 4 geht es um Kamera:
+Einstellungsgrößen von Weit bis Detail und fünf Perspektiven.
 
 ## Nachricht, Kommentar, Reportage
 
@@ -73,6 +74,19 @@ Werbung informiert und will beeinflussen: fühlen, wollen oder kaufen. Ein altes
 (Aufmerksamkeit, Interesse, Wunsch, Handlung); es beschreibt, was Werbende erreichen wollen, und sagt nicht, wie
 Menschen wirklich entscheiden. Die Zielgruppe sind die Menschen, die die Werbung ansprechen soll. Ein Drehbuch für
 einen Spot sagt Szene für Szene, was man sieht und hört.
+
+## Die Kamera im Film
+
+### Einstellungsgrößen
+
+Die Einstellungsgröße sagt, wie viel von Figur und Umgebung zu sehen ist: Weit, Totale, Halbtotale, Amerikanisch,
+Halbnah, Nah, Groß, Detail. Die Grenzen sind nicht scharf, besonders zwischen Amerikanisch und Halbnah. Eine Wirkung
+kann entstehen, hängt aber auch von Handlung, Ton und Schnitt ab.
+
+### Kameraperspektive
+
+Die Perspektive sagt, aus welcher Höhe die Kamera auf eine Figur schaut: Vogelperspektive, Aufsicht, Normalsicht,
+Untersicht, Froschperspektive. Wirkungen wie „mächtig“ oder „klein“ sind möglich, aber keine Regel.
 
 ## Gehört nicht dazu
 
