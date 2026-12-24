@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "strand": "deutsch/texte-medien",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "nachricht/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/textfunktionen"
+    },
+    {
+      "path": "nachricht/informieren-oder-werten/",
+      "title": "Informieren oder werten?",
+      "competencies": [
+        "nachricht-und-kommentar"
+      ]
+    }
+  ]
+}
