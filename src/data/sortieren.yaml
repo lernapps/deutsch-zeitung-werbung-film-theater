@@ -1,4 +1,4 @@
-# Sortier-Runden: Ressorts und Werbesprache. Alles erfunden. JSON ist gültiges YAML.
+# Sortier-Runden: Ressorts, Werbesprache, Schnitt und Ton. Alles erfunden. JSON ist gültiges YAML.
 [
   {
     "id": "ressorts",
@@ -232,6 +232,123 @@
           "fach": "vergleich",
           "hinweis": "Wird die Frische mit etwas verglichen?",
           "grenzfall": "„als käme“ vergleicht auch ohne „wie“: Es ist so frisch wie vom Baum.",
+        },
+      ],
+  },
+  {
+    "id": "montage",
+    "auftrag": "Welches Mittel wird beschrieben?",
+    "faecher":
+      [
+        { "id": "schnitt", "name": "Schnitt" },
+        { "id": "ueberblendung", "name": "Überblendung" },
+        { "id": "parallelmontage", "name": "Parallelmontage" },
+        { "id": "zeitraffung", "name": "Zeitraffung" },
+      ],
+    "karten":
+      [
+        {
+          "id": "sn1",
+          "text": "{wer} greift zur Klinke. Von einem Bild zum nächsten: {wer} steht schon draußen.",
+          "fach": "schnitt",
+          "hinweis": "Folgt das neue Bild sofort, ohne Übergang?",
+          "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
+        },
+        {
+          "id": "sn2",
+          "text": "Ein Gesicht. Plötzlich, ohne Übergang, der Hund, den {wer} ansieht.",
+          "fach": "schnitt",
+          "hinweis": "Gibt es einen weichen Übergang?",
+          "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
+        },
+        {
+          "id": "ub1",
+          "text": "Die Uhr verschwimmt langsam, während schon das Klassenzimmer erscheint.",
+          "fach": "ueberblendung",
+          "hinweis": "Sind kurz zwei Bilder gleichzeitig zu sehen?",
+        },
+        {
+          "id": "ub2",
+          "text": "{wer}s Zimmer wird blasser und geht allmählich in einen Sommergarten über.",
+          "fach": "ueberblendung",
+          "hinweis": "Gehen die Bilder ineinander über?",
+          "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
+        },
+        {
+          "id": "pa1",
+          "text": "{wer} rennt zum Bus. Gleichzeitig wartet der Fahrer. Die Bilder wechseln hin und her.",
+          "fach": "parallelmontage",
+          "hinweis": "Zeigt der Film zwei Orte zur gleichen Zeit im Wechsel?",
+          "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
+        },
+        {
+          "id": "pa2",
+          "text": "Bild: Kuchen im Ofen wird dunkel. Bild: {wer} spielt draußen. Wieder Ofen. Wieder draußen.",
+          "fach": "parallelmontage",
+          "hinweis": "Wechseln zwei Handlungen ab, die zusammen Spannung machen?",
+          "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
+        },
+        {
+          "id": "ze1",
+          "text": "Ein Kalender blättert: Oktober, November, Dezember. {wer} übt Gitarre, immer besser.",
+          "fach": "zeitraffung",
+          "hinweis": "Vergeht viel Zeit in wenigen Bildern?",
+          "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
+        },
+        {
+          "id": "ze2",
+          "text": "Frühstück, Schule, Training, Bett: in vier schnellen Bildern ist {wer}s Tag vorbei.",
+          "fach": "zeitraffung",
+          "hinweis": "Wird ein langer Zeitraum kurz gezeigt?",
+          "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
+        },
+      ],
+  },
+  {
+    "id": "ton",
+    "auftrag": "Siehst du die Tonquelle im Bild, oder kommt der Ton von außerhalb (Off)?",
+    "faecher": [{ "id": "bild", "name": "Ton im Bild" }, { "id": "off", "name": "Ton aus dem Off" }],
+    "karten":
+      [
+        {
+          "id": "on1",
+          "text": "{wer} spielt im Bild Flöte, und du hörst die Flöte.",
+          "fach": "bild",
+          "hinweis": "Siehst du, wer oder was den Ton macht?",
+          "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
+        },
+        {
+          "id": "on2",
+          "text": "Im Bild klingelt das Handy auf dem Tisch.",
+          "fach": "bild",
+          "hinweis": "Ist die Tonquelle zu sehen?",
+        },
+        {
+          "id": "on3",
+          "text": "{wer} steht an der Tür und ruft: „Ich bin da!“",
+          "fach": "bild",
+          "hinweis": "Siehst du, wer spricht?",
+          "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
+        },
+        {
+          "id": "off1",
+          "text": "Während du eine leere Straße siehst, erzählt eine Stimme: „Damals war alles anders.“",
+          "fach": "off",
+          "hinweis": "Ist die Sprecherin zu sehen?",
+        },
+        {
+          "id": "off2",
+          "text": "Streicher spielen traurige Musik, obwohl im Bild niemand Musik macht.",
+          "fach": "off",
+          "hinweis": "Macht jemand im Bild diese Musik?",
+        },
+        {
+          "id": "off3",
+          "text": "Man hört ein Gewitter, während nur {wer}s Gesicht am Fenster zu sehen ist, ohne Blitz und ohne Regen.",
+          "fach": "off",
+          "hinweis": "Sieht man, was das Geräusch macht?",
+          "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
+          "grenzfall": "Das Gewitter ist nicht im Bild, aber es gehört zur Welt der Geschichte. Man sagt dazu auch: Ton aus dem Off.",
         },
       ],
   },

@@ -272,7 +272,7 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
 - [x] Kapitel 2 Zeitung: Sortieren kopieren und um Bauplan erweitern; titelseite mit gezeichneter Titelseite, ressorts-und-online.
 - [x] Kapitel 3 Werbung: Wiederholung, anzeige, wirkung-und-spot mit gezeichneten Anzeigen.
 - [x] Kapitel 4 Kamera: FilmKamera bauen; einstellungsgroessen, perspektive.
-- [ ] Kapitel 5 Schnitt und Ton: Wiederholung, schnitt-und-montage, ton mit Storyboards.
+- [x] Kapitel 5 Schnitt und Ton: Wiederholung, schnitt-und-montage, ton mit Storyboards.
 - [ ] Kapitel 6 Buch und Film: Handlungstreppe und Figurenkarte kopieren, Treppenvergleich bauen; Wiederholung, zwei-treppen, aenderungen-bewerten.
 - [ ] Kapitel 7 Theater: Wiederholung, dramentext, erzaehlung-zu-szene.
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
