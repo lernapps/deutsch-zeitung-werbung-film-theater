@@ -75,6 +75,25 @@
       "competencies": [
         "einstellungsgroessen-und-perspektive"
       ]
+    },
+    {
+      "path": "schnitt/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/hoerspiel"
+    },
+    {
+      "path": "schnitt/schnitt-und-montage/",
+      "title": "Schnitt und Montage",
+      "competencies": [
+        "schnitt-montage-ton"
+      ]
+    },
+    {
+      "path": "schnitt/ton/",
+      "title": "Ton im Film",
+      "competencies": [
+        "schnitt-montage-ton"
+      ]
     }
   ]
 }

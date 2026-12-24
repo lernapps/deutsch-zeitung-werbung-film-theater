@@ -7,7 +7,8 @@ und Aufforderungen. Die Nachricht berichtet sachlich, der Kommentar sagt begrün
 die Reportage macht ein wirkliches Ereignis miterlebbar. In Kapitel 2 geht es um die Titelseite (Aufmacher,
 Schlagzeile, Vorspann), die Ressorts und die Online-Zeitung. In Kapitel 3 geht es um Werbung: Teile einer Anzeige,
 sprachliche Mittel, informieren oder beeinflussen, Zielgruppe und Drehbuch. In Kapitel 4 geht es um Kamera:
-Einstellungsgrößen von Weit bis Detail und fünf Perspektiven.
+Einstellungsgrößen von Weit bis Detail und fünf Perspektiven. In Kapitel 5 geht es um Schnitt, Überblendung,
+Parallelmontage und Zeitraffung und um Ton im Bild oder aus dem Off.
 
 ## Nachricht, Kommentar, Reportage
 
@@ -87,6 +88,24 @@ kann entstehen, hängt aber auch von Handlung, Ton und Schnitt ab.
 
 Die Perspektive sagt, aus welcher Höhe die Kamera auf eine Figur schaut: Vogelperspektive, Aufsicht, Normalsicht,
 Untersicht, Froschperspektive. Wirkungen wie „mächtig“ oder „klein“ sind möglich, aber keine Regel.
+
+## Schnitt, Montage und Ton
+
+### Das brauchst du hier
+
+Ein Hörspiel erzählt mit Stimmen, Geräuschen, Musik und Stille. Im Film kommen die Bilder dazu.
+
+### Schnitt und Montage
+
+Ein Schnitt setzt ein Bild direkt an das nächste. Eine Überblendung lässt ein Bild weich in das nächste übergehen.
+Eine Parallelmontage zeigt im Wechsel zwei Handlungen, die zur gleichen Zeit geschehen oder zusammengehören. Eine
+Zeitraffung zeigt einen langen Zeitraum in wenigen Bildern. Wirkungen sind möglich, keine Regeln.
+
+### Ton im Film
+
+Im Film hört man Sprache, Geräusche und Musik. Ton im Bild hat eine sichtbare Quelle; Ton aus dem Off kommt von
+außerhalb des Bildes. Musik kann eine Stimmung nahelegen. Stille kann Spannung erzeugen. Ein Storyboard zeigt mit
+gezeichneten Feldern, welche Einstellungen folgen.
 
 ## Gehört nicht dazu
 
