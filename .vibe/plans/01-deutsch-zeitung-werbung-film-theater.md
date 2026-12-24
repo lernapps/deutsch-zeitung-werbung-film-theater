@@ -343,10 +343,20 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
+Commit bis zum Checkpoint „publish“. Bestätigt: Recherche, Plan, Musterseite. Noch nicht veröffentlicht.
+
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
+Eine Antwort an Stelle des Creators (Orchestrator): Musterseite bestätigt, Ordnen nach Länge unter 15 % bringen.
+
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+
+- Suchwörter für „Finding the app“: aus dem Thema gewählt (guess).
+- Reportage auf dem Regler „informieren – werten“: in die Mitte gelegt, wie im Issue, und auf der Seite erklärt.
+- Halbnah und Amerikanisch: beide gelten, wo ein Bild dazwischen liegt.
+- Dramenauszug: Schiller, „Wilhelm Tell“ 4,3.
+- Zusätzliche Aufgaben aus den Prüfungen (Umschreiben, Figurenvergleich, zweites Kameramotiv): selbst gewählt.
