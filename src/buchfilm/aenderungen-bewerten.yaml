@@ -1,0 +1,119 @@
+title: Änderungen bewerten
+description: "Gedanken im Film zeigen, eine Figur vergleichen und begründet urteilen."
+competencies: [buch-und-film-vergleichen]
+scope: |
+  Eine Änderung in der Verfilmung ist nicht automatisch gut oder schlecht. Ein Urteil nennt, was verändert ist, und
+  begründet mit der Wirkung auf Handlung, Figur oder Spannung.
+blocks:
+  - type: section
+    id: regel
+    title: Urteilen mit Grund
+    blocks:
+      - type: text
+        text: "Sag nicht nur „Der Film ist schlechter“. Nenne die Änderung und erkläre, was sie mit Figur, Handlung oder Spannung macht."
+      - type: single-choice
+        id: urteil
+        text: "Welches Urteil über die Änderung „Jonna liest die Briefe allein statt mit ihrem Bruder“ ist begründet?"
+        options:
+          - text: Der Film ist doof, weil er nicht wie das Buch ist.
+            correct: false
+            info: "Das sagt nur, dass er anders ist, nicht was das bewirkt."
+          - text: Jonna wirkt dadurch selbstständiger, aber die Versöhnung mit dem Bruder fällt weg.
+            correct: true
+            info: "Änderung und Wirkung stehen beide da, auch ein Verlust."
+          - text: Der Film ist besser, weil er neuer ist.
+            correct: false
+            info: "Neu ist kein Grund für gut."
+        explanation: "Ein begründetes Urteil verbindet die Änderung mit ihrer Wirkung."
+      - type: matching
+        id: gedanken-zeigen
+        text: "Wie kann ein Film zeigen, was eine Figur denkt? Ordne zu."
+        pairs:
+          - { left: "„Sie hat Angst.“", right: "Zitternde Hände in Detailaufnahme" }
+          - { left: "„Er denkt an den Sommer.“", right: "Überblendung zu hellen Bildern vom Strand" }
+          - { left: "„Sie überlegt, ob sie es sagt.“", right: "Großaufnahme, sie öffnet den Mund und schweigt" }
+          - { left: "„Er erinnert sich an die Stimme.“", right: "Stimme aus dem Off" }
+        explanation: "Der Film braucht Bilder und Töne für das, was das Buch in Worte fasst."
+  - type: section
+    id: figur
+    title: Eine Figur, zwei Karten
+    blocks:
+      - type: text
+        text: "Vergleiche Jonna im Buch mit Jonna im Film. Sortiere zuerst beide Karten, dann sieh, was sich ändert."
+      - type: vue-component
+        id: karte-buch
+        component: Figurenkarte
+        props:
+          modus: felder
+          figuren: { data: figurenkarten-buchfilm }
+          auswahl: jonna-buch
+          anzahl: 4
+          texte:
+            aufgabe: "Wohin gehört jede Stelle über {name}?"
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Wie sieht sie aus?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Zu wem steht sie wie?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt in {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Textstellen."
+            falschFeld: "Prüf noch einmal „{stelle}“. Du hast das Feld {gewaehlt} gewählt. Welche Frage beantwortet die Stelle?"
+            falschEigenschaft: "„{wort}“ passt nicht: {handlung} {grund}"
+            unbeantwortet: "Lege jede Stelle in ein Feld."
+        examples:
+          accepted:
+            [{ seed: 1, answer: { "j3": "wuensche", "j2": "eigenschaften", "j1": "aussehen", "j4": "beziehungen" } }]
+          rejected:
+            [{ seed: 1, answer: { "j3": "aussehen", "j2": "eigenschaften", "j1": "aussehen", "j4": "beziehungen" } }]
+      - type: vue-component
+        id: karte-film
+        component: Figurenkarte
+        props:
+          modus: felder
+          figuren: { data: figurenkarten-buchfilm }
+          auswahl: jonna-film
+          anzahl: 4
+          texte:
+            aufgabe: "Wohin gehört jede Stelle über {name}?"
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Wie sieht sie aus?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Zu wem steht sie wie?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt in {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Textstellen."
+            falschFeld: "Prüf noch einmal „{stelle}“. Du hast das Feld {gewaehlt} gewählt. Welche Frage beantwortet die Stelle?"
+            falschEigenschaft: "„{wort}“ passt nicht: {handlung} {grund}"
+            unbeantwortet: "Lege jede Stelle in ein Feld."
+        examples:
+          accepted:
+            [{ seed: 1, answer: { "k3": "wuensche", "k2": "eigenschaften", "k1": "aussehen", "k4": "beziehungen" } }]
+          rejected:
+            [{ seed: 1, answer: { "k3": "aussehen", "k2": "eigenschaften", "k1": "aussehen", "k4": "beziehungen" } }]
+  - type: section
+    id: selbst
+    title: Dein Urteil
+    blocks:
+      - type: open-task
+        id: urteil-schreiben
+        task: "Im Film ist Jonna mutiger als im Buch. Schreib dein Urteil über diese Änderung in drei bis vier Sätzen."
+        points:
+          - text: Ich nenne die Änderung genau.
+            source: /buchfilm/aenderungen-bewerten/#figur
+          - text: Ich begründe mit der Wirkung auf Figur, Handlung oder Spannung.
+            source: /buchfilm/aenderungen-bewerten/#regel
+          - text: Ich nenne auch, was dafür oder dagegen spricht.
+            source: /buchfilm/aenderungen-bewerten/#regel
+        solution: |
+          Jonna rudert im Film trotz Gewitter allein. Sie wirkt dadurch mutig und die Fahrt spannend. Dagegen spricht,
+          dass die vorsichtige, überlegende Jonna aus dem Buch kaum noch zu erkennen ist.

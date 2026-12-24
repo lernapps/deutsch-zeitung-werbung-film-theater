@@ -1,0 +1,31 @@
+# Erfundenes Jugendbuch „Der Kompass“ für die Handlungstreppe.
+- id: kompass
+  titel: Der Kompass
+  schritte:
+    - {
+        id: a,
+        text: "Jonna findet auf dem Dachboden den Kompass ihres Opas.",
+        grund: "Erst mit dem Kompass beginnt alles.",
+      }
+    - {
+        id: b,
+        text: "Sie überlegt, ob sie ihrem Bruder davon erzählen soll, und schweigt.",
+        grund: "Sie kann erst schweigen, wenn sie den Kompass hat.",
+      }
+    - {
+        id: c,
+        text: "Die Nachbarin erzählt, dass der Opa damit am See vermisste Sachen suchte.",
+        grund: "Danach weiß Jonna, wohin sie suchen muss.",
+      }
+    - {
+        id: d,
+        text: "Jonna rudert allein auf den See und findet eine Blechdose.",
+        grund: "Sie rudert erst, nachdem sie von der Suche am See gehört hat.",
+      }
+    - {
+        id: e,
+        text: "Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose.",
+        grund: "Die Briefe gibt es erst, nachdem sie die Dose gefunden hat.",
+      }
+  hoehepunkt: d
+  hoehepunktFrage: "Bei welchem Schritt ist am meisten ungewiss?"

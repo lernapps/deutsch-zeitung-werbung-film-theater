@@ -1,0 +1,42 @@
+# Zwei Figurenkarten derselben Figur, im Buch und im Film (erfunden).
+- id: jonna-buch
+  name: Jonna im Buch
+  rolle: haupt
+  stellen:
+    - {
+        id: j1,
+        feld: aussehen,
+        text: "Ihre Haare sind zu einem dicken Zopf geflochten.",
+        grund: "Den Zopf kann man sehen.",
+      }
+    - { id: j2, feld: eigenschaften, text: "Sie ist vorsichtig und überlegt lange.", grund: "Das sagt, wie sie ist." }
+    - {
+        id: j3,
+        feld: wuensche,
+        text: "Sie möchte wissen, was ihr Opa am See gesucht hat.",
+        grund: "„möchte“ zeigt ihren Wunsch.",
+      }
+    - {
+        id: j4,
+        feld: beziehungen,
+        text: "Ihrem Bruder vertraut sie nur halb.",
+        grund: "Es geht um ihr Verhältnis zum Bruder.",
+      }
+- id: jonna-film
+  name: Jonna im Film
+  rolle: haupt
+  stellen:
+    - { id: k1, feld: aussehen, text: "Sie trägt eine gelbe Regenjacke.", grund: "Die Jacke kann man sehen." }
+    - {
+        id: k2,
+        feld: eigenschaften,
+        text: "Sie ist mutig und rudert trotz Gewitter.",
+        grund: "Das zeigt, wie sie ist.",
+      }
+    - { id: k3, feld: wuensche, text: "Sie will die Briefe allein lesen.", grund: "„will“ zeigt ihren Wunsch." }
+    - {
+        id: k4,
+        feld: beziehungen,
+        text: "Ihren Bruder lässt sie zu Hause.",
+        grund: "Es geht um ihr Verhältnis zum Bruder.",
+      }

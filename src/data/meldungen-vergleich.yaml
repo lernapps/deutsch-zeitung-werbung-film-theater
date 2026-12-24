@@ -1,0 +1,29 @@
+# Texte des Treppenvergleichs.
+- id: aufgabe
+  text: "„{titel}“: Ordne jedem Schritt aus dem Buch die passende Filmszene zu (oder „fehlt im Film“) und sag, ob sie gleich oder verändert ist."
+- id: buch
+  text: "Schritt {nr} im Buch"
+- id: wahl
+  text: "Filmszene dazu"
+- id: bitte
+  text: "bitte wählen"
+- id: weg
+  text: "fehlt im Film"
+- id: gleich
+  text: "gleich"
+- id: veraendert
+  text: "verändert"
+- id: film-titel
+  text: "Szenen im Film"
+- id: film
+  text: "Szene {nr}"
+- id: neu
+  text: "Ohne Partner, also im Film hinzugefügt: {szenen}"
+- id: keine
+  text: "noch keine"
+- id: falsch-szene
+  text: "Prüf noch einmal „{schritt}“: {grund}"
+- id: falsch-art
+  text: "Bei „{schritt}“ passt die Szene, aber nicht dein „gleich“ oder „verändert“: {grund}"
+- id: unbeantwortet
+  text: "Wähle bei jedem Buchschritt eine Szene oder „fehlt im Film“, und dann gleich oder verändert."
