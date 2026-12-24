@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: deutsch-zeitung-werbung-film-theater, first version
@@ -271,7 +271,7 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
 - [x] Kapitel 1 fertig: Steckbrief kopieren; Wiederholung, nachricht-und-kommentar, reportage.
 - [x] Kapitel 2 Zeitung: Sortieren kopieren und um Bauplan erweitern; titelseite mit gezeichneter Titelseite, ressorts-und-online.
 - [x] Kapitel 3 Werbung: Wiederholung, anzeige, wirkung-und-spot mit gezeichneten Anzeigen.
-- [ ] Kapitel 4 Kamera: FilmKamera bauen; einstellungsgroessen, perspektive.
+- [x] Kapitel 4 Kamera: FilmKamera bauen; einstellungsgroessen, perspektive.
 - [ ] Kapitel 5 Schnitt und Ton: Wiederholung, schnitt-und-montage, ton mit Storyboards.
 - [ ] Kapitel 6 Buch und Film: Handlungstreppe und Figurenkarte kopieren, Treppenvergleich bauen; Wiederholung, zwei-treppen, aenderungen-bewerten.
 - [ ] Kapitel 7 Theater: Wiederholung, dramentext, erzaehlung-zu-szene.

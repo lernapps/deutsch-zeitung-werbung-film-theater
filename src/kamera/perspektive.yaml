@@ -1,0 +1,106 @@
+title: Kameraperspektive
+description: "Aus welcher Höhe die Kamera schaut und was das bewirken kann."
+competencies: [einstellungsgroessen-und-perspektive]
+scope: |
+  Die Perspektive sagt, aus welcher Höhe die Kamera auf eine Figur schaut: Vogelperspektive, Aufsicht, Normalsicht,
+  Untersicht, Froschperspektive. Wirkungen wie „mächtig“ oder „klein“ sind möglich, aber keine Regel.
+blocks:
+  - type: section
+    id: probieren
+    title: Heb und senk die Kamera
+    blocks:
+      - type: text
+        text: "Dieselbe Figur, verschiedene Höhen. Achte darauf, wo der Horizont liegt."
+      - type: vue-component
+        component: FilmKameraAnzeige
+        nojs: "Die Kamera zum Ausprobieren zeigt fünf Perspektiven: Vogelperspektive (senkrecht von oben), Aufsicht (schräg von oben), Normalsicht (Augenhöhe), Untersicht (schräg von unten), Froschperspektive (vom Boden aus)."
+        props:
+          art: perspektive
+          einstellungen: { data: kamera }
+          texte: { data: meldungen-kamera }
+  - type: section
+    id: regel
+    title: Oben, Augenhöhe, unten
+    blocks:
+      - type: definition
+        term: Kameraperspektive
+        explanation: "Die Höhe, aus der die Kamera auf das Gezeigte blickt."
+      - type: table
+        caption: Fünf Perspektiven
+        header: [Perspektive, Blick, Kann wirken]
+        rows:
+          - [Vogelperspektive, senkrecht von oben, "verloren, klein"]
+          - [Aufsicht, schräg von oben, "unterlegen"]
+          - [Normalsicht, auf Augenhöhe, "nüchtern, gleich auf gleich"]
+          - [Untersicht, schräg von unten, "groß, mächtig"]
+          - [Froschperspektive, vom Boden aus, "riesig, bedrohlich"]
+      - type: single-choice
+        id: kein-gesetz
+        text: "Eine Figur ist in Untersicht gefilmt. Was kann man sicher sagen?"
+        options:
+          - text: Sie ist im Film der Bösewicht.
+            correct: false
+            info: "Untersicht allein sagt nicht, wer gut oder böse ist."
+          - text: Die Kamera schaut von unten; sie kann dadurch groß wirken.
+            correct: true
+            info: "Die Höhe sieht man. Die Wirkung hängt auch von Handlung, Ton und Schnitt ab."
+          - text: Sie wirkt immer mächtig.
+            correct: false
+            info: "Sie kann mächtig wirken, muss es aber nicht. Ein Kind, das auf der Leiter steht, kann auch komisch wirken."
+        explanation: "Perspektiven legen Wirkungen nahe, sie bestimmen sie nicht allein."
+  - type: section
+    id: uebung
+    title: Bestimme und wähle
+    blocks:
+      - type: vue-component
+        id: perspektive-bestimmen
+        component: FilmKamera
+        props:
+          modus: bestimmen
+          art: perspektive
+          einstellungen: { data: kamera }
+          texte: { data: meldungen-kamera }
+        examples:
+          accepted: [{ answer: "unter", seed: 1 }]
+          rejected: [{ answer: "aufsicht", seed: 1 }]
+      - type: vue-component
+        id: perspektive-waehlen
+        component: FilmKamera
+        props:
+          modus: waehlen
+          art: perspektive
+          einstellungen: { data: kamera }
+          texte: { data: meldungen-kamera }
+        examples:
+          accepted: [{ answer: "unter", seed: 1 }]
+          rejected: [{ answer: "aufsicht", seed: 1 }]
+  - type: section
+    id: zuordnen
+    title: Wirkung mit Vorsicht
+    blocks:
+      - type: matching
+        id: blick-wirkung
+        text: "Welche Perspektive legt welche Wirkung am ehesten nahe? Ordne zu."
+        pairs:
+          - { left: Vogelperspektive, right: "Die Figur kann verloren wirken, wie ein Punkt am Boden." }
+          - { left: Normalsicht, right: "Man begegnet der Figur gleich auf gleich." }
+          - { left: Untersicht, right: "Die Figur kann mächtig wirken." }
+          - { left: Aufsicht, right: "Die Figur kann unterlegen wirken." }
+        explanation: "Diese Wirkungen sind möglich, keine Regeln. Handlung, Ton und Schnitt wirken mit."
+  - type: section
+    id: selbst
+    title: Kamera mit Absicht
+    blocks:
+      - type: open-task
+        id: absicht
+        task: "Ein Film zeigt, wie ein Kind zum ersten Mal allein vor die Klasse tritt. Wähle Größe und Perspektive für das Kind und für die Klasse und begründe beides."
+        points:
+          - text: Ich nenne für beide Bilder eine Größe und eine Perspektive.
+            source: /kamera/perspektive/#regel
+          - text: Ich begründe mit „kann wirken“, nicht als Gesetz.
+            source: /kamera/perspektive/#regel
+          - text: Ich habe gesagt, was man in jedem Bild sieht.
+            source: /kamera/einstellungsgroessen/#regel
+        solution: |
+          Das Kind: Nah, Aufsicht. Es kann klein und unsicher wirken. Die Klasse: Totale, Normalsicht vom Pult aus, so
+          sieht man, wie viele ihm zuschauen.

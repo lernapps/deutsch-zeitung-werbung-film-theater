@@ -1,0 +1,92 @@
+# Einstellungsgrößen und Perspektiven (Quellen im Content-Guide). merkmal: was man sieht; wirkung: als „kann wirken“.
+- {
+    id: weit,
+    art: groesse,
+    name: Weit,
+    merkmal: "eine weite Landschaft, der Mensch ist winzig",
+    wirkung: "Der Raum kann mächtig, leer oder einsam wirken.",
+  }
+- {
+    id: totale,
+    art: groesse,
+    name: Totale,
+    merkmal: "die ganze Figur klein in ihrer Umgebung",
+    wirkung: "Sie kann zeigen, wo die Handlung spielt.",
+  }
+- {
+    id: halbtotale,
+    art: groesse,
+    name: Halbtotale,
+    merkmal: "die Figur von Kopf bis Fuß, sie füllt das Bild",
+    wirkung: "Körperhaltung und Bewegung kann man gut sehen.",
+  }
+- {
+    id: amerikanisch,
+    art: groesse,
+    name: Amerikanisch,
+    merkmal: "die Figur etwa von den Oberschenkeln an aufwärts",
+    wirkung: "Sie kann Hände an den Hüften gut zeigen.",
+  }
+- {
+    id: halbnah,
+    art: groesse,
+    name: Halbnah,
+    merkmal: "die Figur etwa von der Hüfte an aufwärts",
+    wirkung: "Man kann Gesten und Gesicht gut sehen.",
+  }
+- {
+    id: nah,
+    art: groesse,
+    name: Nah,
+    merkmal: "Kopf und Brust",
+    wirkung: "Gefühle kann man an Gesicht und Schultern ablesen.",
+  }
+- {
+    id: gross,
+    art: groesse,
+    name: Groß,
+    merkmal: "das ganze Gesicht, fast formatfüllend",
+    wirkung: "Sie kann sehr nah an das Gefühl heranführen.",
+  }
+- {
+    id: detail,
+    art: groesse,
+    name: Detail,
+    merkmal: "nur einen kleinen Teil, hier die Augen",
+    wirkung: "Sie kann Spannung erzeugen oder auf etwas Wichtiges zeigen.",
+  }
+- {
+    id: vogel,
+    art: perspektive,
+    name: Vogelperspektive,
+    merkmal: "die Figur senkrecht von oben",
+    wirkung: "Die Figur kann klein oder verloren wirken.",
+  }
+- {
+    id: aufsicht,
+    art: perspektive,
+    name: Aufsicht,
+    merkmal: "die Figur schräg von oben, der Kopf wirkt groß, der Horizont liegt hoch",
+    wirkung: "Sie kann die Figur klein oder unterlegen wirken lassen.",
+  }
+- {
+    id: normal,
+    art: perspektive,
+    name: Normalsicht,
+    merkmal: "die Figur auf Augenhöhe, der Horizont liegt in der Mitte",
+    wirkung: "Sie kann nüchtern und gleichberechtigt wirken.",
+  }
+- {
+    id: unter,
+    art: perspektive,
+    name: Untersicht,
+    merkmal: "die Figur schräg von unten, die Beine wirken lang, der Horizont liegt tief",
+    wirkung: "Sie kann die Figur groß oder mächtig wirken lassen.",
+  }
+- {
+    id: frosch,
+    art: perspektive,
+    name: Froschperspektive,
+    merkmal: "die Figur vom Boden aus, die Schuhe riesig, der Kopf winzig",
+    wirkung: "Sie kann die Figur bedrohlich oder riesig wirken lassen.",
+  }

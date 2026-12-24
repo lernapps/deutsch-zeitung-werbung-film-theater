@@ -1,0 +1,99 @@
+title: Einstellungsgrößen
+description: "Wie viel die Kamera zeigt: von Weit bis Detail bestimmen und wählen."
+competencies: [einstellungsgroessen-und-perspektive]
+scope: |
+  Die Einstellungsgröße sagt, wie viel von Figur und Umgebung zu sehen ist: Weit, Totale, Halbtotale, Amerikanisch,
+  Halbnah, Nah, Groß, Detail. Die Grenzen sind nicht scharf, besonders zwischen Amerikanisch und Halbnah. Eine Wirkung
+  kann entstehen, hängt aber auch von Handlung, Ton und Schnitt ab.
+blocks:
+  - type: section
+    id: probieren
+    title: Stell die Kamera ein
+    blocks:
+      - type: text
+        text: "In der Medienwoche dreht ihr einen kurzen Film. Zuerst entscheidet ihr, wie nah die Kamera kommt. Drück die Knöpfe und sieh, was sich ändert."
+      - type: vue-component
+        component: FilmKameraAnzeige
+        nojs: "Die Kamera zum Ausprobieren zeigt acht Einstellungsgrößen: Weit (Landschaft, Mensch winzig), Totale (ganze Figur klein), Halbtotale (Figur von Kopf bis Fuß), Amerikanisch (etwa ab den Oberschenkeln), Halbnah (etwa ab der Hüfte), Nah (Kopf und Brust), Groß (das ganze Gesicht), Detail (die Augen)."
+        props:
+          art: groesse
+          einstellungen: { data: kamera }
+          texte: { data: meldungen-kamera }
+  - type: section
+    id: regel
+    title: Acht Größen
+    blocks:
+      - type: definition
+        term: Einstellungsgröße
+        explanation: "Wie groß Figur und Umgebung im Bild sind, also wie viel die Kamera zeigt."
+      - type: table
+        caption: Von weit nach nah
+        header: [Größe, Was du siehst]
+        rows:
+          - [Weit, "weite Landschaft, Menschen winzig"]
+          - [Totale, "die ganze Figur klein in der Umgebung"]
+          - [Halbtotale, "die Figur von Kopf bis Fuß"]
+          - [Amerikanisch, "etwa ab den Oberschenkeln"]
+          - [Halbnah, "etwa ab der Hüfte"]
+          - [Nah, Kopf und Brust]
+          - [Groß, das ganze Gesicht]
+          - [Detail, "ein kleiner Teil, zum Beispiel die Augen"]
+      - type: single-choice
+        id: nah-gross-detail
+        text: "Im Bild füllt ein einziges Auge mit Wimpern den ganzen Rahmen. Wie heißt die Einstellung?"
+        options:
+          - text: Groß
+            correct: false
+            info: "Bei „Groß“ ist das ganze Gesicht zu sehen, nicht nur ein Auge."
+          - text: Detail
+            correct: true
+            info: "Nur ein kleiner Teil füllt das Bild."
+          - text: Nah
+            correct: false
+            info: "Bei „Nah“ siehst du Kopf und Brust."
+        explanation: "Detail zeigt einen Ausschnitt eines Gegenstands oder Körperteils."
+  - type: section
+    id: uebung
+    title: Bestimme und wähle
+    blocks:
+      - type: vue-component
+        id: groesse-bestimmen
+        component: FilmKamera
+        props:
+          modus: bestimmen
+          art: groesse
+          einstellungen: { data: kamera }
+          texte: { data: meldungen-kamera }
+        examples:
+          accepted: [{ answer: "nah", seed: 1 }]
+          rejected: [{ answer: "detail", seed: 1 }]
+      - type: vue-component
+        id: groesse-waehlen
+        component: FilmKamera
+        props:
+          modus: waehlen
+          art: groesse
+          einstellungen: { data: kamera }
+          texte: { data: meldungen-kamera }
+        examples:
+          accepted: [{ answer: "nah", seed: 1 }]
+          rejected: [{ answer: "detail", seed: 1 }]
+  - type: section
+    id: selbst
+    title: Deine Einstellungen
+    blocks:
+      - type: open-task
+        id: drei-einstellungen
+        task: |
+          Eine Figur findet im Schulflur einen Brief und erschrickt. Plane drei Einstellungen, nenne ihre Größen und sag
+          zu jeder, was man sieht.
+        points:
+          - text: Meine drei Einstellungen haben verschiedene Größen.
+            source: /kamera/einstellungsgroessen/#regel
+          - text: Ich habe zu jeder gesagt, was man sieht.
+            source: /kamera/einstellungsgroessen/#regel
+          - text: Ich kann begründen, warum ich die nächste oder die fernste Größe genau dort nehme.
+            source: /kamera/einstellungsgroessen/#regel
+        solution: |
+          1. Totale: der lange Flur, die Figur klein, sie bückt sich. 2. Halbnah: sie hält den Brief. 3. Groß: ihr
+          Gesicht, die Augen weit auf. So kann man das Erschrecken mitfühlen.
