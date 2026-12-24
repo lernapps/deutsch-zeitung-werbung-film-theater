@@ -63,12 +63,12 @@ blocks:
           - text: Ein hinzugefügtes Ereignis, denn die Hände stehen nicht im Buch.
             correct: false
             info: "Die Angst steht im Buch. Der Film zeigt sie nur."
-          - text: Dasselbe, gezeigt statt erzählt.
-            correct: true
-            info: "Der Film übersetzt Gefühle oft in sichtbare Zeichen."
           - text: Ein weggelassenes Gefühl, weil niemand „Angst“ sagt.
             correct: false
             info: "Das Gefühl ist da, nur ohne das Wort."
+          - text: Dasselbe, gezeigt statt erzählt.
+            correct: true
+            info: "Der Film übersetzt Gefühle oft in sichtbare Zeichen."
         explanation: "Ein Film zeigt Gedanken oft mit Gesicht, Gesten, Musik oder Stimme aus dem Off."
   - type: section
     id: uebung
@@ -101,7 +101,9 @@ blocks:
     blocks:
       - type: open-task
         id: eine-aenderung
-        task: "Wähle aus einem Buch, das du kennst, eine Szene. Beschreibe, wie ein Film sie verändern könnte, und sag, was dadurch anders wirkt."
+        task:
+          "Wähle aus einem Buch, das du kennst, eine Szene. Beschreibe, wie ein Film sie verändern könnte, und sag, was
+          dadurch anders wirkt."
         points:
           - text: Ich habe die Szene des Buchs und die Filmfassung beschrieben.
             source: /buchfilm/zwei-treppen/#uebung

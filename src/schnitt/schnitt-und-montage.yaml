@@ -11,7 +11,9 @@ blocks:
     title: Zwischen zwei Bildern
     blocks:
       - type: text
-        text: "Ein Film besteht aus vielen Einstellungen. Der **Schnitt** entscheidet, was du direkt nach was siehst. Das Verbinden der Bilder zu einer Folge heißt **Montage**."
+        text:
+          "Ein Film besteht aus vielen Einstellungen. Der **Schnitt** entscheidet, was du direkt nach was siehst. Das
+          Verbinden der Bilder zu einer Folge heißt **Montage**."
       - type: definition
         term: Schnitt
         explanation: "Das Ende einer Einstellung und der direkte Beginn der nächsten, ohne Übergang."
@@ -25,12 +27,12 @@ blocks:
           - text: ein Schnitt
             correct: false
             info: "Beim Schnitt wechselt das Bild auf einmal."
-          - text: eine Überblendung
-            correct: true
-            info: "Die Bilder gehen ineinander über."
           - text: eine Parallelmontage
             correct: false
             info: "Parallelmontage zeigt zwei Handlungen abwechselnd, nicht übereinander."
+          - text: eine Überblendung
+            correct: true
+            info: "Die Bilder gehen ineinander über."
         explanation: "Bei der Überblendung sind für einen Moment zwei Bilder sichtbar."
       - type: definition
         term: Parallelmontage
@@ -40,7 +42,9 @@ blocks:
         explanation: "Ein langer Zeitraum wird in wenigen Bildern gezeigt."
       - type: single-choice
         id: parallel
-        text: "Man sieht abwechselnd einen Jungen, der rennt, und eine Tür, die sich langsam schließt. Warum ist das eine Parallelmontage?"
+        text:
+          "Man sieht abwechselnd einen Jungen, der rennt, und eine Tür, die sich langsam schließt. Warum ist das eine
+          Parallelmontage?"
         options:
           - text: Weil zwei Handlungen im Wechsel gezeigt werden, die zusammengehören.
             correct: true
@@ -105,7 +109,9 @@ blocks:
     blocks:
       - type: ordering
         id: schreck
-        text: "Eine Figur findet im Flur einen Brief und erschrickt. Ordne die Einstellungen so, dass man erst sieht, wo sie ist, und am Ende das Gefühl."
+        text:
+          "Eine Figur findet im Flur einen Brief und erschrickt. Ordne die Einstellungen so, dass man erst sieht, wo sie
+          ist, und am Ende das Gefühl."
         items:
           - "Totale: der leere Schulflur, die Figur kommt herein."
           - "Halbnah: sie bückt sich und hebt einen Brief auf."

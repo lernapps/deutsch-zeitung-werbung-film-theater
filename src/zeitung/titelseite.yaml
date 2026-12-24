@@ -17,7 +17,10 @@ blocks:
         image: images/titelseite.svg
         source: eigene Zeichnung
         licence: CC-BY-4.0
-        alt: "Titelseite der erfundenen Schülerzeitung Pausenfunk. 1 Zeitungskopf mit dem Namen. 2 Dachzeile „Neuer Trinkbrunnen auf dem Hof“. 3 Schlagzeile „Wasser für alle“. 4 Unterzeile „Förderverein zahlt 900 Euro dazu“. 5 Vorspann, fett, drei Zeilen. 6 Bildunterschrift unter dem Foto. 7 Anreißer zum Sport."
+        alt:
+          "Titelseite der erfundenen Schülerzeitung Pausenfunk. 1 Zeitungskopf mit dem Namen. 2 Dachzeile „Neuer Trinkbrunnen
+          auf dem Hof“. 3 Schlagzeile „Wasser für alle“. 4 Unterzeile „Förderverein zahlt 900 Euro dazu“. 5 Vorspann,
+          fett, drei Zeilen. 6 Bildunterschrift unter dem Foto. 7 Anreißer zum Sport."
         labels:
           - { x: 6, y: 6.7, text: Zeitungskopf }
           - { x: 6, y: 18, text: Dachzeile }
@@ -48,23 +51,23 @@ blocks:
           - text: Ein Lehrer hat sich eine neue Kaffeetasse gekauft.
             correct: false
             info: "Das betrifft fast niemanden an der Schule."
-          - text: Ab Montag fällt der Nachmittagsunterricht wegen der Heizung aus.
-            correct: true
-            info: "Es ist neu und betrifft viele, und sie müssen jetzt handeln."
           - text: Vor drei Jahren wurde der Fahrradkeller gestrichen.
             correct: false
             info: "Das ist alt. Eine Titelseite zeigt, was jetzt wichtig ist."
+          - text: Ab Montag fällt der Nachmittagsunterricht wegen der Heizung aus.
+            correct: true
+            info: "Es ist neu und betrifft viele, und sie müssen jetzt handeln."
         explanation: "Ein Aufmacher ist neu und betrifft viele."
       - type: single-choice
         id: zeilen
         text: "Über der Schlagzeile „Wasser für alle“ steht „Neuer Trinkbrunnen auf dem Hof“. Wozu dient diese Zeile?"
         options:
-          - text: Sie ist die Bildunterschrift und erklärt das Foto.
-            correct: false
-            info: "Eine Bildunterschrift steht unter dem Foto."
           - text: Sie sagt als Dachzeile, worum es bei der Schlagzeile geht.
             correct: true
             info: "Die Schlagzeile weckt Neugier, die Dachzeile ordnet ein."
+          - text: Sie ist die Bildunterschrift und erklärt das Foto.
+            correct: false
+            info: "Eine Bildunterschrift steht unter dem Foto."
           - text: Sie ist der Vorspann und fasst den ganzen Text zusammen.
             correct: false
             info: "Der Vorspann steht unter den Überschriften und ist länger."
@@ -82,7 +85,9 @@ blocks:
             legend: false
             source: eigene Zeichnung
             licence: CC-BY-4.0
-            alt: "Titelseite mit sieben nummerierten Stellen: 1 oben der Name, 2 kursive Zeile darüber, 3 große Überschrift, 4 Zeile darunter, 5 fette Sätze, 6 Zeile unter dem Foto, 7 Kasten unten rechts."
+            alt:
+              "Titelseite mit sieben nummerierten Stellen: 1 oben der Name, 2 kursive Zeile darüber, 3 große Überschrift, 4 Zeile
+              darunter, 5 fette Sätze, 6 Zeile unter dem Foto, 7 Kasten unten rechts."
             labels:
               - { x: 6, y: 6.7, text: Zeitungskopf }
               - { x: 6, y: 18, text: Dachzeile }
@@ -97,4 +102,6 @@ blocks:
         id: reihenfolge
         text: "So liest man den Aufmacher von oben nach unten. Ordne die Teile."
         items: [Dachzeile, Schlagzeile, Unterzeile, Vorspann, Haupttext]
-        explanation: "Die Dachzeile ordnet ein, die Schlagzeile zieht den Blick an, Unterzeile und Vorspann erklären mehr, dann folgt der Text."
+        explanation:
+          "Die Dachzeile ordnet ein, die Schlagzeile zieht den Blick an, Unterzeile und Vorspann erklären mehr, dann
+          folgt der Text."

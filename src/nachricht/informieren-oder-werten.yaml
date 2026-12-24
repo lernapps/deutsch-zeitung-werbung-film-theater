@@ -13,17 +13,19 @@ blocks:
     title: Drei Sätze für den Pausenfunk
     blocks:
       - type: text
-        text: Eine Nachricht ist ein Zeitungstext, der berichtet, was geschehen ist. Die Redaktion schreibt eine Nachricht über den neuen Radweg. Drei Entwürfe liegen auf dem Tisch, sie unterscheiden sich nur in einzelnen Wörtern.
+        text:
+          Eine Nachricht ist ein Zeitungstext, der berichtet, was geschehen ist. Die Redaktion schreibt eine Nachricht über
+          den neuen Radweg. Drei Entwürfe liegen auf dem Tisch, sie unterscheiden sich nur in einzelnen Wörtern.
       - type: single-choice
         id: nachrichtensatz
         text: Die Redaktion braucht einen Satz für eine Nachricht. Welcher passt?
         options:
-          - text: Der Stadtrat hat endlich den Radweg beschlossen.
-            correct: false
-            info: "„Endlich“ sagt, dass jemand schon lange darauf gewartet hat. Das ist eine Meinung."
           - text: Der Stadtrat hat am Dienstag den Radweg beschlossen.
             correct: true
             info: "Jeder, der bei der Sitzung war, würde diesen Satz genauso sagen."
+          - text: Der Stadtrat hat endlich den Radweg beschlossen.
+            correct: false
+            info: "„Endlich“ sagt, dass jemand schon lange darauf gewartet hat. Das ist eine Meinung."
           - text: Der Stadtrat hat den tollen Radweg beschlossen.
             correct: false
             info: "„Tollen“ sagt, wie jemand den Radweg findet."
@@ -44,7 +46,9 @@ blocks:
         explanation: Sagen, was ist oder was geschehen ist, so dass man es nachprüfen kann.
       - type: definition
         term: werten
-        explanation: "Zeigen, wie jemand etwas findet, zum Beispiel gut, schlecht oder zu spät, oder dazu drängen, es auch so zu sehen."
+        explanation:
+          "Zeigen, wie jemand etwas findet, zum Beispiel gut, schlecht oder zu spät, oder dazu drängen, es auch so zu
+          sehen."
       - type: table
         caption: Welche Signale zeigen, dass ein Satz wertet?
         header: [Signal, Beispiel]
@@ -120,7 +124,11 @@ blocks:
     title: Auf den Regler
     blocks:
       - type: text
-        text: "Nun bekommt jeder Satz seinen Platz: ganz links informiert er nur, ganz rechts wertet er am stärksten. So zählst du: Ohne Signal ist es Stufe 1. Jedes wertende Wort (auch ein Ausdruck wie „dringend nötig“) rückt den Satz eine Stufe nach rechts, ein ganzer Zusatzsatz (Übertreibung, Aufforderung) zwei. Bei 5 ist Schluss. Eine Stufe daneben zählt noch, wenn die Reihenfolge deiner Sätze stimmt. Lange Sätze sind nicht automatisch wertend."
+        text:
+          "Nun bekommt jeder Satz seinen Platz: ganz links informiert er nur, ganz rechts wertet er am stärksten. So zählst
+          du: Ohne Signal ist es Stufe 1. Jedes wertende Wort (auch ein Ausdruck wie „dringend nötig“) rückt den Satz
+          eine Stufe nach rechts, ein ganzer Zusatzsatz (Übertreibung, Aufforderung) zwei. Bei 5 ist Schluss. Eine Stufe
+          daneben zählt noch, wenn die Reihenfolge deiner Sätze stimmt. Lange Sätze sind nicht automatisch wertend."
       - type: vue-component
         id: regler-einordnen
         component: Regler

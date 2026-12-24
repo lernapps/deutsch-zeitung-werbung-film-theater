@@ -16,7 +16,9 @@ blocks:
         title: Text A
         blocks:
           - type: text
-            text: "Die Klasse 8b hat am Freitag im Schulgarten 40 Kilogramm Kartoffeln geerntet. Sie hatte die Knollen im April gesetzt."
+            text:
+              "Die Klasse 8b hat am Freitag im Schulgarten 40 Kilogramm Kartoffeln geerntet. Sie hatte die Knollen im April
+              gesetzt."
       - type: example
         title: Text B
         blocks:
@@ -45,17 +47,21 @@ blocks:
     blocks:
       - type: definition
         term: Reportage
-        explanation: "Ein Zeitungstext, der ein wirkliches Ereignis miterlebbar macht: Szene, Eindrücke vor Ort, Stimmen der Beteiligten, oft Präsens, Wechsel zwischen nah und Hintergrund."
+        explanation:
+          "Ein Zeitungstext, der ein wirkliches Ereignis miterlebbar macht: Szene, Eindrücke vor Ort, Stimmen der
+          Beteiligten, oft Präsens, Wechsel zwischen nah und Hintergrund."
       - type: single-choice
         id: lebendig-gleich-meinung
-        text: "„Die Sonne steigt, die Körbe füllen sich.“ Lena sagt: „So lebendig geschrieben, das ist ein Kommentar.“ Was stimmt?"
+        text:
+          "„Die Sonne steigt, die Körbe füllen sich.“ Lena sagt: „So lebendig geschrieben, das ist ein Kommentar.“ Was
+          stimmt?"
         options:
-          - text: Ja, weil lebendige Sprache immer eine Meinung zeigt.
-            correct: false
-            info: "Lebendig schreiben heißt noch nicht urteilen."
           - text: Nein, der Satz beschreibt, was zu sehen ist, und urteilt nicht.
             correct: true
             info: "Der Satz zeigt ein Bild, aber keine Meinung darüber."
+          - text: Ja, weil lebendige Sprache immer eine Meinung zeigt.
+            correct: false
+            info: "Lebendig schreiben heißt noch nicht urteilen."
           - text: Ja, weil ein Text im Präsens immer ein Kommentar ist.
             correct: false
             info: "Präsens ist in Reportagen häufig. Es sagt nichts über eine Meinung."
@@ -171,7 +177,9 @@ blocks:
     title: Drei Texte, ein Regler
     blocks:
       - type: text
-        text: "Drei Texte zum selben Ereignis. Die Nachricht steht bei „informieren“, der Kommentar bei „werten“. Die Reportage liegt dazwischen."
+        text:
+          "Drei Texte zum selben Ereignis. Die Nachricht steht bei „informieren“, der Kommentar bei „werten“. Die Reportage
+          liegt dazwischen."
       - type: vue-component
         id: regler-drei
         component: Regler

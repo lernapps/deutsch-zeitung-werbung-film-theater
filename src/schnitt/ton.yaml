@@ -37,17 +37,19 @@ blocks:
     blocks:
       - type: single-choice
         id: stille-wirkung
-        text: "Gerade lief laute Musik. Plötzlich ist es still, und die Figur öffnet langsam eine Tür. Was kann die Stille bewirken?"
+        text:
+          "Gerade lief laute Musik. Plötzlich ist es still, und die Figur öffnet langsam eine Tür. Was kann die Stille
+          bewirken?"
         options:
-          - text: Sie kann Spannung erzeugen, weil man auf das nächste Geräusch wartet.
-            correct: true
-            info: "Die Stille lenkt die Aufmerksamkeit auf das, was gleich kommt."
           - text: Sie zeigt, dass der Ton kaputt ist.
             correct: false
             info: "In einem Film ist Stille meist gewollt."
           - text: Sie sagt, dass die Figur taub ist.
             correct: false
             info: "Davon sagt das Bild nichts."
+          - text: Sie kann Spannung erzeugen, weil man auf das nächste Geräusch wartet.
+            correct: true
+            info: "Die Stille lenkt die Aufmerksamkeit auf das, was gleich kommt."
         explanation: "Auch Stille gehört zum Ton und kann Spannung machen."
   - type: section
     id: musik
@@ -77,7 +79,9 @@ blocks:
         image: images/storyboard.svg
         source: eigene Zeichnung
         licence: CC-BY-4.0
-        alt: "Storyboard mit vier Feldern: 1 Halbtotale, eine Figur vor einer Tür. 2 Groß, ein erschrockenes Gesicht. 3 Detail, ein Briefumschlag. 4 Totale, die kleine Figur vor einem Haus."
+        alt:
+          "Storyboard mit vier Feldern: 1 Halbtotale, eine Figur vor einer Tür. 2 Groß, ein erschrockenes Gesicht. 3 Detail,
+          ein Briefumschlag. 4 Totale, die kleine Figur vor einem Haus."
         caption: "Vier Einstellungen eines kurzen Films."
       - type: open-task
         id: eigenes-storyboard

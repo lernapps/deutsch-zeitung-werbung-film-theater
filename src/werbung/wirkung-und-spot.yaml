@@ -12,7 +12,9 @@ blocks:
     title: Vom Hinschauen zum Kaufen
     blocks:
       - type: text
-        text: "Werbende wollen Schritt für Schritt etwas bewirken. Ein bekanntes, altes Modell dafür ist **AIDA**: Aufmerksamkeit, Interesse, Wunsch (englisch *desire*), Handlung (englisch *action*). Nicht jede Werbung und nicht jeder Mensch folgt diesen Schritten."
+        text: "Werbende wollen Schritt für Schritt etwas bewirken. Ein bekanntes, altes Modell dafür ist **AIDA**:
+          Aufmerksamkeit, Interesse, Wunsch (englisch *desire*), Handlung (englisch *action*). Nicht jede Werbung und
+          nicht jeder Mensch folgt diesen Schritten."
       - type: definition
         term: AIDA
         explanation: "Ein altes Werbemodell: Aufmerksamkeit, Interesse, Wunsch (desire), Handlung (action)."
@@ -27,17 +29,21 @@ blocks:
           - "Nah: die zwei Bremsen."
           - "Freunde lachen: „Will ich auch!“"
           - "Schrift: „Jetzt im Laden.“"
-        explanation: "Erst hinschauen (Aufmerksamkeit), dann mehr wissen wollen (Interesse), dann haben wollen (Wunsch), dann etwas tun (Handlung)."
+        explanation:
+          "Erst hinschauen (Aufmerksamkeit), dann mehr wissen wollen (Interesse), dann haben wollen (Wunsch), dann
+          etwas tun (Handlung)."
       - type: single-choice
         id: zielgruppe
-        text: "Der Spot zeigt Kinder, die mit dem Roller zur Schule fahren, und am Ende sagt eine Mutter: „Zwei Bremsen, damit du sicher bist.“ Wen soll er vor allem ansprechen?"
+        text:
+          "Der Spot zeigt Kinder, die mit dem Roller zur Schule fahren, und am Ende sagt eine Mutter: „Zwei Bremsen, damit
+          du sicher bist.“ Wen soll er vor allem ansprechen?"
         options:
-          - text: Nur Kinder, weil man Kinder sieht.
-            correct: false
-            info: "Kinder sind im Bild, aber der letzte Satz richtet sich an jemanden, der auf Sicherheit achtet."
           - text: Kinder, die es cool finden, und Eltern, die bezahlen und auf Sicherheit achten.
             correct: true
             info: "Bild für die Kinder, Satz zur Sicherheit für die Eltern."
+          - text: Nur Kinder, weil man Kinder sieht.
+            correct: false
+            info: "Kinder sind im Bild, aber der letzte Satz richtet sich an jemanden, der auf Sicherheit achtet."
           - text: Erwachsene, die selbst Roller fahren.
             correct: false
             info: "Es geht um Kinder auf dem Schulweg."
@@ -47,7 +53,10 @@ blocks:
     title: Informieren oder beeinflussen?
     blocks:
       - type: text
-        text: "Der zweite Regler: links informiert ein Satz (was es ist, was es kostet), rechts will er beeinflussen. Gezählt wird wie vorher: ein wertendes Wort eine Stufe, ein Zusatzsatz zwei. Eine Stufe daneben zählt, wenn die Reihenfolge stimmt."
+        text:
+          "Der zweite Regler: links informiert ein Satz (was es ist, was es kostet), rechts will er beeinflussen. Gezählt
+          wird wie vorher: ein wertendes Wort eine Stufe, ein Zusatzsatz zwei. Eine Stufe daneben zählt, wenn die
+          Reihenfolge stimmt."
       - type: vue-component
         id: regler-werbung
         component: Regler
@@ -103,7 +112,9 @@ blocks:
           - ["3: Der Stiefel im Laden, Preis 25 Euro.", "Sprecherin: „Jetzt im Laden.“"]
       - type: open-task
         id: spot
-        task: "Plane einen Spot mit vier Szenen für dein erfundenes Produkt. Schreib zu jeder Szene, was man sieht und was man hört."
+        task:
+          "Plane einen Spot mit vier Szenen für dein erfundenes Produkt. Schreib zu jeder Szene, was man sieht und was man
+          hört."
         points:
           - text: Jede Szene hat ein Bild und einen Ton.
             source: /werbung/wirkung-und-spot/#drehbuch

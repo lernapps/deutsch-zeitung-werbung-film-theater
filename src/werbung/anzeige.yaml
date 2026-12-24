@@ -15,7 +15,10 @@ blocks:
         image: images/anzeige-limo.svg
         source: eigene Zeichnung
         licence: CC-BY-4.0
-        alt: "Erfundene Werbeanzeige für die Limonade Blubberbirne. 1 Produktname. 2 Slogan „Ein Sommer in der Flasche“. 3 lachende Birne als Blickfang. 4 Produktbild der Flasche. 5 Angaben zu Saft, Menge und Preis. 6 Knopf mit „Hol sie dir!“."
+        alt:
+          "Erfundene Werbeanzeige für die Limonade Blubberbirne. 1 Produktname. 2 Slogan „Ein Sommer in der Flasche“. 3
+          lachende Birne als Blickfang. 4 Produktbild der Flasche. 5 Angaben zu Saft, Menge und Preis. 6 Knopf mit „Hol
+          sie dir!“."
         labels:
           - { x: 4, y: 8.4, text: Produktname }
           - { x: 4, y: 17, text: Slogan }
@@ -32,7 +35,9 @@ blocks:
         explanation: "Ein kurzer, einprägsamer Spruch, der zum Produkt gehört."
       - type: definition
         term: Blickfang
-        explanation: "Was den Blick zuerst festhält, zum Beispiel eine große Figur oder eine kräftige Farbe. Man sagt auch Eyecatcher."
+        explanation:
+          "Was den Blick zuerst festhält, zum Beispiel eine große Figur oder eine kräftige Farbe. Man sagt auch
+          Eyecatcher."
       - type: definition
         term: Superlativ
         explanation: "Die höchste Steigerungsform: die beste, das frischeste."
@@ -53,15 +58,15 @@ blocks:
         id: angabe-oder-wirkung
         text: "In der Anzeige steht „Mit 30 % Birnensaft, 0,5 Liter, 1,20 Euro“. Was tun diese Angaben?"
         options:
-          - text: Sie informieren, denn man kann sie nachprüfen.
-            correct: true
-            info: "Saftanteil, Menge und Preis kann man messen oder nachschauen."
           - text: Sie beeinflussen, weil alles in einer Anzeige Werbung ist.
             correct: false
             info: "Auch in Anzeigen stehen nachprüfbare Angaben. Frag bei jedem Satz neu."
           - text: Sie sind der Slogan der Marke.
             correct: false
             info: "Ein Slogan ist ein einprägsamer Spruch. Hier steht eine Liste von Angaben."
+          - text: Sie informieren, denn man kann sie nachprüfen.
+            correct: true
+            info: "Saftanteil, Menge und Preis kann man messen oder nachschauen."
         explanation: "Eine Anzeige mischt Angaben und Werbewirkung. Beides kannst du trennen."
   - type: section
     id: uebung
@@ -76,7 +81,9 @@ blocks:
             legend: false
             source: eigene Zeichnung
             licence: CC-BY-4.0
-            alt: "Anzeige mit sechs nummerierten Stellen: 1 große Schrift oben, 2 Zeile darunter, 3 lachende Frucht, 4 Flasche, 5 Zeile mit Zahlen, 6 roter Knopf."
+            alt:
+              "Anzeige mit sechs nummerierten Stellen: 1 große Schrift oben, 2 Zeile darunter, 3 lachende Frucht, 4 Flasche, 5
+              Zeile mit Zahlen, 6 roter Knopf."
             labels:
               - { x: 4, y: 8.4, text: Produktname }
               - { x: 4, y: 17, text: Slogan }

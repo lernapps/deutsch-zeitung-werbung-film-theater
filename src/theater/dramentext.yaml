@@ -101,7 +101,9 @@ blocks:
     title: Ein Monolog von Schiller
     blocks:
       - type: text
-        text: "Friedrich Schiller hat 1804 das Drama „Wilhelm Tell“ geschrieben. Tell musste auf Befehl des Landvogts Gessler einen Apfel vom Kopf seines Sohnes schießen. Jetzt wartet Tell allein an einem engen Weg auf Gessler."
+        text:
+          "Friedrich Schiller hat 1804 das Drama „Wilhelm Tell“ geschrieben. Tell musste auf Befehl des Landvogts Gessler
+          einen Apfel vom Kopf seines Sohnes schießen. Jetzt wartet Tell allein an einem engen Weg auf Gessler."
       - type: quote
         text: |
           *Tell tritt auf mit der Armbrust.*
@@ -122,12 +124,12 @@ blocks:
         id: monolog
         text: Warum ist das ein Monolog?
         options:
-          - text: Weil Tell allein ist und seine Gedanken ausspricht.
-            correct: true
-            info: "Niemand antwortet. So erfahren die Zuschauer, was er plant."
           - text: Weil Tell mit dem Landvogt redet.
             correct: false
             info: "Gessler ist noch nicht da."
+          - text: Weil Tell allein ist und seine Gedanken ausspricht.
+            correct: true
+            info: "Niemand antwortet. So erfahren die Zuschauer, was er plant."
           - text: Weil eine Erzählstimme berichtet, was Tell denkt.
             correct: false
             info: "In einem Drama erzählt keine Stimme. Tell spricht selbst."
@@ -154,4 +156,6 @@ blocks:
           - { left: "Figurenrede", right: "„Ich warte hier.“" }
           - { left: "Regieanweisung", right: "(schaut auf die Uhr)" }
           - { left: "Szenenangabe", right: "3. Szene. Ein Bahnsteig." }
-        explanation: "Die Szenenangabe ist eine besondere Regieanweisung am Anfang einer Szene: Sie sagt, wo und wann gespielt wird."
+        explanation:
+          "Die Szenenangabe ist eine besondere Regieanweisung am Anfang einer Szene: Sie sagt, wo und wann gespielt
+          wird."

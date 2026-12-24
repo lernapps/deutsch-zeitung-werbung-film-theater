@@ -81,15 +81,15 @@ blocks:
         id: angst
         text: "In der Erzählung steht „Lina hatte Angst“. Wie kann ein Drama das zeigen, ohne eine Erzählstimme?"
         options:
-          - text: Lina sagt leise, was sie fürchtet, oder eine Regieanweisung zeigt ihr Zögern.
-            correct: true
-            info: "Rede oder Handlung machen die Angst sichtbar."
           - text: Man schreibt „Lina hatte Angst“ als Figurenrede hinter ihren Namen.
             correct: false
             info: "So redet niemand über sich. Das wäre ein Erzählersatz als Rede."
           - text: Man lässt es weg, ein Drama kennt keine Gefühle.
             correct: false
             info: "Dramen zeigen Gefühle durch Rede und Handeln."
+          - text: Lina sagt leise, was sie fürchtet, oder eine Regieanweisung zeigt ihr Zögern.
+            correct: true
+            info: "Rede oder Handlung machen die Angst sichtbar."
         explanation: "Was die Erzählstimme sagt, muss eine Figur sagen oder man muss es sehen."
       - type: ordering
         id: szene-bauen

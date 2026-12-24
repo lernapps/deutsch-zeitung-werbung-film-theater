@@ -54,7 +54,8 @@ blocks:
     blocks:
       - type: definition
         term: Nachricht
-        explanation: "Ein Zeitungstext, der sachlich berichtet: Am Anfang stehen Wer, was, wann, wo (die W-Fragen), das Wichtigste zuerst."
+        explanation: "Ein Zeitungstext, der sachlich berichtet: Am Anfang stehen Wer, was, wann, wo (die W-Fragen), das
+          Wichtigste zuerst."
       - type: definition
         term: Kommentar
         explanation: "Ein namentlich gezeichneter Text, der eine Meinung zu einem aktuellen Ereignis sagt und begründet."
@@ -62,12 +63,12 @@ blocks:
         id: w-fragen-anfang
         text: Welcher Satz steht am besten am Anfang einer Nachricht?
         options:
-          - text: Viele Eltern waren am Ende sehr überrascht.
-            correct: false
-            info: "Wer, was, wann? Das erfährst du nicht."
           - text: Am Dienstag hat der Stadtrat in der Sitzung den neuen Radweg beschlossen.
             correct: true
             info: "Wer (der Stadtrat), was (Radweg beschlossen), wann (am Dienstag), wo (in der Sitzung)."
+          - text: Viele Eltern waren am Ende sehr überrascht.
+            correct: false
+            info: "Wer, was, wann? Das erfährst du nicht."
           - text: Der Radweg war ein langes Thema mit vielen Gesprächen.
             correct: false
             info: "Das ist Hintergrund. Er kommt später, wenn überhaupt."

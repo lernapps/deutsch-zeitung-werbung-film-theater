@@ -13,7 +13,9 @@ blocks:
         text: "Dieselbe Figur, verschiedene Höhen. Achte darauf, wo der Horizont liegt."
       - type: vue-component
         component: FilmKameraAnzeige
-        nojs: "Die Kamera zum Ausprobieren zeigt fünf Perspektiven: Vogelperspektive (senkrecht von oben), Aufsicht (schräg von oben), Normalsicht (Augenhöhe), Untersicht (schräg von unten), Froschperspektive (vom Boden aus)."
+        nojs:
+          "Die Kamera zum Ausprobieren zeigt fünf Perspektiven: Vogelperspektive (senkrecht von oben), Aufsicht (schräg von
+          oben), Normalsicht (Augenhöhe), Untersicht (schräg von unten), Froschperspektive (vom Boden aus)."
         props:
           art: perspektive
           einstellungen: { data: kamera }
@@ -38,12 +40,12 @@ blocks:
         id: kein-gesetz
         text: "Eine Figur ist in Untersicht gefilmt. Was kann man sicher sagen?"
         options:
-          - text: Sie ist im Film der Bösewicht.
-            correct: false
-            info: "Untersicht allein sagt nicht, wer gut oder böse ist."
           - text: Die Kamera schaut von unten; sie kann dadurch groß wirken.
             correct: true
             info: "Die Höhe sieht man. Die Wirkung hängt auch von Handlung, Ton und Schnitt ab."
+          - text: Sie ist im Film der Bösewicht.
+            correct: false
+            info: "Untersicht allein sagt nicht, wer gut oder böse ist."
           - text: Sie wirkt immer mächtig.
             correct: false
             info: "Sie kann mächtig wirken, muss es aber nicht. Ein Kind, das auf der Leiter steht, kann auch komisch wirken."
@@ -93,7 +95,9 @@ blocks:
     blocks:
       - type: open-task
         id: absicht
-        task: "Ein Film zeigt, wie ein Kind zum ersten Mal allein vor die Klasse tritt. Wähle Größe und Perspektive für das Kind und für die Klasse und begründe beides."
+        task:
+          "Ein Film zeigt, wie ein Kind zum ersten Mal allein vor die Klasse tritt. Wähle Größe und Perspektive für das Kind
+          und für die Klasse und begründe beides."
         points:
           - text: Ich nenne für beide Bilder eine Größe und eine Perspektive.
             source: /kamera/perspektive/#regel

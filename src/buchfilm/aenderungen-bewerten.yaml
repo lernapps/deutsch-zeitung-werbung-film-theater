@@ -10,17 +10,18 @@ blocks:
     title: Urteilen mit Grund
     blocks:
       - type: text
-        text: "Sag nicht nur „Der Film ist schlechter“. Nenne die Änderung und erkläre, was sie mit Figur, Handlung oder Spannung macht."
+        text: "Sag nicht nur „Der Film ist schlechter“. Nenne die Änderung und erkläre, was sie mit Figur, Handlung oder
+          Spannung macht."
       - type: single-choice
         id: urteil
         text: "Welches Urteil über die Änderung „Jonna liest die Briefe allein statt mit ihrem Bruder“ ist begründet?"
         options:
-          - text: Der Film ist doof, weil er nicht wie das Buch ist.
-            correct: false
-            info: "Das sagt nur, dass er anders ist, nicht was das bewirkt."
           - text: Jonna wirkt dadurch selbstständiger, aber die Versöhnung mit dem Bruder fällt weg.
             correct: true
             info: "Änderung und Wirkung stehen beide da, auch ein Verlust."
+          - text: Der Film ist doof, weil er nicht wie das Buch ist.
+            correct: false
+            info: "Das sagt nur, dass er anders ist, nicht was das bewirkt."
           - text: Der Film ist besser, weil er neuer ist.
             correct: false
             info: "Neu ist kein Grund für gut."

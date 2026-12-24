@@ -12,7 +12,9 @@ blocks:
     title: In welches Ressort?
     blocks:
       - type: text
-        text: "Eine Zeitung hat **Ressorts**, Abteilungen mit eigenen Seiten: Politik, Wirtschaft, Sport, Kultur, Lokales. Lokales heißt: was vor allem den Ort betrifft."
+        text:
+          "Eine Zeitung hat **Ressorts**, Abteilungen mit eigenen Seiten: Politik, Wirtschaft, Sport, Kultur, Lokales.
+          Lokales heißt: was vor allem den Ort betrifft."
       - type: definition
         term: Ressort
         explanation: "Eine Abteilung der Zeitung für ein Themengebiet."
@@ -75,15 +77,15 @@ blocks:
         id: fehler-online
         text: "In einem Online-Artikel steht plötzlich eine neue Zahl. Unten: „aktualisiert um 14 Uhr“. Was bedeutet das?"
         options:
-          - text: Die Zeitung hat den Text nachträglich geändert und sagt es.
-            correct: true
-            info: "Online kann man ändern. Ein Hinweis macht es sichtbar."
           - text: Die gedruckte Ausgabe wurde heute neu gedruckt.
             correct: false
             info: "Gedrucktes ändert sich nicht mehr."
           - text: Jemand hat den Text heimlich umgeschrieben, ohne dass man es merkt.
             correct: false
             info: "Der Hinweis „aktualisiert“ macht die Änderung gerade sichtbar."
+          - text: Die Zeitung hat den Text nachträglich geändert und sagt es.
+            correct: true
+            info: "Online kann man ändern. Ein Hinweis macht es sichtbar."
         explanation: "Online-Texte können nachträglich geändert werden. Seriöse Redaktionen weisen darauf hin."
       - type: single-choice
         id: breaking
