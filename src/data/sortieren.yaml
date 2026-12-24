@@ -1,0 +1,137 @@
+# Schlagzeilen und Ressorts. Alles erfunden. JSON ist gültiges YAML.
+[
+  {
+    "id": "ressorts",
+    "auftrag": "Die Redaktion sortiert neue Schlagzeilen.",
+    "faecher":
+      [
+        { "id": "politik", "name": "Politik" },
+        { "id": "wirtschaft", "name": "Wirtschaft" },
+        { "id": "sport", "name": "Sport" },
+        { "id": "kultur", "name": "Kultur" },
+        { "id": "lokales", "name": "Lokales" },
+      ],
+    "karten":
+      [
+        {
+          "id": "po1",
+          "text": "Parlament streitet über {thema}",
+          "fach": "politik",
+          "hinweis": "Geht es um Gesetze und Regierung für das ganze Land?",
+          "woerter": [{ "name": "thema", "werte": "ein neues Schulgesetz|die Renten|den Klimaschutz" }],
+        },
+        {
+          "id": "po2",
+          "text": "Regierung stellt Plan für {thema} vor",
+          "fach": "politik",
+          "hinweis": "Wer entscheidet hier für das ganze Land?",
+          "woerter": [{ "name": "thema", "werte": "mehr Lehrkräfte|neue Bahnstrecken|günstigere Wohnungen" }],
+        },
+        {
+          "id": "wi1",
+          "text": "{firma} schafft {zahl} neue Arbeitsplätze",
+          "fach": "wirtschaft",
+          "hinweis": "Geht es um Firmen, Geld und Arbeit?",
+          "woerter":
+            [
+              { "name": "firma", "werte": "Die Möbelfabrik Hartholz|Die Gärtnerei Sonnenblatt" },
+              { "name": "zahl", "werte": "40|60|120" },
+            ],
+        },
+        {
+          "id": "wi2",
+          "text": "{ware} wird im Land deutlich teurer",
+          "fach": "wirtschaft",
+          "hinweis": "Geht es um Preise und das Geld der Menschen?",
+          "woerter": [{ "name": "ware", "werte": "Brot|Strom|Benzin" }],
+        },
+        {
+          "id": "sp1",
+          "text": "{team} gewinnt {ergebnis} gegen {gegner}",
+          "fach": "sport",
+          "hinweis": "Geht es um ein Spiel oder einen Wettkampf?",
+          "woerter":
+            [
+              { "name": "team", "werte": "Die Mädchenmannschaft|Der TSV Lindenfeld|Die 8b" },
+              { "name": "ergebnis", "werte": "3 : 1|2 : 0|4 : 2" },
+              { "name": "gegner", "werte": "Grünberg|Ebersbach|die 8a" },
+            ],
+        },
+        {
+          "id": "sp2",
+          "text": "Läuferin aus {ort} knackt Bestzeit",
+          "fach": "sport",
+          "hinweis": "Geht es um eine sportliche Leistung?",
+          "woerter": [{ "name": "ort", "werte": "Lindenfeld|Grünberg|Ebersbach" }],
+        },
+        {
+          "id": "ku1",
+          "text": "Theatergruppe zeigt „{stueck}“ in der Aula",
+          "fach": "kultur",
+          "hinweis": "Geht es um Bühne, Musik, Bücher oder Kunst?",
+          "woerter":
+            [{ "name": "stueck", "werte": "Der verlorene Schlüssel|Die Nacht im Museum|Das große Missverständnis" }],
+        },
+        {
+          "id": "ku2",
+          "text": "{kuenstler} stellt Bilder im Rathaus aus",
+          "fach": "kultur",
+          "hinweis": "Geht es um Kunst und Ausstellungen?",
+          "woerter": [{ "name": "kuenstler", "werte": "Malerin Nora Klee|Die Kunst-AG|Fotograf Ali Demir" }],
+        },
+        {
+          "id": "lo1",
+          "text": "{ort}: {strasse} wird für zwei Wochen gesperrt",
+          "fach": "lokales",
+          "hinweis": "Geht es um etwas, das vor allem den Ort betrifft?",
+          "woerter":
+            [
+              { "name": "ort", "werte": "Lindenfeld|Grünberg|Ebersbach" },
+              { "name": "strasse", "werte": "Die Gartenstraße|Die Brückengasse|Der Kirchweg" },
+            ],
+        },
+        {
+          "id": "lo2",
+          "text": "Neuer Spielplatz im Stadtpark von {ort} eröffnet",
+          "fach": "lokales",
+          "hinweis": "Wo passiert es, und wen betrifft es?",
+          "woerter": [{ "name": "ort", "werte": "Lindenfeld|Grünberg|Ebersbach" }],
+        },
+        {
+          "id": "lo3",
+          "text": "{ort}: Enten ziehen ins Rathaus ein",
+          "fach": "lokales",
+          "hinweis": "Wo passiert es?",
+          "woerter": [{ "name": "ort", "werte": "Lindenfeld|Grünberg|Ebersbach" }],
+          "grenzfall": "Selten geht es so lustig zu. Weil es im Ort passiert, gehört die Meldung trotzdem zu Lokales.",
+        },
+        {
+          "id": "g1",
+          "text": "Stadtrat von {ort} beschließt Geld für neue Sporthalle",
+          "fach": "lokales",
+          "hinweis": "Wer entscheidet, und wo? Und worum geht es?",
+          "woerter": [{ "name": "ort", "werte": "Lindenfeld|Grünberg|Ebersbach" }],
+          "auch": "sport",
+          "grenzfall": "Der Stadtrat entscheidet für den Ort, also Lokales. Weil es um eine Sporthalle geht, passt auch Sport.",
+        },
+        {
+          "id": "g2",
+          "text": "Bürgerbus in {ort} fährt wegen knapper Kasse nur noch dreimal",
+          "fach": "lokales",
+          "hinweis": "Betrifft es vor allem den Ort oder das ganze Land?",
+          "woerter": [{ "name": "ort", "werte": "Lindenfeld|Grünberg|Ebersbach" }],
+          "auch": "wirtschaft",
+          "grenzfall": "Es trifft die Menschen im Ort, also Lokales. Es geht auch ums Geld, darum passt Wirtschaft.",
+        },
+        {
+          "id": "g3",
+          "text": "Schulorchester spielt zum Stadtfest in {ort}",
+          "fach": "kultur",
+          "hinweis": "Was steht im Mittelpunkt: Musik oder die Stadt?",
+          "woerter": [{ "name": "ort", "werte": "Lindenfeld|Grünberg|Ebersbach" }],
+          "auch": "lokales",
+          "grenzfall": "Musik gehört zu Kultur, und das Fest ist in der Stadt, also passt auch Lokales.",
+        },
+      ],
+  },
+]

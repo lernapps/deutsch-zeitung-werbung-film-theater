@@ -8,7 +8,7 @@ intro: |
   Entscheidungen zu erkennen: wo ein Text informiert und wo er wertet, wie Werbung beeinflusst, wohin die Kamera
   schaut und wie ein Drama gebaut ist. Alle Zeitungen, Marken, Filme und Personen sind erfunden.
 languages: [de]
-chapters: [nachricht]
+chapters: [nachricht, zeitung]
 sources:
   - title: Lernlandkarte Deutsch (lernapps.net)
     url: https://lernapps.net/apps/map/deutsch/
@@ -18,7 +18,8 @@ scope:
     und Reportage: Ein Text informiert, wenn er sagt, was geschehen ist, und wertet, wenn er zeigt, wie jemand das
     findet. Signale sind wertende Adjektive, Wörter wie „endlich“, „leider“ oder „zum Glück“, Superlative, Übertreibungen
     und Aufforderungen. Die Nachricht berichtet sachlich, der Kommentar sagt begründet die Meinung einer genannten Person,
-    die Reportage macht ein wirkliches Ereignis miterlebbar.
+    die Reportage macht ein wirkliches Ereignis miterlebbar. In Kapitel 2 geht es um die Titelseite (Aufmacher,
+    Schlagzeile, Vorspann), die Ressorts und die Online-Zeitung.
   out:
     - Einen Kommentar oder eine Reportage als längeren Text bewerten oder benoten
     - Argumentationen untersuchen, Falschmeldungen prüfen, Manipulation durch Sprache

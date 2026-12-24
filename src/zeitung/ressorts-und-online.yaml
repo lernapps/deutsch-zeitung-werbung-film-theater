@@ -1,0 +1,123 @@
+title: Ressorts und Online
+description: "Schlagzeilen in Ressorts sortieren und die Online-Zeitung mit der gedruckten vergleichen."
+competencies: [zeitung-aufbau]
+scope: |
+  Zeitungen ordnen ihre Texte in Ressorts (Abteilungen) wie Politik, Wirtschaft, Sport, Kultur und Lokales. Eine
+  Meldung kann zu zwei Ressorts passen. Online-Zeitungen werden laufend aktualisiert, haben Menüs statt Seiten, Links
+  zu anderen Texten und oft Kommentarfelder. Gedruckte Zeitungen erscheinen an festen Tagen und ändern sich nach dem
+  Druck nicht.
+blocks:
+  - type: section
+    id: ressorts
+    title: In welches Ressort?
+    blocks:
+      - type: text
+        text: "Eine Zeitung hat **Ressorts**, Abteilungen mit eigenen Seiten: Politik, Wirtschaft, Sport, Kultur, Lokales. Lokales heißt: was vor allem den Ort betrifft."
+      - type: definition
+        term: Ressort
+        explanation: "Eine Abteilung der Zeitung für ein Themengebiet."
+      - type: vue-component
+        id: schlagzeilen
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          anzahl: 6
+          texte:
+            karte: "Wähle zu jeder Schlagzeile ein Ressort."
+            falsch: "Falsche Zuordnungen: {n}. Schau auf „{karte}“: „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: "Wähle bei jeder Schlagzeile ein Ressort."
+            grenzfall: "Bei diesen passt mehr als ein Ressort oder es ist knifflig:"
+        examples:
+          accepted:
+            [
+              {
+                answer:
+                  {
+                    "wi2": "wirtschaft",
+                    "ku2": "kultur",
+                    "g3": "kultur",
+                    "sp1": "sport",
+                    "po2": "politik",
+                    "g2": "lokales",
+                  },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer:
+                  {
+                    "wi2": "kultur",
+                    "ku2": "kultur",
+                    "g3": "kultur",
+                    "sp1": "sport",
+                    "po2": "politik",
+                    "g2": "lokales",
+                  },
+                seed: 1,
+              },
+            ]
+  - type: section
+    id: online
+    title: Gedruckt und online
+    blocks:
+      - type: table
+        caption: Wie unterscheiden sich gedruckte und Online-Zeitung?
+        header: [Vergleich, gedruckt, online]
+        rows:
+          - [Erscheinen, an festen Tagen, "jederzeit, oft mehrmals am Tag"]
+          - [Ändern, nach dem Druck nicht mehr, Texte werden aktualisiert]
+          - [Ordnung, Seiten und Ressorts, "Menü, Startseite und Suche"]
+          - [Zusätze, Fotos, "Links, Videos, Kommentare"]
+      - type: single-choice
+        id: fehler-online
+        text: "In einem Online-Artikel steht plötzlich eine neue Zahl. Unten: „aktualisiert um 14 Uhr“. Was bedeutet das?"
+        options:
+          - text: Die Zeitung hat den Text nachträglich geändert und sagt es.
+            correct: true
+            info: "Online kann man ändern. Ein Hinweis macht es sichtbar."
+          - text: Die gedruckte Ausgabe wurde heute neu gedruckt.
+            correct: false
+            info: "Gedrucktes ändert sich nicht mehr."
+          - text: Jemand hat den Text heimlich umgeschrieben, ohne dass man es merkt.
+            correct: false
+            info: "Der Hinweis „aktualisiert“ macht die Änderung gerade sichtbar."
+        explanation: "Online-Texte können nachträglich geändert werden. Seriöse Redaktionen weisen darauf hin."
+      - type: single-choice
+        id: breaking
+        text: "Um 10 Uhr passiert etwas Wichtiges in der Stadt. Wer kann es noch heute Vormittag berichten?"
+        options:
+          - text: Die gedruckte Zeitung, die morgens erschienen ist.
+            correct: false
+            info: "Sie war schon gedruckt, als es passierte."
+          - text: Die Online-Zeitung.
+            correct: true
+            info: "Sie kann jederzeit etwas Neues veröffentlichen."
+          - text: Keine von beiden, erst am nächsten Tag.
+            correct: false
+            info: "Online geht es sofort."
+        explanation: "Online ist schneller, gedruckt ist abgeschlossen."
+  - type: section
+    id: selbst
+    title: Deine Titelseite
+    blocks:
+      - type: open-task
+        id: titelseite-planen
+        task: |
+          Plane die Titelseite für den Pausenfunk. Drei Meldungen liegen vor: die neue Schulbibliothek öffnet, die 8b
+          hat ein Fußballturnier gewonnen, ein Kaugummi klebt unter einem Tisch. Wähle den Aufmacher, schreib Schlagzeile,
+          Dachzeile und Vorspann dazu und nenne zwei Ressorts für die anderen Seiten.
+        points:
+          - text: Mein Aufmacher ist neu und betrifft viele, und ich kann sagen, warum.
+            source: /zeitung/titelseite/#regel
+          - text: Die Schlagzeile ist kurz, die Dachzeile ordnet sie ein.
+            source: /zeitung/titelseite/#regel
+          - text: Der Vorspann sagt in zwei Sätzen das Wichtigste (wer, was, wann, wo).
+            source: /zeitung/titelseite/#regel
+          - text: Ich habe zwei passende Ressorts genannt.
+            source: /zeitung/ressorts-und-online/#ressorts
+        solution: |
+          Aufmacher ist die Bibliothek, denn alle können sie nutzen. Dachzeile: „Neue Schulbibliothek“. Schlagzeile:
+          „Lesen erlaubt“. Vorspann: „Seit Montag ist die neue Bibliothek im Erdgeschoss geöffnet. Alle Klassen dürfen
+          dort in der großen Pause lesen.“ Ressorts: Sport (Turnier), Lokales.

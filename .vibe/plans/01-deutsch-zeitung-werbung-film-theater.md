@@ -269,7 +269,7 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
       and wait. A change: change the pattern first.
       Creator: Ja, die anderen Seiten folgen diesem Muster. (Orchestrator) Sortieren nach Länge unter 15 % bringen.
 - [x] Kapitel 1 fertig: Steckbrief kopieren; Wiederholung, nachricht-und-kommentar, reportage.
-- [ ] Kapitel 2 Zeitung: Sortieren kopieren und um Bauplan erweitern; titelseite mit gezeichneter Titelseite, ressorts-und-online.
+- [x] Kapitel 2 Zeitung: Sortieren kopieren und um Bauplan erweitern; titelseite mit gezeichneter Titelseite, ressorts-und-online.
 - [ ] Kapitel 3 Werbung: Wiederholung, anzeige, wirkung-und-spot mit gezeichneten Anzeigen.
 - [ ] Kapitel 4 Kamera: FilmKamera bauen; einstellungsgroessen, perspektive.
 - [ ] Kapitel 5 Schnitt und Ton: Wiederholung, schnitt-und-montage, ton mit Storyboards.
