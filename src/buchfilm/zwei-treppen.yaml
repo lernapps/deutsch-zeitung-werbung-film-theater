@@ -20,19 +20,11 @@ blocks:
               Bruder davon erzählen soll. Sie hat Angst, dass er lacht, und schweigt. Am nächsten Tag erzählt ihr die
               Nachbarin, dass der Opa mit dem Kompass am See nach vermissten Sachen suchte. Darauf rudert Jonna allein
               auf den ruhigen See. Sie findet eine Blechdose mit Briefen. Zu Hause zeigt sie die Briefe ihrem Bruder."
-      # reading-text
-      - type: example
-        title: "Das Buch „Das Baumhaus“"
-        blocks:
-          - type: text
-            text:
-              "Emil und seine Freundin Lia bauen ein Baumhaus. Ein Sturm reißt das Dach ab. Emil ist so wütend, dass er denkt:
-              Nie wieder! Dann bringt Lia neue Bretter und bietet ihm Hilfe an. Zusammen bauen sie das Dach wieder auf."
       - type: text
         text:
-          "In der Medienwoche hat die Klasse diese zwei erfundenen Bücher verfilmt. Eine **Handlungstreppe** zeigt die
-          Schritte der Handlung nacheinander, Stufe für Stufe. Der **Höhepunkt** ist der Schritt, bei dem am meisten auf
-          dem Spiel steht. Ordne die Schritte aus „Der Kompass“."
+          "In der Medienwoche hat die Klasse zwei erfundene Bücher verfilmt. Eine **Handlungstreppe** zeigt die Schritte der
+          Handlung nacheinander, Stufe für Stufe. Der **Höhepunkt** ist der Schritt, bei dem am meisten auf dem Spiel
+          steht und noch ungewiss ist, wie es ausgeht. Ordne die Schritte aus „Der Kompass“."
       - type: vue-component
         id: buch-treppe
         component: Handlungstreppe
@@ -98,6 +90,14 @@ blocks:
     id: uebung
     title: Buch und Film Schritt für Schritt
     blocks:
+      # reading-text
+      - type: example
+        title: "Das Buch „Das Baumhaus“"
+        blocks:
+          - type: text
+            text:
+              "Emil und seine Freundin Lia bauen ein Baumhaus. Ein Sturm reißt das Dach ab. Emil ist so wütend, dass er denkt:
+              Nie wieder! Dann bringt Lia neue Bretter und bietet ihm Hilfe an. Zusammen bauen sie das Dach wieder auf."
       - type: vue-component
         id: vergleich
         component: Treppenvergleich

@@ -56,9 +56,10 @@ blocks:
     blocks:
       - type: text
         text:
-          "Der zweite Regler: links informiert ein Satz (was es ist, was es kostet), rechts will er beeinflussen. Gezählt
-          wird wie vorher: ein wertendes Wort eine Stufe (auch ein Verstärker wie „wirklich“), ein Zusatzsatz zwei. Eine
-          Stufe daneben zählt, wenn die Reihenfolge stimmt."
+          "So siehst du, welche Wörter dich in einer Anzeige lenken wollen. Der zweite Regler: links informiert ein Satz
+          (was es ist, was es kostet), rechts will er beeinflussen. Gezählt wird wie vorher: ein wertendes Wort eine
+          Stufe (auch beim Preis, etwa „nur“ oder „unschlagbare“), ein Zusatzsatz zwei. Eine Stufe daneben zählt, wenn
+          die Reihenfolge stimmt."
       - type: vue-component
         id: regler-werbung
         component: Regler

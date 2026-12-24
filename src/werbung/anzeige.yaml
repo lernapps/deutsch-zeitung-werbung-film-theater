@@ -160,15 +160,16 @@ blocks:
       - type: open-task
         id: zwei-mittel
         task:
-          "„Stark wie ein Bär, lecker wie nie: Brummi-Müsli, iss es früh!“ Welche Mittel stecken darin? Nenne mindestens
-          zwei und zeige je die Stelle."
+          "„Brummi-Müsli: stark wie ein Bär! Greif zu und mach die Schüssel leer!“ Welche Mittel stecken darin? Nenne
+          mindestens zwei und zeige je die Stelle."
         points:
           - text: Ich habe mindestens zwei Mittel mit ihrem Namen genannt.
             source: /werbung/anzeige/#regel
           - text: Zu jedem Mittel habe ich die Wörter zitiert.
             source: /werbung/anzeige/#regel
-        solution: "Vergleich: „stark wie ein Bär“. Reim: „nie“ und „früh“ klingen ähnlich. Aufforderung: „iss es früh“.
-          Alliteration: „Brummi“ und „Bär“."
+        solution:
+          "Vergleich: „stark wie ein Bär“. Reim: „Bär“ und „leer“ klingen am Ende ähnlich. Aufforderung: „Greif zu“ und
+          „mach die Schüssel leer“. Alliteration: „Brummi“ und „Bär“."
   - type: section
     id: selbst
     title: Dein Werbeslogan

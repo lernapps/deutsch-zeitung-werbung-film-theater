@@ -44,15 +44,15 @@ Wiederholungsseiten (`das-brauchst-du`): nachricht (textfunktionen), werbung (ve
 | Ordner | Werkzeug und Daten |
 |---|---|
 | nachricht | `Regler` (Bauplan `regler-bauplaene-zeitung`, Fassungen `regler-fassungen-texte`), `MarkingExercise`, `Steckbrief` (`steckbriefe`, `steckbrief-karten`) |
-| zeitung | gezeichnete Titelseite `images/titelseite.svg` (`labelled-figure`), `Sortieren` Runde `ressorts` |
+| zeitung | gezeichnete Titelseite `images/titelseite.svg` (`labelled-figure`), `Sortieren` Runde `ressorts` (6 Ressorts, Tabelle Ressort/Frage auf der Seite) |
 | werbung | Anzeige `images/anzeige-limo.svg`, `Sortieren` Runde `werbesprache`, `Regler` „informieren – beeinflussen“ (`regler-bauplaene-werbung`, `meldungen-werbung`), Drehbuch-Tabelle |
 | kamera | `FilmKamera`, `FilmKameraAnzeige`, `KameraBild` (`kamera`, `meldungen-kamera`) |
-| schnitt | `Sortieren` Runden `montage` und `ton`, `images/storyboard.svg` |
-| buchfilm | `Handlungstreppe` (`buchfilm-handlungen`), `Treppenvergleich` (`buchfilm-vergleich`), `Figurenkarte` (`figurenkarten-buchfilm`) |
-| theater | `Sortieren` Runde `drama`, Auszug „Wilhelm Tell“ 4,3 (`quote`), `Steckbrief` Drama/Erzählung |
+| schnitt | `Sortieren` Runden `montage` (mit Schuss und Gegenschuss) und `ton`, `images/storyboard.svg` |
+| buchfilm | `Handlungstreppe` (`buchfilm-handlungen`), `Treppenvergleich` (`buchfilm-vergleich`), `Figurenkarte` (`figurenkarten-buchfilm`), `Sortieren` Runde `figurvergleich` |
+| theater | `Sortieren` Runden `drama` und `umschreiben`, Auszug „Wilhelm Tell“ 4,3 (`quote`), `Steckbrief` Drama/Erzählung |
 
 Herkunft der Kopien steht im Kopf jeder Datei. Neu in dieser App: `FilmKamera`, `KameraBild`, `FilmKameraAnzeige`,
-`Treppenvergleich`; erweitert: `Regler` (Bauplan), `Sortieren` (`woerter`). Alle Komponenten speichern nichts.
+`Treppenvergleich`; erweitert: `Regler` (Bauplan), `Sortieren` (`woerter`, `frei`), `KameraBild` hat zwei Motive (`weg`, `bahnsteig`). Alle Komponenten speichern nichts.
 
 ## Terminology
 
@@ -70,6 +70,9 @@ Herkunft der Kopien steht im Kopf jeder Datei. Neu in dieser App: `FilmKamera`, 
 - **Ablesen:** `FilmKamera` (Einstellungsgröße, Perspektive).
 - **Ordnen/Vergleichen:** `Handlungstreppe`, `Treppenvergleich`, `Figurenkarte`.
 - **Pflichtfrage:** `single-choice` mit drei Optionen, richtige Position wechselt, Ablenker aus demselben Text.
+- **Nicht zu leicht:** Keine falsche Antwort mit „immer“, „nie“, „sicher“, „alle“, „gar“ (Test). Karten wiederholen
+  weder Wörter der Erklärung noch den Namen des Fachs. Wo ein Fach je Karte den Rest verraten würde: `frei: ja`.
+  Zuordnungen verlangen eine Anwendung, nicht die Zeile der Tabelle.
 - **Offen:** `open-task` mit 3–5 Kontrollpunkten und Musterlösung am Kapitelende.
 - `reason`-Vorlagen mit Platzhaltern in `src/data/`, sie nennen Signal oder Probe, nie die Lösung.
 
@@ -115,4 +118,6 @@ https://projekt-gutenberg.org/authors/friedrich-schiller/books/friedrich-schille
 - Ordnen darf nicht allein nach der Länge gehen: `Regler.test.ts` misst den Anteil (< 15 %).
 - Die richtige Antwort steht nicht immer an derselben Stelle; Optionen je Frage gleich viele.
 - Datendateien müssen Listen sein; Texte für Komponenten, die ein Objekt erwarten (`Steckbrief`), stehen in der Seite.
+- Neue Karten oder Signale verschieben die Beispielantworten (`examples`, Seed 1): neu berechnen.
+- Ein Reim im Beispiel muss sich wirklich reimen; laut sprechen.
 - YAML in Flussschreibweise: Werte mit Komma in Anführungszeichen setzen.
