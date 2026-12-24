@@ -39,6 +39,21 @@ Wiederholungsseiten (`das-brauchst-du`): nachricht (textfunktionen), werbung (ve
 - Absurde Sätze nur in generierten Übungen (etwa einer von sieben), nie in Erklärungen.
 - Jede Seite hat `scope` (wegen `open-task`); `src/app.yaml` hat `scope` mit `out`.
 
+## Built per chapter
+
+| Ordner | Werkzeug und Daten |
+|---|---|
+| nachricht | `Regler` (Bauplan `regler-bauplaene-zeitung`, Fassungen `regler-fassungen-texte`), `MarkingExercise`, `Steckbrief` (`steckbriefe`, `steckbrief-karten`) |
+| zeitung | gezeichnete Titelseite `images/titelseite.svg` (`labelled-figure`), `Sortieren` Runde `ressorts` |
+| werbung | Anzeige `images/anzeige-limo.svg`, `Sortieren` Runde `werbesprache`, `Regler` „informieren – beeinflussen“ (`regler-bauplaene-werbung`, `meldungen-werbung`), Drehbuch-Tabelle |
+| kamera | `FilmKamera`, `FilmKameraAnzeige`, `KameraBild` (`kamera`, `meldungen-kamera`) |
+| schnitt | `Sortieren` Runden `montage` und `ton`, `images/storyboard.svg` |
+| buchfilm | `Handlungstreppe` (`buchfilm-handlungen`), `Treppenvergleich` (`buchfilm-vergleich`), `Figurenkarte` (`figurenkarten-buchfilm`) |
+| theater | `Sortieren` Runde `drama`, Auszug „Wilhelm Tell“ 4,3 (`quote`), `Steckbrief` Drama/Erzählung |
+
+Herkunft der Kopien steht im Kopf jeder Datei. Neu in dieser App: `FilmKamera`, `KameraBild`, `FilmKameraAnzeige`,
+`Treppenvergleich`; erweitert: `Regler` (Bauplan), `Sortieren` (`woerter`). Alle Komponenten speichern nichts.
+
 ## Terminology
 
 - Anrede: „du“. Einfache Sprache, Fachwörter beim ersten Auftreten erklären und als `definition` ins Glossar.
@@ -49,7 +64,7 @@ Wiederholungsseiten (`das-brauchst-du`): nachricht (textfunktionen), werbung (ve
 
 ## Exercise patterns
 
-- **Einschätzen:** `vue-component` `Regler` (Daten `src/data/regler-*.yaml`). Prüft Stufe ±1 und Reihenfolge. In `reihe` darf Ordnen nach der Länge nicht zum Ziel führen (Test).
+- **Einschätzen:** `vue-component` `Regler` (Daten `src/data/regler-*.yaml`; Bauplan: Sachaussage + Signale mit Gewicht, Stufe = 1 + Summe). Prüft Stufe ±1 und Reihenfolge. In `reihe` darf Ordnen nach der Länge nicht zum Ziel führen (Test).
 - **Zuordnen:** `Steckbrief` (Merkmale, Textstellen) und `Sortieren` (Karten in Fächer).
 - **Markieren:** `MarkingExercise` (K-16 der Plattform).
 - **Ablesen:** `FilmKamera` (Einstellungsgröße, Perspektive).
@@ -60,8 +75,9 @@ Wiederholungsseiten (`das-brauchst-du`): nachricht (textfunktionen), werbung (ve
 
 ## Figures
 
-Selbst gezeichnete SVG in `src/images/` (Titelseite, Anzeigen, Storyboards, Kameraszenen), Lizenz CC0-1.0,
-Quelle „eigene Zeichnung“; Alt-Text beschreibt, ohne die Lösung zu verraten. Keine fremden Logos oder Fotos.
+Selbst gezeichnete SVG in `src/images/` (Titelseite, Anzeige, Storyboard) und in `KameraBild.vue` (Kameraszenen),
+Lizenz CC-BY-4.0, Quelle „eigene Zeichnung“. In Zuordnungsübungen `legend: false`; der Alt-Text nennt, was zu sehen ist
+(auch wenn das hilft, sonst wäre die Zeichnung nicht zugänglich). Keine fremden Logos oder Fotos.
 
 ## Sources
 
@@ -84,7 +100,9 @@ Je Begriff an diesen Seiten geprüft (gelesen 2026-12-24 von einem Rechercheagen
 
 Entscheidungen aus den Abweichungen: Einstellungsgrößen „Amerikanisch“ ab etwa Hüfte/Oberschenkel; Halbnah und
 Amerikanisch nicht als trennscharfe Frage gegeneinander. „Spitzmarke“ kommt nicht vor. Wirkung immer als „kann wirken“.
-Zitiert werden nur gemeinfreie Theatertexte.
+Zitiert werden nur gemeinfreie Theatertexte: Schiller, „Wilhelm Tell“, 4. Aufzug, 3. Szene, Wortlaut nach
+https://projekt-gutenberg.org/authors/friedrich-schiller/books/friedrich-schiller-wilhelm-tell/chapter/15 (gelesen
+2026-12-24).
 
 ## Adding a chapter or round
 
@@ -93,4 +111,7 @@ Zitiert werden nur gemeinfreie Theatertexte.
 
 ## Rules learned from mistakes
 
-None yet.
+- Ordnen darf nicht allein nach der Länge gehen: `Regler.test.ts` misst den Anteil (< 15 %).
+- Die richtige Antwort steht nicht immer an derselben Stelle; Optionen je Frage gleich viele.
+- Datendateien müssen Listen sein; Texte für Komponenten, die ein Objekt erwarten (`Steckbrief`), stehen in der Seite.
+- YAML in Flussschreibweise: Werte mit Komma in Anführungszeichen setzen.
