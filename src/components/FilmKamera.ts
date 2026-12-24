@@ -34,6 +34,8 @@ export interface Task {
   art: Art;
   ziel: string;
   optionen: string[];
+  /** Nur Einstellungsgrößen: welche Szene gezeichnet wird. */
+  motiv: "weg" | "bahnsteig";
   /** Alle richtigen Antworten (zwei Größen, die ineinander übergehen, gelten beide). */
   erlaubt: string[];
 }
@@ -66,7 +68,8 @@ export function generate(seed: number, props: KameraProps): Task {
   }
   const optionen = mischen([ziel, ...wahl], next);
   const erlaubt = [ziel, ...(UEBERGANG[ziel] ? [UEBERGANG[ziel]] : [])];
-  return { modus: props.modus, art: props.art, ziel, optionen, erlaubt };
+  const motiv = next() < 0.5 ? "weg" : "bahnsteig";
+  return { modus: props.modus, art: props.art, ziel, optionen, erlaubt, motiv };
 }
 
 export function check(task: Task, answer: Answer | undefined): boolean {

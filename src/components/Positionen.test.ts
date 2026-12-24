@@ -30,3 +30,12 @@ it("verteilt die richtige Antwort über alle Stellen", () => {
   expect(laengste / alle.length).toBeLessThan(0.45);
   for (const n of zahl) expect(n / alle.length).toBeLessThan(0.45);
 });
+
+it("verrät die richtige Antwort nicht durch Wörter wie „immer“ oder „nie“ in den falschen", () => {
+  const absolut = /\b(immer|nie|niemals|sicher|alle[ns]?|jede[rsn]?|gar|genau gleich)\b/i;
+  const verraeter = Object.entries(seiten)
+    .filter(([pfad]) => !pfad.startsWith("../data/"))
+    .flatMap(([, text]) => fragen(parse(text as string)))
+    .flatMap((f) => f.options.filter((o) => !o.correct && absolut.test(o.text)).map((o) => o.text));
+  expect(verraeter).toEqual([]);
+});

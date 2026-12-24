@@ -6,6 +6,64 @@ scope: |
   muss gesagt oder gezeigt werden. Beim Umschreiben wird aus dem Erzählersatz eine Regieanweisung oder eine Rede.
 blocks:
   - type: section
+    id: regel
+    title: Vom Erzählen zum Spielen
+    blocks:
+      - type: example
+        title: So wird umgeschrieben
+        blocks:
+          - type: text
+            text: |
+              **Erzählt:** Lina stand vor der Tür und hatte Angst. Sie klopfte trotzdem.
+
+              **Gespielt:**
+
+              *(LINA steht vor der Tür. Sie zögert, die Hand in der Luft.)*
+
+              **LINA:** *(leise)* Jetzt oder nie. *(Sie klopft.)*
+      - type: single-choice
+        id: angst
+        text: "In der Erzählung steht „Lina hatte Angst“. Wie kann ein Drama das zeigen, ohne eine Erzählstimme?"
+        options:
+          - text: Man schreibt „Lina hatte Angst“ als Figurenrede hinter ihren Namen.
+            correct: false
+            info: So redet niemand über sich. Das wäre ein Erzählersatz als Rede.
+          - text: Eine Regieanweisung nennt das Wort „Angst“, das Lina dann vorliest.
+            correct: false
+            info: Regieanweisungen werden nicht gesprochen.
+          - text: Lina sagt leise, was sie fürchtet, oder eine Regieanweisung zeigt ihr Zögern.
+            correct: true
+            info: Rede oder Handlung machen die Angst sichtbar.
+        explanation: "Was die Erzählstimme sagt, muss eine Figur sagen oder man muss es sehen."
+      - type: vue-component
+        id: umschreiben
+        component: Sortieren
+        props:
+          runden:
+            data: sortieren
+          auswahl: umschreiben
+          anzahl: 4
+          texte:
+            karte: Wähle zu jedem Teil.
+            falsch: "Falsche Zuordnungen: {n}. Schau auf „{karte}“: „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: Wähle bei jeder Karte etwas aus.
+            grenzfall: "Diese Karte war knifflig:"
+        examples:
+          accepted:
+            - answer:
+                m4: rede
+                m2: regie
+                m1: zeigen
+                m3: zeigen
+              seed: 1
+          rejected:
+            - answer:
+                m4: regie
+                m2: regie
+                m1: zeigen
+                m3: zeigen
+              seed: 1
+  - type: section
     id: vergleich
     title: Drama oder Erzählung?
     blocks:
@@ -32,74 +90,23 @@ blocks:
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
           accepted:
-            [
-              {
-                answer:
-                  {
-                    "de-konflikt": "beide",
-                    "d-szene": "drama",
-                    "d-regie": "drama",
-                    "de-figuren": "beide",
-                    "e-stimme": "erzaehlung",
-                    "e-kapitel": "erzaehlung",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                de-konflikt: beide
+                d-szene: drama
+                d-regie: drama
+                de-figuren: beide
+                e-stimme: erzaehlung
+                e-kapitel: erzaehlung
+              seed: 1
           rejected:
-            [
-              {
-                answer:
-                  {
-                    "de-konflikt": "drama",
-                    "d-szene": "drama",
-                    "d-regie": "drama",
-                    "de-figuren": "beide",
-                    "e-stimme": "erzaehlung",
-                    "e-kapitel": "erzaehlung",
-                  },
-                seed: 1,
-              },
-            ]
-  - type: section
-    id: regel
-    title: Vom Erzählen zum Spielen
-    blocks:
-      - type: example
-        title: So wird umgeschrieben
-        blocks:
-          - type: text
-            text: |
-              **Erzählt:** Lina stand vor der Tür und hatte Angst. Sie klopfte trotzdem.
-
-              **Gespielt:**
-
-              *(LINA steht vor der Tür. Sie zögert, die Hand in der Luft.)*
-
-              **LINA:** *(leise)* Jetzt oder nie. *(Sie klopft.)*
-      - type: single-choice
-        id: angst
-        text: "In der Erzählung steht „Lina hatte Angst“. Wie kann ein Drama das zeigen, ohne eine Erzählstimme?"
-        options:
-          - text: Man schreibt „Lina hatte Angst“ als Figurenrede hinter ihren Namen.
-            correct: false
-            info: "So redet niemand über sich. Das wäre ein Erzählersatz als Rede."
-          - text: Man lässt es weg, ein Drama kennt keine Gefühle.
-            correct: false
-            info: "Dramen zeigen Gefühle durch Rede und Handeln."
-          - text: Lina sagt leise, was sie fürchtet, oder eine Regieanweisung zeigt ihr Zögern.
-            correct: true
-            info: "Rede oder Handlung machen die Angst sichtbar."
-        explanation: "Was die Erzählstimme sagt, muss eine Figur sagen oder man muss es sehen."
-      - type: ordering
-        id: szene-bauen
-        text: "Aus „Er ging ans Fenster, sah den Regen und seufzte“ soll eine Szene werden. Ordne."
-        items:
-          - "TIM"
-          - "(geht ans Fenster)"
-          - "(sieht hinaus, der Regen prasselt)"
-          - "(seufzt) Und ich wollte Rad fahren."
-        explanation: "Erst der Name, dann was er tut, was man sieht, dann was er sagt."
+            - answer:
+                de-konflikt: drama
+                d-szene: drama
+                d-regie: drama
+                de-figuren: beide
+                e-stimme: erzaehlung
+                e-kapitel: erzaehlung
+              seed: 1
   - type: section
     id: selbst
     title: Deine Szene
@@ -127,4 +134,6 @@ blocks:
 
           **NORA:** Rate mal.
       - type: text
-        text: "Damit endet die Medienwoche: Ihr habt eine Zeitung geplant, Werbung zerlegt, die Kamera eingestellt, Buch und Film verglichen und eine Szene geschrieben."
+        text:
+          "Damit endet die Medienwoche: Ihr habt eine Zeitung geplant, Werbung zerlegt, die Kamera eingestellt, Buch und
+          Film verglichen und eine Szene geschrieben."

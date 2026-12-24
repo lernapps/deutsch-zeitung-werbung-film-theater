@@ -52,6 +52,20 @@ blocks:
       - type: definition
         term: Figurenname
         explanation: "Er steht vor der Rede und zeigt, wer spricht. Er wird nicht mitgesprochen."
+      - type: definition
+        term: Szenenangabe
+        explanation: "Eine Regieanweisung am Anfang einer Szene: Sie sagt, wo und wann gespielt wird."
+      - type: matching
+        id: begriffe
+        text: "Welche Stelle ist was? Ordne zu."
+        pairs:
+          - { left: "Figurenname", right: "JONAS" }
+          - { left: "Figurenrede", right: "„Ich warte hier.“" }
+          - { left: "Regieanweisung", right: "(schaut auf die Uhr)" }
+          - { left: "Szenenangabe", right: "3. Szene. Ein Bahnsteig." }
+        explanation:
+          "Die Szenenangabe ist eine besondere Regieanweisung am Anfang einer Szene: Sie sagt, wo und wann gespielt
+          wird."
       - type: vue-component
         id: teile-sortieren
         component: Sortieren
@@ -66,35 +80,23 @@ blocks:
             grenzfall: "Diese Karte war knifflig:"
         examples:
           accepted:
-            [
-              {
-                answer:
-                  {
-                    "fn2": "figurenname",
-                    "ra1": "regie",
-                    "ra4": "regie",
-                    "fr2": "figurenrede",
-                    "fr1": "figurenrede",
-                    "gr1": "regie",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                gr1: regie
+                fr3: figurenrede
+                fr1: figurenrede
+                gr2: figurenrede
+                ra2: regie
+                fn2: figurenname
+              seed: 1
           rejected:
-            [
-              {
-                answer:
-                  {
-                    "fn2": "regie",
-                    "ra1": "regie",
-                    "ra4": "regie",
-                    "fr2": "figurenrede",
-                    "fr1": "figurenrede",
-                    "gr1": "regie",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                gr1: figurenrede
+                fr3: figurenrede
+                fr1: figurenrede
+                gr2: figurenrede
+                ra2: regie
+                fn2: figurenname
+              seed: 1
       - type: definition
         term: Szene
         explanation:
@@ -103,23 +105,40 @@ blocks:
       - type: definition
         term: Akt
         explanation: "Ein großer Teil eines Dramas aus mehreren Szenen. Man sagt auch Aufzug."
-      - type: matching
-        id: begriffe
-        text: "Welche Stelle ist was? Ordne zu."
-        pairs:
-          - { left: "Figurenname", right: "JONAS" }
-          - { left: "Figurenrede", right: "„Ich warte hier.“" }
-          - { left: "Regieanweisung", right: "(schaut auf die Uhr)" }
-          - { left: "Szenenangabe", right: "3. Szene. Ein Bahnsteig." }
-        explanation:
-          "Die Szenenangabe ist eine besondere Regieanweisung am Anfang einer Szene: Sie sagt, wo und wann gespielt
-          wird."
       - type: definition
         term: Monolog
         explanation: "Eine Figur spricht allein, oft über Gedanken oder einen Plan."
       - type: definition
         term: Dialog
         explanation: "Figuren sprechen miteinander."
+      - type: single-choice
+        id: welcher-monolog
+        text: Drei Ausschnitte. Welcher ist ein Monolog?
+        options:
+          - text: "MIA: Wo warst du? JONAS: Im Keller, ganz allein."
+            correct: false
+            info: "Hier antwortet jemand: Das ist ein Dialog."
+          - text: "MIA (allein, sieht auf den Schlüssel): Wenn ich aufschließe, weiß ich es. Will ich das?"
+            correct: true
+            info: Niemand antwortet, Mia spricht ihre Gedanken aus.
+          - text: (JONAS kommt herein. MIA versteckt schnell den Schlüssel.)
+            correct: false
+            info: "Hier spricht niemand: Das ist eine Regieanweisung."
+        explanation: Im Monolog spricht eine Figur allein.
+      - type: single-choice
+        id: neue-szene
+        text: Mitten im 2. Akt geht die Tür auf, und Frau Brandt kommt dazu. Was beginnt an dieser Stelle oft?
+        options:
+          - text: ein neuer Akt
+            correct: false
+            info: Ein Akt ist ein großer Teil aus mehreren Szenen.
+          - text: ein neuer Monolog
+            correct: false
+            info: Jetzt sind mehr Figuren da, nicht nur eine.
+          - text: eine neue Szene
+            correct: true
+            info: Kommt jemand dazu oder geht, beginnt oft ein neuer Abschnitt.
+        explanation: Akte sind große Teile, Szenen die Abschnitte darin.
   - type: section
     id: tell
     title: Ein Monolog von Schiller

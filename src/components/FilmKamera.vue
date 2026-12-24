@@ -55,6 +55,7 @@ const merkmal = (id: string) => einstellungVon(props, id)?.merkmal ?? id;
     <KameraBild
       v-if="task.modus === 'bestimmen'"
       :id="task.ziel"
+      :motiv="task.motiv"
       :label="meldung(props, 'ausschnitt', { merkmal: merkmal(task.ziel) })"
     />
     <div class="kamera-wahl" :class="{ 'kamera-bilder': task.modus === 'waehlen' }">
@@ -66,7 +67,12 @@ const merkmal = (id: string) => einstellungVon(props, id)?.merkmal ?? id;
       >
         <input type="radio" :name="name" :checked="wahl === id" @change="waehle(id)" />
         <span v-if="task.modus === 'bestimmen'">{{ titel(id) }}</span>
-        <KameraBild v-else :id="id" :label="meldung(props, 'bild', { nr: String(i + 1), merkmal: merkmal(id) })" />
+        <KameraBild
+          v-else
+          :id="id"
+          :motiv="task.motiv"
+          :label="meldung(props, 'bild', { nr: String(i + 1), merkmal: merkmal(id) })"
+        />
       </label>
     </div>
   </fieldset>

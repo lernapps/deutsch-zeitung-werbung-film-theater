@@ -36,7 +36,7 @@ blocks:
         id: angabe-oder-wirkung
         text: "In der Anzeige steht „Mit 30 % Birnensaft, 0,5 Liter, 1,20 Euro“. Was tun diese Angaben?"
         options:
-          - text: Sie beeinflussen, weil alles in einer Anzeige Werbung ist.
+          - text: Sie beeinflussen, weil sie mitten in einer Werbung stehen.
             correct: false
             info: "Auch in Anzeigen stehen nachprüfbare Angaben. Frag bei jedem Satz neu."
           - text: Sie sind der Slogan der Marke.
@@ -46,6 +46,13 @@ blocks:
             correct: true
             info: "Saftanteil, Menge und Preis kann man messen oder nachschauen."
         explanation: "Eine Anzeige mischt Angaben und Werbewirkung. Beides kannst du trennen."
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text:
+              "„Frisch“ ist noch kein Superlativ, „die frischeste“ schon. Und bei der Alliteration zählt der Laut, nicht der
+              Buchstabe: „Vier Fische“ alliteriert."
       - type: definition
         term: Aufforderung
         explanation: "Ein Satz, der dich zum Handeln drängt, etwa „Greif zu!“."
@@ -79,6 +86,12 @@ blocks:
         pairsFrom: material
         explanation: "Name, Slogan, Blickfang, Bild, Angaben und Aufforderung: So baut sich eine Anzeige auf."
       - type: definition
+        term: Wortneuschöpfung
+        explanation: Ein Wort, das es vorher nicht gab, etwa „kuschelweich-warm“.
+      - type: definition
+        term: Englische Wörter
+        explanation: Sie sollen oft neu und modern klingen, etwa „fresh“.
+      - type: definition
         term: Superlativ
         explanation: "Die höchste Steigerungsform: die beste, das frischeste."
       - type: definition
@@ -86,14 +99,26 @@ blocks:
         explanation: "Mehrere Wörter beginnen mit demselben Laut: bunt, bissig, beliebt."
       - type: table
         caption: Sprachliche Mittel in der Werbung
-        header: [Mittel, Beispiel]
+        header:
+          - Mittel und Beispiel
+          - So erkennst du es; kann bewirken
         rows:
-          - [Superlativ, "die **leckerste** Limo"]
-          - [Vergleich, "frisch **wie** ein Bach"]
-          - [Metapher, ein Sommer in der Flasche]
-          - [Aufforderung, "**Hol** sie dir!"]
-          - [Alliteration, "**b**unt, **b**issig, **b**eliebt"]
-          - [Reim, "Trink die Birne, kühl die Stirne"]
+          - - "Superlativ: die **leckerste** Limo"
+            - das Höchste (am …sten, „das Beste“); wirkt unschlagbar
+          - - "Vergleich: frisch **wie** ein Bach"
+            - oft mit „wie“ oder „als“; macht ein Bild im Kopf
+          - - "Metapher: ein Sommer in der Flasche"
+            - etwas heißt, was es nicht ist; macht ein Bild im Kopf
+          - - "Aufforderung: **Hol** sie dir!"
+            - Befehlsform; drängt zum Handeln
+          - - "Alliteration: **b**unt, **b**issig, **b**eliebt"
+            - gleicher erster Laut; bleibt im Ohr
+          - - "Reim: Trink die Birne, kühl die Stirne"
+            - Wortenden klingen gleich; bleibt im Ohr
+          - - "Wortneuschöpfung: kuschelweich-warm"
+            - neues Wort; fällt auf
+          - - "Englisch: so fresh"
+            - englische Wörter; wirkt modern
   - type: section
     id: uebung
     title: Jetzt du
@@ -104,43 +129,46 @@ blocks:
         props:
           runden: { data: sortieren }
           auswahl: werbesprache
-          anzahl: 6
+          anzahl: 7
           texte:
             karte: "Wähle zu jedem Werbesatz das sprachliche Mittel."
             falsch: "Falsche Zuordnungen: {n}. Schau auf „{karte}“: „{gewaehlt}“ passt nicht. {hinweis}"
             unbeantwortet: "Wähle bei jedem Satz ein Mittel."
             grenzfall: "Dieser Satz war knifflig:"
+          frei: ja
         examples:
           accepted:
-            [
-              {
-                answer:
-                  {
-                    "su2": "superlativ",
-                    "me2": "metapher",
-                    "gr1": "vergleich",
-                    "re2": "reim",
-                    "al1": "alliteration",
-                    "au2": "aufforderung",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                su3: superlativ
+                me1: metapher
+                al2: alliteration
+                en2: englisch
+                gr2: vergleich
+                re1: reim
+                gr1: vergleich
+              seed: 1
           rejected:
-            [
-              {
-                answer:
-                  {
-                    "su2": "metapher",
-                    "me2": "metapher",
-                    "gr1": "vergleich",
-                    "re2": "reim",
-                    "al1": "alliteration",
-                    "au2": "aufforderung",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                su3: metapher
+                me1: metapher
+                al2: alliteration
+                en2: englisch
+                gr2: vergleich
+                re1: reim
+                gr1: vergleich
+              seed: 1
+      - type: open-task
+        id: zwei-mittel
+        task:
+          "„Stark wie ein Bär, lecker wie nie: Brummi-Müsli, iss es früh!“ Welche Mittel stecken darin? Nenne mindestens
+          zwei und zeige je die Stelle."
+        points:
+          - text: Ich habe mindestens zwei Mittel mit ihrem Namen genannt.
+            source: /werbung/anzeige/#regel
+          - text: Zu jedem Mittel habe ich die Wörter zitiert.
+            source: /werbung/anzeige/#regel
+        solution: "Vergleich: „stark wie ein Bär“. Reim: „nie“ und „früh“ klingen ähnlich. Aufforderung: „iss es früh“.
+          Alliteration: „Brummi“ und „Bär“."
   - type: section
     id: selbst
     title: Dein Werbeslogan

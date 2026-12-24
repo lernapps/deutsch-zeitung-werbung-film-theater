@@ -13,6 +13,10 @@ blocks:
     blocks:
       - type: text
         text: "Der Pausenfunk braucht eine Titelseite. Sie entscheidet, was die Leser zuerst sehen."
+      - type: text
+        text:
+          "Aus Kapitel 1 weißt du: Eine Nachricht informiert, ein Kommentar wertet, eine Reportage lässt miterleben. Eine
+          Zeitung mischt alle drei, und die Redaktion entscheidet, was wo steht."
       - type: figure
         image: images/titelseite.svg
         source: eigene Zeichnung
@@ -24,17 +28,17 @@ blocks:
     title: Aufmacher und Vorspann
     blocks:
       - type: definition
-        term: Zeitungskopf
-        explanation: "Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe."
+        term: Dachzeile
+        explanation: "Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht."
       - type: definition
         term: Schlagzeile
         explanation: "Die große Überschrift, die den Blick anzieht."
       - type: definition
-        term: Dachzeile
-        explanation: "Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht."
+        term: Vorspann
+        explanation: Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen.
       - type: definition
-        term: Unterzeile
-        explanation: "Eine kleinere Zeile unter der Schlagzeile. Sie ergänzt eine Einzelheit."
+        term: Bildunterschrift
+        explanation: "Der Satz unter einem Foto, der sagt, was darauf zu sehen ist."
       - type: single-choice
         id: zeilen
         text: "Über der Schlagzeile „Wasser für alle“ steht „Neuer Trinkbrunnen auf dem Hof“. Wozu dient diese Zeile?"
@@ -50,11 +54,14 @@ blocks:
             info: "Der Vorspann steht unter den Überschriften und ist länger."
         explanation: "Dachzeile, Schlagzeile und Unterzeile gehören zusammen."
       - type: definition
-        term: Bildunterschrift
-        explanation: "Der Satz unter einem Foto, der sagt, was darauf zu sehen ist."
+        term: Zeitungskopf
+        explanation: "Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe."
       - type: definition
-        term: Vorspann
-        explanation: "Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen."
+        term: Unterzeile
+        explanation: "Eine kleinere Zeile unter der Schlagzeile. Sie ergänzt eine Einzelheit."
+      - type: definition
+        term: Haupttext
+        explanation: Der lange Text nach dem Vorspann.
       - type: definition
         term: Anreißer
         explanation: "Ein kurzer Hinweis auf der Titelseite auf einen Text weiter hinten."
@@ -80,6 +87,13 @@ blocks:
               - { x: 96, y: 79, text: Anreißer }
         pairsFrom: material
         explanation: "Vom Kopf bis zum Anreißer: Jedes Teil hat seine Aufgabe."
+      - type: ordering
+        id: reihenfolge
+        text: "So liest man den Aufmacher von oben nach unten. Ordne die Teile."
+        items: [Dachzeile, Schlagzeile, Unterzeile, Vorspann, Haupttext]
+        explanation:
+          "Die Dachzeile ordnet ein, die Schlagzeile zieht den Blick an, Unterzeile und Vorspann erklären mehr, dann
+          folgt der Text."
       - type: definition
         term: Meldung
         explanation: "Eine kurze Nachricht über ein Ereignis."
@@ -104,12 +118,25 @@ blocks:
         explanation: "Ein Aufmacher ist neu und betrifft viele."
   - type: section
     id: uebung
-    title: Teile benennen
+    title: Die Aufmachung entscheidet
     blocks:
-      - type: ordering
-        id: reihenfolge
-        text: "So liest man den Aufmacher von oben nach unten. Ordne die Teile."
-        items: [Dachzeile, Schlagzeile, Unterzeile, Vorspann, Haupttext]
-        explanation:
-          "Die Dachzeile ordnet ein, die Schlagzeile zieht den Blick an, Unterzeile und Vorspann erklären mehr, dann
-          folgt der Text."
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: Der **Aufmacher** ist der ganze wichtigste Text. Die **Schlagzeile** ist nur seine große Überschrift.
+      - type: single-choice
+        id: zwei-seiten
+        text: "Titelseite A macht groß auf mit „Heizung kaputt: Unterricht fällt aus“. Titelseite B macht groß auf mit
+          „Theater-AG probt“, die Heizung steht klein unten. Was bewirkt B?"
+        options:
+          - text: Wer nur kurz hinschaut, kann den Ausfall übersehen.
+            correct: true
+            info: Was klein unten steht, wirkt weniger wichtig.
+          - text: Die Nachricht zur Heizung wird dadurch zu einer Meinung.
+            correct: false
+            info: Der Platz ändert nicht, ob ein Satz informiert.
+          - text: Die Heizung wird zuerst gelesen, weil sie näher am Rand steht.
+            correct: false
+            info: Der Blick geht zuerst zur größten Schlagzeile.
+        explanation: Schon die Aufmachung lenkt den Blick.

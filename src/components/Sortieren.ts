@@ -58,6 +58,11 @@ export interface Props {
   auswahl?: string | undefined;
   /** Zahl der Karten je Aufgabe. */
   anzahl?: number | undefined;
+  /**
+   * Erweiterung (lernapps/apps#1500): „ja“ zieht die Karten frei, ohne je Fach eine. So lässt sich die letzte Karte nicht
+   * durch Ausschluss lösen. @verbatim
+   */
+  frei?: string | undefined;
   texte: Texte;
 }
 
@@ -112,7 +117,7 @@ export function generate(seed: number, props: Props): Task {
     if (k !== undefined && wahl.length < n && !wahl.includes(k)) wahl.push(k);
   };
   nimm(vorrat.find((k) => k.grenzfall !== undefined));
-  for (const f of mischen(runde.faecher, next)) {
+  for (const f of props.frei === "ja" ? [] : mischen(runde.faecher, next)) {
     if (!wahl.some((k) => k.fach === f.id)) nimm(vorrat.find((k) => k.fach === f.id && !wahl.includes(k)));
   }
   for (const k of vorrat) nimm(k);

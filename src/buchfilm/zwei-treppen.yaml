@@ -119,6 +119,20 @@ blocks:
                 seed: 1,
               },
             ]
+      - type: single-choice
+        id: reiher
+        text: Im Film fliegt ein Reiher über den See, bevor Jonna ins Boot steigt. Im Buch steht davon nichts. Was ist das?
+        options:
+          - text: verändert, denn der See sieht dadurch anders aus als im Buch
+            correct: false
+            info: "Verändert heißt: Ein Ereignis aus dem Buch ist anders. Den Reiher gibt es dort gar nicht."
+          - text: gezeigt statt erzählt, denn der Reiher steht für Jonnas Gefühl
+            correct: false
+            info: Dafür müsste das Buch dieses Gefühl an der Stelle erzählen.
+          - text: hinzugefügt, denn im Buch gibt es dazu keinen Schritt
+            correct: true
+            info: Zu dieser Szene gibt es im Buch keinen Partner.
+        explanation: Erst suchst du den Partner im Buch. Gibt es keinen, ist die Szene hinzugefügt.
   - type: section
     id: selbst
     title: Deine Änderung

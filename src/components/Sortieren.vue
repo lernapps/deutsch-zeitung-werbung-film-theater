@@ -36,6 +36,8 @@ const props = defineProps<{
   /** @verbatim */
   auswahl?: string;
   anzahl?: number;
+  /** @verbatim */
+  frei?: string;
   texte: { karte: string; falsch: string; unbeantwortet: string; grenzfall: string };
   seed: number;
   checked: boolean;

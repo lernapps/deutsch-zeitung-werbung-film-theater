@@ -58,13 +58,13 @@ blocks:
         options:
           - text: Nein, der Satz beschreibt, was zu sehen ist, und urteilt nicht.
             correct: true
-            info: "Der Satz zeigt ein Bild, aber keine Meinung darüber."
-          - text: Ja, weil lebendige Sprache immer zeigt, wie die Schreibenden etwas finden.
+            info: Der Satz zeigt ein Bild, aber keine Meinung darüber.
+          - text: Ja, denn wer so lebendig schreibt, findet die Ernte offenbar schön.
             correct: false
-            info: "Lebendig schreiben heißt noch nicht urteilen."
-          - text: Ja, weil ein Text im Präsens immer ein Kommentar ist.
+            info: Ob jemand die Ernte schön findet, steht nicht im Satz.
+          - text: Ja, denn der Satz steht im Präsens, und so schreibt man Kommentare.
             correct: false
-            info: "Präsens ist in Reportagen häufig. Es sagt nichts über eine Meinung."
+            info: Präsens ist in Reportagen häufig. Es sagt nichts über eine Meinung.
         explanation: "Die Reportage ist anschaulich, aber kein Kommentar: Sie urteilt nicht."
   - type: section
     id: steckbrief
@@ -93,33 +93,21 @@ blocks:
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
           accepted:
-            [
-              {
-                answer:
-                  {
-                    "r-wechsel": "wechsel",
-                    "r-szene": "anfang",
-                    "r-zitat": "stimmen",
-                    "r-sinne": "eindruecke",
-                    "r-zeit": "zeit",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                r2-szene: anfang
+                r2-wechsel: wechsel
+                r-sinne: eindruecke
+                r2-zitat: stimmen
+                r2-zeit: zeit
+              seed: 1
           rejected:
-            [
-              {
-                answer:
-                  {
-                    "r-wechsel": "anfang",
-                    "r-szene": "anfang",
-                    "r-zitat": "stimmen",
-                    "r-sinne": "eindruecke",
-                    "r-zeit": "zeit",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                r2-szene: eindruecke
+                r2-wechsel: wechsel
+                r-sinne: eindruecke
+                r2-zitat: stimmen
+                r2-zeit: zeit
+              seed: 1
       - type: vue-component
         id: steckbrief-nr
         component: Steckbrief
@@ -130,7 +118,9 @@ blocks:
           gattung: "nachricht,reportage"
           anzahl: 6
           texte:
-            aufgabe: "Sortiere die Karten in die zwei Steckbriefe ({a} und {b}). Ein Steckbrief sammelt die Merkmale einer Textsorte. Tippe eine Karte und dann ein Feld an."
+            aufgabe:
+              "Sortiere die Karten in die zwei Steckbriefe ({a} und {b}). Ein Steckbrief sammelt die Merkmale einer
+              Textsorte. Tippe eine Karte und dann ein Feld an."
             beide: beide
             ablegen: hier ablegen
             vorrat: Karten
@@ -143,41 +133,31 @@ blocks:
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
           accepted:
-            [
-              {
-                answer:
-                  {
-                    "woertlich": "reportage",
-                    "sachlich": "nachricht",
-                    "szene": "reportage",
-                    "zeitung": "beide",
-                    "ordnung": "nachricht",
-                    "sinne": "reportage",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                woertlich: reportage
+                sachlich: nachricht
+                szene: reportage
+                zeitung: beide
+                ordnung: nachricht
+                sinne: reportage
+              seed: 1
           rejected:
-            [
-              {
-                answer:
-                  {
-                    "woertlich": "nachricht",
-                    "sachlich": "nachricht",
-                    "szene": "reportage",
-                    "zeitung": "beide",
-                    "ordnung": "nachricht",
-                    "sinne": "reportage",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                woertlich: nachricht
+                sachlich: nachricht
+                szene: reportage
+                zeitung: beide
+                ordnung: nachricht
+                sinne: reportage
+              seed: 1
   - type: section
     id: regler
-    title: Drei Texte, ein Regler
+    title: Vier Texte, ein Regler
     blocks:
       - type: text
-        text: "Drei Texte zum selben Ereignis. Die Nachricht steht bei „informieren“, der Kommentar bei „werten“. Die Reportage liegt in der Mitte: Sie urteilt nicht wie ein Kommentar, lässt dich aber miterleben und mitfühlen. Hier zählst du darum keine Signalwörter, sondern fragst: Berichtet der Text nur, lässt er miterleben oder sagt er eine Meinung?"
+        text:
+          "Vier Texte zum selben Ereignis. Frag bei jedem: Berichtet er nur, lässt er miterleben oder sagt er eine Meinung?
+          Manche tun zwei Dinge auf einmal."
       - type: vue-component
         id: regler-drei
         component: Regler
@@ -187,10 +167,24 @@ blocks:
           polpaare: { data: regler-polpaare }
           fassungen: { data: regler-fassungen-texte }
           texte: { data: meldungen }
-          anzahl: 3
+          anzahl: 4
         examples:
-          accepted: [{ answer: { werte: [5, 1, 3] }, seed: 1 }]
-          rejected: [{ answer: { werte: [1, 5, 3] }, seed: 1 }]
+          accepted:
+            - answer:
+                werte:
+                  - 4
+                  - 1
+                  - 3
+                  - 5
+              seed: 1
+          rejected:
+            - answer:
+                werte:
+                  - 2
+                  - 5
+                  - 3
+                  - 1
+              seed: 1
   - type: section
     id: selbst
     title: Dein Reportage-Anfang

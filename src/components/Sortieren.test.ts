@@ -22,7 +22,8 @@ it("Daten: Fächer und Kennungen stimmen", () => {
 it("Lösung gilt, falsche nicht, keine Platzhalter bleiben stehen", () => {
   for (let seed = 1; seed <= 300; seed++) {
     const task = generate(seed, props);
-    expect(task.karten).toHaveLength(6);
+    const runde = props.runden.find((r) => r.id === task.runde)!;
+    expect(task.karten).toHaveLength(Math.min(6, runde.karten.length));
     for (const id of task.karten) expect(task.texte[id]).not.toMatch(/[{}]/);
     expect(check(task, solution(task))).toBe(true);
     expect(check(task, wrong(task))).toBe(false);

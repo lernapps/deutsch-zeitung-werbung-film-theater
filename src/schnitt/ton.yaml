@@ -24,6 +24,7 @@ blocks:
         props:
           runden: { data: sortieren }
           auswahl: ton
+          frei: ja
           anzahl: 5
           texte:
             karte: "Wähle zu jeder Karte."
@@ -31,8 +32,22 @@ blocks:
             unbeantwortet: "Wähle bei jeder Karte etwas aus."
             grenzfall: "Diese Karte war knifflig:"
         examples:
-          accepted: [{ answer: { "on3": "bild", "off3": "off", "off2": "off", "on2": "bild", "off1": "off" }, seed: 1 }]
-          rejected: [{ answer: { "on3": "off", "off3": "off", "off2": "off", "on2": "bild", "off1": "off" }, seed: 1 }]
+          accepted:
+            - answer:
+                off2: off
+                g2: bild
+                on2: bild
+                on3: bild
+                off3: off
+              seed: 1
+          rejected:
+            - answer:
+                off2: bild
+                g2: bild
+                on2: bild
+                on3: bild
+                off3: off
+              seed: 1
   - type: section
     id: stille
     title: Stille
@@ -43,15 +58,15 @@ blocks:
           "Gerade lief laute Musik. Plötzlich ist es still, und die Figur öffnet langsam eine Tür. Was kann die Stille
           bewirken?"
         options:
-          - text: "Sie nimmt jede Spannung, weil nun nichts mehr passieren kann."
+          - text: Sie kann fröhlich wirken, weil die laute Musik weitergeht.
             correct: false
-            info: "Gerade das Warten in der Stille kann spannend sein."
-          - text: "Sie zeigt sicher, dass die Figur in Wahrheit nichts hören kann."
+            info: Die Musik geht nicht weiter, es ist still.
+          - text: Sie kann zeigen, dass die Szene vorbei ist und die Figur geht.
             correct: false
-            info: "Davon sagt das Bild nichts."
-          - text: "Sie kann Spannung erzeugen, weil man auf ein Geräusch wartet."
+            info: Die Figur öffnet gerade erst die Tür, es geht weiter.
+          - text: Sie kann Spannung erzeugen, weil man auf ein Geräusch wartet.
             correct: true
-            info: "Die Stille lenkt die Aufmerksamkeit auf das, was gleich kommt."
+            info: Die Stille lenkt die Aufmerksamkeit auf das, was gleich kommt.
         explanation: "Auch Stille gehört zum Ton und kann Spannung machen."
   - type: section
     id: musik
@@ -61,17 +76,17 @@ blocks:
         text: "Eine Figur geht allein über den leeren Hof. Einmal hörst du leise, langsame Musik, einmal fröhliche, schnelle."
       - type: single-choice
         id: zweimal-musik
-        text: "Was kann man über die Wirkung sagen?"
+        text: "Zuerst läuft leise, langsame Musik. Welche Deutung legt das am ehesten nahe?"
         options:
-          - text: Die Musik ändert, was die Figur wirklich fühlt.
+          - text: Die Figur kann voller Vorfreude wirken.
             correct: false
-            info: "Die Musik legt nur nahe, wie du es sehen sollst."
-          - text: Sie kann ändern, wie du die Szene verstehst, etwa einsam oder erwartungsvoll.
+            info: Vorfreude legt eher lebhafte, schnelle Musik nahe.
+          - text: Die Figur kann einsam oder traurig wirken.
             correct: true
-            info: "Musik beeinflusst die Deutung, auch wenn das Bild gleich bleibt."
-          - text: Musik wirkt bei allen Menschen genau gleich.
+            info: Leise und langsam kann Ruhe oder Traurigkeit nahelegen.
+          - text: Die Figur kann gehetzt wirken.
             correct: false
-            info: "Sie kann verschieden wirken. „Kann wirken“, nicht „wirkt immer“."
+            info: Gehetzt wirkt eher schnelle, treibende Musik.
         explanation: "Ton und Bild zusammen legen eine Deutung nahe."
   - type: section
     id: storyboard
@@ -79,7 +94,7 @@ blocks:
     blocks:
       - type: definition
         term: Storyboard
-        explanation: "Eine Folge gezeichneter Felder, die zeigt, was die Kamera nacheinander aufnehmen soll."
+        explanation: Eine Folge gezeichneter Felder, die zeigt, was die Kamera nacheinander aufnehmen soll.
       - type: figure
         image: images/storyboard.svg
         source: eigene Zeichnung

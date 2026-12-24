@@ -35,6 +35,9 @@ blocks:
             info: "Die Bilder gehen ineinander über."
         explanation: "Bei der Überblendung sind für einen Moment zwei Bilder sichtbar."
       - type: definition
+        term: Schuss und Gegenschuss
+        explanation: Im Gespräch zeigt die Kamera abwechselnd die eine und die andere Person.
+      - type: definition
         term: Parallelmontage
         explanation: "Zwei Handlungen werden im Wechsel gezeigt, oft um Spannung zu erzeugen."
       - type: definition
@@ -42,20 +45,18 @@ blocks:
         explanation: "Ein langer Zeitraum wird in wenigen Bildern gezeigt."
       - type: single-choice
         id: parallel
-        text:
-          "Man sieht abwechselnd einen Jungen, der rennt, und eine Tür, die sich langsam schließt. Warum ist das eine
-          Parallelmontage?"
+        text: "Man sieht abwechselnd einen Jungen, der rennt, und eine Tür, die sich langsam schließt. Welches Mittel ist das?"
         options:
-          - text: Weil zwei Handlungen im Wechsel gezeigt werden, die zusammengehören.
+          - text: "Parallelmontage: Er rennt, damit er es noch durch die Tür schafft."
             correct: true
-            info: "Der Wechsel zeigt: Das eine hängt mit dem anderen zusammen, und es kann knapp werden."
-          - text: Weil die beiden Bilder weich ineinander übergehen und sich kurz überdecken.
+            info: Zwei Handlungen wechseln ab und gehören zusammen.
+          - text: "Schuss und Gegenschuss: Der Junge und die Tür reden miteinander."
             correct: false
-            info: "Das wäre eine Überblendung."
-          - text: Weil eine lange Zeit in kurzer Zeit gezeigt wird.
+            info: Schuss und Gegenschuss zeigt ein Gespräch zwischen Personen.
+          - text: "Zeitraffung: Aus einem langen Tag sind zwei kurze Bilder geworden."
             correct: false
-            info: "Das wäre eine Zeitraffung."
-        explanation: "Bei der Parallelmontage wechseln zwei Handlungen ab."
+            info: Hier vergeht kaum Zeit, es passiert beides zugleich.
+        explanation: "Bei der Parallelmontage wechseln zwei Handlungen ab, oft mit Spannung."
   - type: section
     id: zuordnen
     title: Mittel erkennen
@@ -66,6 +67,7 @@ blocks:
         props:
           runden: { data: sortieren }
           auswahl: montage
+          frei: ja
           anzahl: 6
           texte:
             karte: "Wähle zu jeder Karte."
@@ -74,35 +76,23 @@ blocks:
             grenzfall: "Diese Karte war knifflig:"
         examples:
           accepted:
-            [
-              {
-                answer:
-                  {
-                    "ub1": "ueberblendung",
-                    "pa2": "parallelmontage",
-                    "ze1": "zeitraffung",
-                    "sn2": "schnitt",
-                    "ze2": "zeitraffung",
-                    "pa1": "parallelmontage",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                ub2: ueberblendung
+                ub1: ueberblendung
+                sg2: gegenschuss
+                sg1: gegenschuss
+                sn2: schnitt
+                pa2: parallelmontage
+              seed: 1
           rejected:
-            [
-              {
-                answer:
-                  {
-                    "ub1": "parallelmontage",
-                    "pa2": "parallelmontage",
-                    "ze1": "zeitraffung",
-                    "sn2": "schnitt",
-                    "ze2": "zeitraffung",
-                    "pa1": "parallelmontage",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                ub2: gegenschuss
+                ub1: ueberblendung
+                sg2: gegenschuss
+                sg1: gegenschuss
+                sn2: schnitt
+                pa2: parallelmontage
+              seed: 1
   - type: section
     id: folge
     title: Eine Bildfolge
@@ -118,3 +108,19 @@ blocks:
           - "Detail: die ersten Wörter auf dem Brief."
           - "Groß: ihr Gesicht, die Augen weit aufgerissen."
         explanation: "Erst der Ort, dann die Handlung, dann die wichtige Sache, dann die Reaktion. So führt die Montage den Blick."
+      - type: single-choice
+        id: was-ginge-verloren
+        text:
+          Der Film zeigt abwechselnd Aylin, die zur Bühne rennt, und den Vorhang, der aufgeht. Was ginge verloren, wenn man
+          erst das ganze Rennen und dann den Vorhang zeigte?
+        options:
+          - text: Die Spannung, ob sie es noch rechtzeitig schafft.
+            correct: true
+            info: Erst der Wechsel lässt beides gleichzeitig wirken.
+          - text: Die Antwort auf die Frage, wohin sie überhaupt rennt.
+            correct: false
+            info: Den Vorhang sieht man auch dann, nur später.
+          - text: Die Farbe und die Schärfe der einzelnen Bilder.
+            correct: false
+            info: Die Bilder selbst bleiben gleich, nur die Folge ändert sich.
+        explanation: Die Montage entscheidet, was man gleichzeitig mitdenkt.

@@ -55,24 +55,26 @@ blocks:
       - type: definition
         term: Nachricht
         explanation:
-          "Ein Zeitungstext, der sachlich berichtet: Am Anfang stehen Wer, was, wann, wo (die W-Fragen, oft auch wie und warum), das
-          Wichtigste zuerst."
+          "Ein Zeitungstext, der sachlich berichtet: Am Anfang stehen Wer, was, wann, wo (die W-Fragen, oft auch wie
+          und warum), das Wichtigste zuerst."
       - type: definition
         term: Kommentar
-        explanation: "Ein Text mit dem Namen der Person, die ihn schreibt, der eine Meinung zu einem aktuellen Ereignis sagt und begründet."
+        explanation:
+          "Ein Text mit dem Namen der Person, die ihn schreibt, der eine Meinung zu einem aktuellen Ereignis sagt und
+          begründet."
       - type: single-choice
         id: w-fragen-anfang
         text: Welcher Satz steht am besten am Anfang einer Nachricht?
         options:
-          - text: Am Dienstag hat der Stadtrat in der Sitzung den neuen Radweg beschlossen.
+          - text: Die Feuerwehr hat am Samstag in Lindenfeld eine Katze aus einem Kanal gerettet.
             correct: true
-            info: "Wer (der Stadtrat), was (Radweg beschlossen), wann (am Dienstag), wo (in der Sitzung)."
-          - text: Viele Eltern waren am Ende doch sehr überrascht, wie alles ausgegangen ist.
+            info: Wer, was, wann und wo stehen gleich im ersten Satz.
+          - text: Eine Katze hat viele Stunden in einem engen Kanal festgesessen, bevor Hilfe kam.
             correct: false
-            info: "Wer, was, wann? Das erfährst du nicht."
-          - text: Der Radweg war ein langes Thema mit vielen Gesprächen.
+            info: Wer geholfen hat und wann das war, erfährst du nicht.
+          - text: Die Feuerwehr Lindenfeld besteht seit 90 Jahren und hat heute 40 Mitglieder.
             correct: false
-            info: "Das ist Hintergrund. Er kommt später, wenn überhaupt."
+            info: Das ist Hintergrund. Er kommt später, wenn überhaupt.
         explanation: "Die Nachricht beginnt mit dem Wichtigsten und beantwortet die W-Fragen."
       - type: ordering
         id: wichtigstes-zuerst
@@ -87,72 +89,20 @@ blocks:
         id: luegt-kommentar
         text: "Milan sagt: „Ein Kommentar lügt, denn er wertet.“ Was stimmt?"
         options:
-          - text: Ja, wer wertet, sagt nicht die Wahrheit.
+          - text: Ja, denn wer wertet, lässt die Tatsachen weg, die nicht passen.
             correct: false
-            info: "Eine Meinung ist keine Lüge. Sie sagt offen, wie jemand etwas findet."
+            info: Ein Kommentar braucht Tatsachen als Grund. Eine Meinung ist keine Lüge.
           - text: Nein, er zeigt offen eine Meinung, und die Tatsachen darin müssen trotzdem stimmen.
             correct: true
-            info: "Der Kommentar urteilt und begründet. Erfundene Tatsachen wären auch dort falsch."
-          - text: Nein, ein Kommentar enthält gar keine Meinung.
+            info: Der Kommentar urteilt und begründet. Erfundene Tatsachen wären auch dort falsch.
+          - text: Nein, denn ein Kommentar wertet nicht, er erklärt die Lage.
             correct: false
-            info: "Gerade die Meinung unterscheidet ihn von der Nachricht."
+            info: Gerade die Meinung unterscheidet ihn von der Nachricht.
         explanation: "Werten ist nicht lügen. Eine Meinung kann gut begründet sein."
   - type: section
     id: steckbrief
     title: Merkmale sortieren
     blocks:
-      - type: vue-component
-        id: steckbrief-nk
-        component: Steckbrief
-        props:
-          modus: merkmal-gattung
-          gattungen: { data: steckbriefe }
-          karten: { data: steckbrief-karten }
-          gattung: "nachricht,kommentar"
-          anzahl: 6
-          texte:
-            aufgabe: "Sortiere die Karten in die zwei Steckbriefe ({a} und {b}). Ein Steckbrief sammelt die Merkmale einer Textsorte. Tippe eine Karte und dann ein Feld an."
-            beide: beide
-            ablegen: hier ablegen
-            vorrat: Karten
-            feld: "{ziel}, {n} Karten"
-            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
-            zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
-            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
-            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
-            weitere: "Insgesamt liegen {n} Karten noch falsch."
-        examples:
-          accepted:
-            [
-              {
-                answer:
-                  {
-                    "fakten": "beide",
-                    "sachlich": "nachricht",
-                    "anlass": "beide",
-                    "zeitung": "beide",
-                    "ordnung": "nachricht",
-                    "gruende": "kommentar",
-                  },
-                seed: 1,
-              },
-            ]
-          rejected:
-            [
-              {
-                answer:
-                  {
-                    "fakten": "nachricht",
-                    "sachlich": "nachricht",
-                    "anlass": "beide",
-                    "zeitung": "beide",
-                    "ordnung": "nachricht",
-                    "gruende": "kommentar",
-                  },
-                seed: 1,
-              },
-            ]
       - type: vue-component
         id: steckbrief-k
         component: Steckbrief
@@ -176,16 +126,58 @@ blocks:
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
           accepted:
-            [
-              {
-                answer: { "k-name": "stimmen", "k-grund": "begruendung", "k-anlass": "anlass", "k-wert": "urteil" },
-                seed: 1,
-              },
-            ]
+            - answer:
+                k-name: stimmen
+                k-grund: begruendung
+                k-anlass: anlass
+                k-wert: urteil
+              seed: 1
           rejected:
-            [
-              {
-                answer: { "k-name": "begruendung", "k-grund": "begruendung", "k-anlass": "anlass", "k-wert": "urteil" },
-                seed: 1,
-              },
-            ]
+            - answer:
+                k-name: begruendung
+                k-grund: begruendung
+                k-anlass: anlass
+                k-wert: urteil
+              seed: 1
+      - type: vue-component
+        id: steckbrief-nk
+        component: Steckbrief
+        props:
+          modus: merkmal-gattung
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: "nachricht,kommentar"
+          anzahl: 6
+          texte:
+            aufgabe:
+              "Sortiere die Karten in die zwei Steckbriefe ({a} und {b}). Ein Steckbrief sammelt die Merkmale einer
+              Textsorte. Tippe eine Karte und dann ein Feld an."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
+            weitere: "Insgesamt liegen {n} Karten noch falsch."
+        examples:
+          accepted:
+            - answer:
+                fakten: beide
+                sachlich: nachricht
+                anlass: beide
+                zeitung: beide
+                ordnung: nachricht
+                gruende: kommentar
+              seed: 1
+          rejected:
+            - answer:
+                fakten: nachricht
+                sachlich: nachricht
+                anlass: beide
+                zeitung: beide
+                ordnung: nachricht
+                gruende: kommentar
+              seed: 1

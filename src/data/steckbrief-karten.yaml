@@ -16,7 +16,7 @@
   },
   {
     "id": "sachlich",
-    "text": "Sie berichtet knapp, was geschehen ist, ohne etwas auszumalen.",
+    "text": "Der Text berichtet knapp, was geschehen ist, ohne etwas auszumalen.",
     "zeigt":
       [{ "gattung": "nachricht", "merkmal": "urteil", "grund": "Eine Nachricht berichtet knapp und wertet nicht." }],
     "unterschied": "Knapp und ohne Ausmalen berichtet die Nachricht.",
@@ -45,7 +45,7 @@
   },
   {
     "id": "anlass",
-    "text": "Er bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.",
+    "text": "Der Text bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.",
     "zeigt":
       [
         { "gattung": "kommentar", "merkmal": "anlass", "grund": "Kommentare haben einen aktuellen Anlass." },
@@ -144,30 +144,55 @@
   {
     "id": "r-szene",
     "text": "Es war kurz nach acht, und Ben kniete schon mit erdigen Händen im Beet.",
-    "zeigt": [{ "gattung": "reportage", "merkmal": "anfang", "grund": "Die Szene lässt dich Ben vor dir sehen." }],
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "anfang",
+          "grund": "Der Satz zeigt Ort, Uhrzeit und eine Person: eine Szene zum Anfang.",
+        },
+      ],
   },
   {
     "id": "r-sinne",
     "text": "Die Erde roch feucht, irgendwo klapperte ein Eimer.",
     "zeigt":
-      [{ "gattung": "reportage", "merkmal": "eindruecke", "grund": "„riecht“ und „klappert“ sind Sinneseindrücke." }],
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "eindruecke",
+          "grund": "„roch“ und „klapperte“ sind Eindrücke zum Riechen und Hören.",
+        },
+      ],
   },
   {
     "id": "r-zitat",
     "text": "‚So eine Riesenknolle habe ich noch nie gesehen!‘, rief Aylin.",
-    "zeigt":
-      [{ "gattung": "reportage", "merkmal": "stimmen", "grund": "Aylin ist beteiligt und kommt wörtlich zu Wort." }],
+    "zeigt": [{ "gattung": "reportage", "merkmal": "stimmen", "grund": "Eine Beteiligte spricht in wörtlicher Rede." }],
   },
   {
     "id": "r-zeit",
     "text": "Jetzt heben die Kinder die letzten Knollen aus der Erde.",
-    "zeigt": [{ "gattung": "reportage", "merkmal": "zeit", "grund": "„steigt“ und „füllen“ stehen im Präsens." }],
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "zeit",
+          "grund": "„heben“ steht im Präsens: Es wirkt, als passiere es gerade.",
+        },
+      ],
   },
   {
     "id": "r-wechsel",
     "text": "Das Beet gab es erst seit drei Jahren; früher war dort ein Parkplatz gewesen.",
     "zeigt":
-      [{ "gattung": "reportage", "merkmal": "wechsel", "grund": "Nach den nahen Szenen folgt Hintergrundwissen." }],
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "wechsel",
+          "grund": "Hier geht es nicht mehr um den Moment, sondern um Hintergrundwissen.",
+        },
+      ],
   },
   {
     "id": "d-name",
@@ -239,5 +264,58 @@
       ],
     "unterschied": "Konflikt und Spannung gibt es in beiden.",
     "art": "merkmal",
+  },
+  {
+    "id": "r2-szene",
+    "text": "Kurz vor der Pause stand Jonas als Erster am neuen Brunnen.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "anfang",
+          "grund": "Der Satz zeigt Zeit, Ort und eine Person: eine Szene zum Anfang.",
+        },
+      ],
+  },
+  {
+    "id": "r2-sinne",
+    "text": "Das Wasser zischte, und es roch nach nassem Stein.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "eindruecke",
+          "grund": "„zischte“ und „roch“ sind Eindrücke zum Hören und Riechen.",
+        },
+      ],
+  },
+  {
+    "id": "r2-zitat",
+    "text": "‚Ist das kalt!‘, rief Jonas und lachte.",
+    "zeigt": [{ "gattung": "reportage", "merkmal": "stimmen", "grund": "Eine Beteiligte spricht in wörtlicher Rede." }],
+  },
+  {
+    "id": "r2-zeit",
+    "text": "Nun drängen sich die Kinder um den Strahl.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "zeit",
+          "grund": "„drängen“ steht im Präsens: Es wirkt, als passiere es gerade.",
+        },
+      ],
+  },
+  {
+    "id": "r2-wechsel",
+    "text": "Der Förderverein hatte ein Jahr lang Geld dafür gesammelt.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "wechsel",
+          "grund": "Hier geht es nicht mehr um den Moment, sondern um Hintergrundwissen.",
+        },
+      ],
   },
 ]

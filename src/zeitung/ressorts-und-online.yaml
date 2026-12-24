@@ -13,17 +13,36 @@ blocks:
     blocks:
       - type: text
         text:
-          "Eine Zeitung hat **Ressorts**, Abteilungen mit eigenen Seiten: Politik, Wirtschaft, Sport, Kultur, Lokales.
-          Zuerst zählt das Thema. Lokales nimmt, was vor allem den Ort betrifft und zu keinem anderen Thema passt."
+          "Eine Zeitung hat **Ressorts**, Abteilungen mit eigenen Seiten. Zu welchem Ressort eine Meldung passt, findest du
+          mit einer Frage. Manche Meldungen passen zu zwei Ressorts."
       - type: definition
         term: Ressort
         explanation: "Eine Abteilung der Zeitung für ein Themengebiet."
+      - type: table
+        caption: Ressort und Frage
+        header:
+          - Ressort
+          - Frage
+        rows:
+          - - Politik
+            - Entscheiden Parlament, Regierung oder Stadtrat etwas?
+          - - Wirtschaft
+            - Geht es um Geld, Preise, Firmen oder Arbeit?
+          - - Sport
+            - Geht es um Spiel oder Wettkampf?
+          - - Kultur
+            - Geht es um Bühne, Musik, Bücher oder Kunst?
+          - - Lokales
+            - Betrifft es vor allem unseren Ort?
+          - - Panorama
+            - Ist es Buntes aus aller Welt zum Staunen?
       - type: vue-component
         id: schlagzeilen
         component: Sortieren
         props:
           runden: { data: sortieren }
           auswahl: ressorts
+          frei: ja
           anzahl: 6
           texte:
             karte: "Wähle zu jeder Schlagzeile ein Ressort."
@@ -32,35 +51,23 @@ blocks:
             grenzfall: "Bei diesen passt mehr als ein Ressort oder es ist knifflig:"
         examples:
           accepted:
-            [
-              {
-                answer:
-                  {
-                    "wi2": "wirtschaft",
-                    "ku2": "kultur",
-                    "g3": "kultur",
-                    "sp1": "sport",
-                    "po2": "politik",
-                    "g2": "lokales",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                ku2: kultur
+                ku1: kultur
+                g1: lokales
+                g3: kultur
+                wi2: wirtschaft
+                pn2: panorama
+              seed: 1
           rejected:
-            [
-              {
-                answer:
-                  {
-                    "wi2": "kultur",
-                    "ku2": "kultur",
-                    "g3": "kultur",
-                    "sp1": "sport",
-                    "po2": "politik",
-                    "g2": "lokales",
-                  },
-                seed: 1,
-              },
-            ]
+            - answer:
+                ku2: lokales
+                ku1: kultur
+                g1: lokales
+                g3: kultur
+                wi2: wirtschaft
+                pn2: panorama
+              seed: 1
   - type: section
     id: online
     title: Gedruckt und online
@@ -80,7 +87,7 @@ blocks:
           - text: "Die gedruckte Ausgabe ist heute ein zweites Mal erschienen."
             correct: false
             info: "Gedrucktes ändert sich nicht mehr, und davon steht da nichts."
-          - text: "Jemand hat den Text heimlich und ohne jeden Hinweis geändert."
+          - text: "Jemand hat den Text heimlich und ohne Hinweis geändert."
             correct: false
             info: "Der Hinweis „aktualisiert“ macht die Änderung gerade sichtbar."
           - text: "Die Redaktion hat den Text geändert und zeigt das offen an."
@@ -89,17 +96,19 @@ blocks:
         explanation: "Online-Texte können nachträglich geändert werden. Seriöse Redaktionen weisen darauf hin."
       - type: single-choice
         id: breaking
-        text: "Um 10 Uhr meldet die Online-Zeitung „drei Verletzte“. Am nächsten Morgen steht in der gedruckten Zeitung „ein Verletzter“. Was erklärt das am besten?"
+        text:
+          "Um 10 Uhr meldet die Online-Zeitung „drei Verletzte“. Am nächsten Morgen steht in der gedruckten Zeitung „ein
+          Verletzter“. Was erklärt das am besten?"
         options:
-          - text: "Online-Zeitungen erfinden Zahlen, gedruckte irren sich nie."
+          - text: Die Online-Zeitung berichtete über den Vortag, die gedruckte über heute.
             correct: false
-            info: "Beide können sich irren. Der Unterschied ist der Zeitpunkt."
-          - text: "Später war mehr bekannt, und gedruckt wurde der neuere Stand."
+            info: Beide berichten hier vom selben Ereignis.
+          - text: Später war mehr bekannt, und gedruckt wurde der neuere Stand.
             correct: true
-            info: "Online erscheint sofort, auch wenn noch nicht alles geklärt ist. Die gedruckte Zeitung kam später."
-          - text: "Die gedruckte Zeitung hat den alten Online-Text übernommen."
+            info: Online erscheint sofort, auch wenn noch nicht alles geklärt ist. Die gedruckte Zeitung kam später.
+          - text: Die gedruckte Zeitung hat den frühen Online-Text übernommen.
             correct: false
-            info: "Dann stünden dort auch drei Verletzte."
+            info: Dann stünden dort auch drei Verletzte.
         explanation: "Online ist schneller, gedruckt ist später und abgeschlossen."
   - type: section
     id: selbst

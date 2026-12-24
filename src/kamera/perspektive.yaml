@@ -38,17 +38,17 @@ blocks:
           - [Froschperspektive, "vom Boden aus: riesig, bedrohlich"]
       - type: single-choice
         id: kein-gesetz
-        text: "Eine Figur ist in Untersicht gefilmt. Was kann man sicher sagen?"
+        text: "Ein kleiner Hund ist in Untersicht gefilmt, er wedelt und bellt hell. Was passt?"
         options:
-          - text: Die Kamera schaut von unten; sie kann dadurch groß wirken.
+          - text: Die Kamera steht tiefer als der Hund; er kann größer wirken, hier eher komisch.
             correct: true
-            info: "Die Höhe sieht man. Die Wirkung hängt auch von Handlung, Ton und Schnitt ab."
-          - text: Die Figur ist sicher die Böse, denn man muss zu ihr hinaufschauen.
+            info: Die Höhe sieht man. Wie es wirkt, hängt auch davon ab, was die Figur tut.
+          - text: Die Kamera steht tiefer als der Hund; darum sollst du ihn als gefährlich verstehen.
             correct: false
-            info: "Untersicht allein sagt nicht, wer gut oder böse ist."
-          - text: Sie wirkt immer mächtig.
+            info: Ein wedelnder Hund wird durch Untersicht allein nicht gefährlich.
+          - text: Die Kamera steht höher als der Hund; er kann dadurch unterlegen wirken.
             correct: false
-            info: "Sie kann mächtig wirken, muss es aber nicht. Ein Kind, das auf der Leiter steht, kann auch komisch wirken."
+            info: "Untersicht heißt: Die Kamera schaut von unten."
         explanation: "Perspektiven legen Wirkungen nahe, sie bestimmen sie nicht allein."
   - type: section
     id: uebung
@@ -82,16 +82,21 @@ blocks:
     blocks:
       - type: matching
         id: blick-wirkung
-        text: "Welche Perspektive legt welche Wirkung am ehesten nahe? Ordne zu."
+        text: "Welche Perspektive passt am ehesten zu welcher Absicht? Ordne zu."
         pairs:
-          - { left: Vogelperspektive, right: "Die Figur kann verloren wirken, wie ein Punkt am Boden." }
-          - { left: Normalsicht, right: "Man begegnet der Figur gleich auf gleich." }
-          - { left: Untersicht, right: "Die Figur kann mächtig wirken." }
-          - { left: Aufsicht, right: "Die Figur kann unterlegen wirken." }
+          - left: Vogelperspektive
+            right: Ein Kind steht allein auf dem riesigen leeren Schulhof.
+          - left: Normalsicht
+            right: Zwei Freundinnen reden auf der Bank, keine bestimmt.
+          - left: Untersicht
+            right: Der neue Trainer baut sich vor der Mannschaft auf.
+          - left: Aufsicht
+            right: Lea hat verloren und schaut zur Siegerin hoch; wir sehen Lea mit deren Augen.
         explanation: "Diese Wirkungen sind möglich, keine Regeln. Handlung, Ton und Schnitt wirken mit."
       - type: single-choice
         id: ausgeschimpft
-        text: "Ein Kind wird ausgeschimpft. Die Zuschauer sollen spüren, wie klein es sich fühlt. Welche Kamera passt am besten?"
+        text: "Ein Kind wird ausgeschimpft. Die Zuschauer sollen spüren, wie klein es sich fühlt. Welche Kamera passt am
+          besten?"
         options:
           - text: "Aufsicht: von oben auf das Kind, etwa aus der Höhe der schimpfenden Person."
             correct: true

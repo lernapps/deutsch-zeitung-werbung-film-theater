@@ -77,7 +77,9 @@ blocks:
     title: Signale finden
     blocks:
       - type: text
-        text: "Lena aus der Redaktion hat für den Pausenfunk einen Entwurf geschrieben. Die Redaktion will wissen, wo ihre Meinung steht."
+        text:
+          "Lena aus der Redaktion hat für den Pausenfunk einen Entwurf geschrieben. Die Redaktion will wissen, wo ihre
+          Meinung steht."
       - type: vue-component
         id: meinung-markieren
         component: MarkingExercise
@@ -141,8 +143,22 @@ blocks:
           texte: { data: meldungen }
           anzahl: 4
         examples:
-          accepted: [{ answer: { werte: [5, 1, 4, 2] }, seed: 1 }]
-          rejected: [{ answer: { werte: [1, 5, 2, 4] }, seed: 1 }]
+          accepted:
+            - answer:
+                werte:
+                  - 5
+                  - 1
+                  - 4
+                  - 2
+              seed: 1
+          rejected:
+            - answer:
+                werte:
+                  - 1
+                  - 5
+                  - 2
+                  - 4
+              seed: 1
       - type: text
         text: "Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu wertend."
       - type: vue-component
@@ -157,8 +173,22 @@ blocks:
           texte: { data: meldungen }
           anzahl: 4
         examples:
-          accepted: [{ answer: { werte: [1, 3, 2, 0] }, seed: 1 }]
-          rejected: [{ answer: { werte: [0, 2, 3, 1] }, seed: 1 }]
+          accepted:
+            - answer:
+                werte:
+                  - 0
+                  - 3
+                  - 2
+                  - 1
+              seed: 1
+          rejected:
+            - answer:
+                werte:
+                  - 1
+                  - 2
+                  - 3
+                  - 0
+              seed: 1
   - type: section
     id: pruefen
     title: Kannst du es auch ohne Signalwort?

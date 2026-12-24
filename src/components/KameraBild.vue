@@ -8,33 +8,47 @@ const props = defineProps<{
   id: string;
   /** Beschreibung für Screenreader. */
   label: string;
+  /** Nur Einstellungsgrößen: eine zweite Szene (Bahnsteig, gelbe Jacke). Gleiche Figurmaße, gleiche Ausschnitte. @verbatim */
+  motiv?: string;
 }>();
 
 const ausschnitt = computed(() => AUSSCHNITTE[props.id]);
+const jacke = computed(() => (props.motiv === "bahnsteig" ? "#d9a520" : "#b0413e"));
 const viewBox = computed(() => ausschnitt.value ?? "0 0 400 300");
 </script>
 
 <template>
   <svg class="kamera-bild" :viewBox="viewBox" role="img" :aria-label="label" preserveAspectRatio="xMidYMid slice">
     <g v-if="ausschnitt">
-      <rect x="-700" y="-700" width="2600" height="1300" fill="#bfe0f5" />
-      <path d="M-700 520L-200 160L250 520L700 220L1150 520L1600 200L1900 520Z" fill="#8fa9b8" />
-      <rect x="-700" y="520" width="2600" height="900" fill="#9cc37a" />
-      <path d="M40 900L540 520H660L1100 900Z" fill="#cbb89a" />
-      <rect x="140" y="420" width="170" height="120" fill="#e6c48f" />
-      <path d="M120 425L225 340L330 425Z" fill="#a8483b" />
-      <rect x="900" y="470" width="22" height="80" fill="#7a5a43" />
-      <circle cx="911" cy="440" r="60" fill="#4f8a3f" />
+      <template v-if="motiv !== 'bahnsteig'">
+        <rect x="-700" y="-700" width="2600" height="1300" fill="#bfe0f5" />
+        <path d="M-700 520L-200 160L250 520L700 220L1150 520L1600 200L1900 520Z" fill="#8fa9b8" />
+        <rect x="-700" y="520" width="2600" height="900" fill="#9cc37a" />
+        <path d="M40 900L540 520H660L1100 900Z" fill="#cbb89a" />
+        <rect x="140" y="420" width="170" height="120" fill="#e6c48f" />
+        <path d="M120 425L225 340L330 425Z" fill="#a8483b" />
+        <rect x="900" y="470" width="22" height="80" fill="#7a5a43" />
+        <circle cx="911" cy="440" r="60" fill="#4f8a3f" />
+      </template>
+      <template v-else>
+        <rect x="-700" y="-700" width="2600" height="1300" fill="#e3e7ea" />
+        <path d="M-700 120H1900V170H-700Z" fill="#6b7580" />
+        <path d="M-200 170h30v350h-30zM320 170h30v350h-30zM840 170h30v350h-30zM1360 170h30v350h-30z" fill="#6b7580" />
+        <rect x="-700" y="420" width="1150" height="110" rx="24" fill="#3f6e9a" />
+        <path
+          d="M-600 440h120v45h-120zM-440 440h120v45h-120zM-280 440h120v45h-120zM-120 440h120v45h-120zM40 440h120v45H40zM200 440h120v45H200z"
+          fill="#cfe4f3"
+        />
+        <rect x="-700" y="520" width="2600" height="900" fill="#b9b4ac" />
+        <path d="M-700 545H1900V560H-700Z" fill="#f2d14b" />
+        <rect x="820" y="390" width="140" height="52" fill="#20466b" />
+        <path d="M884 442h12v110h-12z" fill="#5a626a" />
+        <path d="M250 640h150v14H250zM265 654h10v40h-10zM375 654h10v40h-10z" fill="#7a5a43" />
+      </template>
       <!-- Figur: Kopf um (600, 420), Füße bei 720 -->
       <path d="M582 560L570 720H592L600 610L608 720H630L618 560Z" fill="#32465e" />
-      <path d="M568 458Q600 440 632 458L622 566H578Z" fill="#b0413e" />
-      <path
-        d="M570 462L542 545M630 462L658 545"
-        stroke="#b0413e"
-        stroke-width="14"
-        fill="none"
-        stroke-linecap="round"
-      />
+      <path d="M568 458Q600 440 632 458L622 566H578Z" :fill="jacke" />
+      <path d="M570 462L542 545M630 462L658 545" :stroke="jacke" stroke-width="14" fill="none" stroke-linecap="round" />
       <circle cx="542" cy="552" r="9" fill="#d9a57b" />
       <circle cx="658" cy="552" r="9" fill="#d9a57b" />
       <rect x="592" y="442" width="16" height="16" fill="#d9a57b" />
