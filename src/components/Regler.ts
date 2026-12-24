@@ -59,24 +59,31 @@ export interface Situation {
   auch?: string;
 }
 
-/** Eine Sachaussage und die Signale, die man ihr geben kann. */
+/** Ein Signal, das an einer Stelle des Satzes stehen kann. */
+export interface Signal {
+  /** Der Name der Stelle im Satz: `{stelle}`. @verbatim */
+  stelle: string;
+  /** Was ohne das Signal an der Stelle steht, zum Beispiel „einen“ oder nichts. */
+  ohne?: string;
+  /** Was mit dem Signal an der Stelle steht, zum Beispiel „einen klugen“. Ein Leerzeichen davor gehört dazu. */
+  mit: string;
+  /** Wie die Rückmeldung das Signal nennt, zum Beispiel „„klugen““. */
+  name: string;
+  /** Wie viele Stufen das Signal zieht, meist 1 oder 2. */
+  gewicht: number;
+}
+
+/**
+ * Eine Sachaussage und ihre Signale. Format für Daten (auch für andere Polpaare):
+ * `satz` enthält je Signal eine Stelle `{stelle}`; alle 2^n Kombinationen ergeben die Äußerungen.
+ * Stufe = 1 + Summe der Gewichte der eingesetzten Signale, höchstens 5.
+ */
 export interface Bauplan {
   /** @verbatim */
   botschaft: string;
-  /** Der Satz mit `{adverb}` und `{artikel}` als Stellen für die Signale. */
   satz: string;
-  /** Die neutrale Form an der Stelle `{artikel}`, zum Beispiel „einen“. */
-  artikel: string;
-  /** Die wertende Form, zum Beispiel „einen klugen“. */
-  adjektiv: string;
-  adjektivWort: string;
-  /** Das wertende Wort an der Stelle `{adverb}`, zum Beispiel „endlich“. */
-  adverb: string;
-  /** Ein Zusatzsatz, der stärker zieht: Superlativ oder Aufforderung. */
-  zusatz: string;
-  /** Wie der Zusatzsatz benannt wird, zum Beispiel „der Superlativ „beste““. */
-  zusatzName: string;
-  /** Was auch mit Signalen an Tatsachen im Satz steht. */
+  signale: Signal[];
+  /** Was auch mit Signalen an Tatsachen im Satz steht, als Frage. */
   fakt: string;
 }
 
@@ -286,41 +293,27 @@ function situation(
   return { items: [], ziel: s.stufe, situation: s.text, merkmale: s.merkmale, erlaubt };
 }
 
-/** Die Gewichte der Signale: Ein Zusatzsatz zieht doppelt so stark wie ein einzelnes Wort. */
-const GEWICHT = { adverb: 1, adjektiv: 1, zusatz: 2 } as const;
-
 const aufzaehlung = (namen: readonly string[]) =>
   namen.length < 2 ? namen.join("") : `${namen.slice(0, -1).join(", ")} und ${namen.at(-1)}`;
 
-/** Alle acht Äußerungen eines Bauplans, mit Stufe und Merkmalen. */
+/** Alle Äußerungen eines Bauplans (jede Kombination der Signale), mit Stufe und Merkmalen. */
 export function baue(props: Pick<ReglerProps, "texte">, plan: Bauplan): Fassung[] {
-  return [0, 1, 2, 3, 4, 5, 6, 7].map((bits) => {
-    const [adverb, adjektiv, zusatz] = [(bits & 1) > 0, (bits & 2) > 0, (bits & 4) > 0];
+  return Array.from({ length: 2 ** plan.signale.length }, (_, bits) => {
+    const an = plan.signale.map((_, i) => (bits & (1 << i)) > 0);
+    const namen = plan.signale.filter((_, i) => an[i]).map((s) => s.name);
     const stufe = Math.min(
       STUFEN,
-      1 + (adverb ? GEWICHT.adverb : 0) + (adjektiv ? GEWICHT.adjektiv : 0) + (zusatz ? GEWICHT.zusatz : 0),
+      plan.signale.reduce((summe, s, i) => summe + (an[i] ? s.gewicht : 0), 1),
     );
-    const satz = plan.satz
-      .replace("{adverb}", adverb ? ` ${plan.adverb}` : "")
-      .replace("{artikel}", adjektiv ? plan.adjektiv : plan.artikel);
-    const namen = [
-      ...(adverb ? [`„${plan.adverb}“`] : []),
-      ...(adjektiv ? [`„${plan.adjektivWort}“`] : []),
-      ...(zusatz ? [plan.zusatzName] : []),
-    ];
+    const text = plan.signale.reduce(
+      (satz, s, i) => satz.replace(`{${s.stelle}}`, (an[i] ? s.mit : s.ohne) ?? ""),
+      plan.satz,
+    );
     const zuRechts = namen.length
       ? meldung(props, namen.length > 1 ? "signale-mehrere" : "signale-eins", { signale: aufzaehlung(namen) })
       : "-";
-    const zuLinks = namen.length
-      ? meldung(props, "fakt", { fakt: plan.fakt })
-      : meldung(props, "nur-fakt", { fakt: plan.fakt });
-    return {
-      botschaft: plan.botschaft,
-      stufe,
-      text: zusatz ? `${satz} ${plan.zusatz}` : satz,
-      zuLinks,
-      zuRechts,
-    };
+    const zuLinks = meldung(props, namen.length ? "fakt" : "nur-fakt", { fakt: plan.fakt });
+    return { botschaft: plan.botschaft, stufe, text: text.trim(), zuLinks, zuRechts };
   });
 }
 

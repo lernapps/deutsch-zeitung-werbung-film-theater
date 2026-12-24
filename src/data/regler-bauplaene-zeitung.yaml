@@ -1,64 +1,77 @@
-# Sachaussagen mit Stellen für Wertungssignale. Alles ist erfunden. Höchstens eine von sieben ist absurd.
+# Bauplan-Format (auch für andere Polpaare, siehe Regler.ts): satz mit Stellen {…}; je Signal stelle, ohne, mit, name, gewicht.
+# Stufe = 1 + Summe der Gewichte der eingesetzten Signale, höchstens 5. fakt: die Frage, die der Satz ohne Meinung beantwortet.
+# Alles ist erfunden. Höchstens eine von sieben Aussagen ist absurd.
 - botschaft: radweg
-  satz: "Der Stadtrat hat am Dienstag{adverb} {artikel} Radweg an der Gartenstraße beschlossen."
-  artikel: einen
-  adjektiv: einen klugen
-  adjektivWort: klugen
-  adverb: endlich
-  zusatz: "Das ist die beste Idee des Jahres!"
-  zusatzName: "der Superlativ „beste“"
+  satz: "Der Stadtrat hat am Dienstag{adverb} {adjektiv} Radweg an der Gartenstraße beschlossen.{zusatz}"
   fakt: "Wer hat was wann beschlossen?"
+  signale:
+    - { stelle: adverb, mit: " endlich", name: "„endlich“", gewicht: 1 }
+    - { stelle: adjektiv, ohne: "einen", mit: "einen klugen", name: "„klugen“", gewicht: 1 }
+    - { stelle: zusatz, mit: " Das ist die beste Idee des Jahres!", name: "der Superlativ „beste“", gewicht: 2 }
 - botschaft: brunnen
-  satz: "Die Schule hat im Mai{adverb} {artikel} Trinkbrunnen auf dem Hof aufgestellt."
-  artikel: einen
-  adjektiv: einen großartigen
-  adjektivWort: großartigen
-  adverb: zum Glück
-  zusatz: "Probiert ihn unbedingt selbst aus!"
-  zusatzName: "die Aufforderung „Probiert … aus“"
+  satz: "Die Schule hat im Mai{adverb} {adjektiv} Trinkbrunnen auf dem Hof aufgestellt.{zusatz}"
   fakt: "Wer hat was wann aufgestellt?"
+  signale:
+    - { stelle: adverb, mit: " zum Glück", name: "„zum Glück“", gewicht: 1 }
+    - { stelle: adjektiv, ohne: "einen", mit: "einen großartigen", name: "„großartigen“", gewicht: 1 }
+    - {
+        stelle: zusatz,
+        mit: " Probiert ihn unbedingt selbst aus!",
+        name: "die Aufforderung „Probiert … aus“",
+        gewicht: 2,
+      }
 - botschaft: bus
-  satz: "Die Verkehrsbetriebe streichen ab März{adverb} {artikel} Buslinie zum Waldbad."
-  artikel: eine
-  adjektiv: eine dringend nötige
-  adjektivWort: dringend nötige
-  adverb: leider
-  zusatz: "Schlimmer könnte es kaum kommen."
-  zusatzName: "die Übertreibung „Schlimmer könnte es kaum kommen“"
+  satz: "Die Verkehrsbetriebe streichen ab März{adverb} {adjektiv} Buslinie zum Waldbad.{zusatz}"
   fakt: "Wer streicht was ab wann?"
+  signale:
+    - { stelle: adverb, mit: " leider", name: "„leider“", gewicht: 1 }
+    - { stelle: adjektiv, ohne: "eine", mit: "eine dringend nötige", name: "„dringend nötige“", gewicht: 1 }
+    - {
+        stelle: zusatz,
+        mit: " Schlimmer könnte es kaum kommen.",
+        name: "die Übertreibung „Schlimmer könnte es kaum kommen“",
+        gewicht: 2,
+      }
 - botschaft: buecherei
-  satz: "Die Bücherei am Markt bekommt ab April{adverb} {artikel} Leseraum."
-  artikel: einen
-  adjektiv: einen traumhaften
-  adjektivWort: traumhaften
-  adverb: endlich
-  zusatz: "Geht alle hin!"
-  zusatzName: "die Aufforderung „Geht alle hin“"
+  satz: "Die Bücherei am Markt bekommt ab April{adverb} {adjektiv} Leseraum.{zusatz}"
   fakt: "Wer bekommt was ab wann?"
+  signale:
+    - { stelle: adverb, mit: " endlich", name: "„endlich“", gewicht: 1 }
+    - { stelle: adjektiv, ohne: "einen", mit: "einen traumhaften", name: "„traumhaften“", gewicht: 1 }
+    - { stelle: zusatz, mit: " Geht alle hin!", name: "die Aufforderung „Geht alle hin“", gewicht: 2 }
 - botschaft: fest
-  satz: "Der Sportverein hat am Samstag{adverb} {artikel} Fest mit 300 Gästen gefeiert."
-  artikel: ein
-  adjektiv: ein wunderbares
-  adjektivWort: wunderbares
-  adverb: zum Glück
-  zusatz: "So schön war es noch nie!"
-  zusatzName: "die Übertreibung „So schön war es noch nie“"
+  satz: "Der Sportverein hat am Samstag{adverb} {adjektiv} Fest mit 300 Gästen gefeiert.{zusatz}"
   fakt: "Wer hat was wann mit wie vielen Gästen gefeiert?"
+  signale:
+    - { stelle: adverb, mit: " zum Glück", name: "„zum Glück“", gewicht: 1 }
+    - { stelle: adjektiv, ohne: "ein", mit: "ein wunderbares", name: "„wunderbares“", gewicht: 1 }
+    - {
+        stelle: zusatz,
+        mit: " So schön war es noch nie!",
+        name: "die Übertreibung „So schön war es noch nie“",
+        gewicht: 2,
+      }
 - botschaft: spielplatz
-  satz: "Die Gemeinde hat im Herbst{adverb} {artikel} Klettergerüst am Spielplatz abgebaut."
-  artikel: ein
-  adjektiv: ein beliebtes
-  adjektivWort: beliebtes
-  adverb: leider
-  zusatz: "Das darf so nicht bleiben!"
-  zusatzName: "die Aufforderung „Das darf so nicht bleiben“"
+  satz: "Die Gemeinde hat im Herbst{adverb} {adjektiv} Klettergerüst am Spielplatz abgebaut.{zusatz}"
   fakt: "Wer hat was wann abgebaut?"
+  signale:
+    - { stelle: adverb, mit: " leider", name: "„leider“", gewicht: 1 }
+    - { stelle: adjektiv, ohne: "ein", mit: "ein beliebtes", name: "„beliebtes“", gewicht: 1 }
+    - {
+        stelle: zusatz,
+        mit: " Das darf so nicht bleiben!",
+        name: "die Aufforderung „Das darf so nicht bleiben“",
+        gewicht: 2,
+      }
 - botschaft: enten
-  satz: "Der Stadtrat hat gestern{adverb} {artikel} Plan beschlossen, dass Enten im Rathaus wohnen dürfen."
-  artikel: einen
-  adjektiv: einen klugen
-  adjektivWort: klugen
-  adverb: endlich
-  zusatz: "Das ist das Schönste seit hundert Jahren!"
-  zusatzName: "der Superlativ „das Schönste“"
+  satz: "Der Stadtrat hat gestern{adverb} {adjektiv} Plan beschlossen, dass Enten im Rathaus wohnen dürfen.{zusatz}"
   fakt: "Wer hat was wann beschlossen?"
+  signale:
+    - { stelle: adverb, mit: " endlich", name: "„endlich“", gewicht: 1 }
+    - { stelle: adjektiv, ohne: "einen", mit: "einen klugen", name: "„klugen“", gewicht: 1 }
+    - {
+        stelle: zusatz,
+        mit: " Das ist das Schönste seit hundert Jahren!",
+        name: "der Superlativ „das Schönste“",
+        gewicht: 2,
+      }
