@@ -5,7 +5,8 @@ und Reportage: Ein Text informiert, wenn er sagt, was geschehen ist, und wertet,
 findet. Signale sind wertende Adjektive, Wörter wie „endlich“, „leider“ oder „zum Glück“, Superlative, Übertreibungen
 und Aufforderungen. Die Nachricht berichtet sachlich, der Kommentar sagt begründet die Meinung einer genannten Person,
 die Reportage macht ein wirkliches Ereignis miterlebbar. In Kapitel 2 geht es um die Titelseite (Aufmacher,
-Schlagzeile, Vorspann), die Ressorts und die Online-Zeitung.
+Schlagzeile, Vorspann), die Ressorts und die Online-Zeitung. In Kapitel 3 geht es um Werbung: Teile einer Anzeige,
+sprachliche Mittel, informieren oder beeinflussen, Zielgruppe und Drehbuch.
 
 ## Nachricht, Kommentar, Reportage
 
@@ -51,6 +52,27 @@ Zeitungen ordnen ihre Texte in Ressorts (Abteilungen) wie Politik, Wirtschaft, S
 Meldung kann zu zwei Ressorts passen. Online-Zeitungen werden laufend aktualisiert, haben Menüs statt Seiten, Links
 zu anderen Texten und oft Kommentarfelder. Gedruckte Zeitungen erscheinen an festen Tagen und ändern sich nach dem
 Druck nicht.
+
+## Werbung untersuchen
+
+### Das brauchst du hier
+
+Werbung benutzt oft Vergleiche und Metaphern. Ein Vergleich verbindet zwei Dinge meist mit „wie“; eine Metapher sagt
+eine Sache für eine andere, ohne „wie“.
+
+### Eine Anzeige zerlegen
+
+Eine Werbeanzeige soll Aufmerksamkeit wecken und zum Kaufen anregen. Typische Teile sind Produktname, Slogan (ein
+kurzer, einprägsamer Spruch), Blickfang (auch Eyecatcher: was den Blick zuerst holt), Produktbild, Angaben zum
+Produkt und eine Aufforderung. Werbesprache nutzt Superlative, Vergleiche, Metaphern, Aufforderungen, Alliterationen
+(gleicher Anlaut) und Reime.
+
+### Wirkung und Werbespot
+
+Werbung informiert und will beeinflussen: fühlen, wollen oder kaufen. Ein altes Modell dafür heißt AIDA
+(Aufmerksamkeit, Interesse, Wunsch, Handlung); es beschreibt, was Werbende erreichen wollen, und sagt nicht, wie
+Menschen wirklich entscheiden. Die Zielgruppe sind die Menschen, die die Werbung ansprechen soll. Ein Drehbuch für
+einen Spot sagt Szene für Szene, was man sieht und hört.
 
 ## Gehört nicht dazu
 

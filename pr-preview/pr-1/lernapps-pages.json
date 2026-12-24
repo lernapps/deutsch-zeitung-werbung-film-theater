@@ -42,6 +42,25 @@
       "competencies": [
         "zeitung-aufbau"
       ]
+    },
+    {
+      "path": "werbung/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/vergleich-und-metapher"
+    },
+    {
+      "path": "werbung/anzeige/",
+      "title": "Eine Anzeige zerlegen",
+      "competencies": [
+        "werbung-untersuchen"
+      ]
+    },
+    {
+      "path": "werbung/wirkung-und-spot/",
+      "title": "Wirkung und Werbespot",
+      "competencies": [
+        "werbung-untersuchen"
+      ]
     }
   ]
 }
