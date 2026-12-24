@@ -28,6 +28,20 @@
       "competencies": [
         "reportage"
       ]
+    },
+    {
+      "path": "zeitung/titelseite/",
+      "title": "Die Titelseite",
+      "competencies": [
+        "zeitung-aufbau"
+      ]
+    },
+    {
+      "path": "zeitung/ressorts-und-online/",
+      "title": "Ressorts und Online",
+      "competencies": [
+        "zeitung-aufbau"
+      ]
     }
   ]
 }

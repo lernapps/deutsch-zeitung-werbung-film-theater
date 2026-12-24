@@ -4,7 +4,8 @@ Die App zeigt an erfundenen Beispielen, wie Medien den Blick lenken. In Kapitel 
 und Reportage: Ein Text informiert, wenn er sagt, was geschehen ist, und wertet, wenn er zeigt, wie jemand das
 findet. Signale sind wertende Adjektive, Wörter wie „endlich“, „leider“ oder „zum Glück“, Superlative, Übertreibungen
 und Aufforderungen. Die Nachricht berichtet sachlich, der Kommentar sagt begründet die Meinung einer genannten Person,
-die Reportage macht ein wirkliches Ereignis miterlebbar.
+die Reportage macht ein wirkliches Ereignis miterlebbar. In Kapitel 2 geht es um die Titelseite (Aufmacher,
+Schlagzeile, Vorspann), die Ressorts und die Online-Zeitung.
 
 ## Nachricht, Kommentar, Reportage
 
@@ -34,6 +35,22 @@ Tatsachen stimmen. Werten heißt nicht lügen. In vielen Zeitungen stehen Kommen
 Eine Reportage berichtet über ein wirkliches Ereignis so, dass man es miterlebt: Sie beginnt oft mit einer Szene,
 schildert Eindrücke vor Ort, lässt Beteiligte wörtlich sprechen, steht oft im Präsens und wechselt zwischen nahen
 Szenen und Hintergrundwissen. Sie informiert, urteilt aber nicht wie ein Kommentar und erfindet nichts.
+
+## Aufbau einer Zeitung
+
+### Die Titelseite
+
+Auf der Titelseite stehen oben der Zeitungskopf mit dem Namen der Zeitung und dann die wichtigsten Texte. Die
+größte Nachricht heißt Aufmacher. Zu einer Schlagzeile (der großen Überschrift) können eine Dachzeile darüber und
+eine Unterzeile darunter gehören. Der Vorspann fasst das Wichtigste in wenigen Sätzen zusammen. Unter einem Foto
+steht die Bildunterschrift. Ein Anreißer ist ein kurzer Hinweis auf einen Text weiter hinten.
+
+### Ressorts und Online
+
+Zeitungen ordnen ihre Texte in Ressorts (Abteilungen) wie Politik, Wirtschaft, Sport, Kultur und Lokales. Eine
+Meldung kann zu zwei Ressorts passen. Online-Zeitungen werden laufend aktualisiert, haben Menüs statt Seiten, Links
+zu anderen Texten und oft Kommentarfelder. Gedruckte Zeitungen erscheinen an festen Tagen und ändern sich nach dem
+Druck nicht.
 
 ## Gehört nicht dazu
 
