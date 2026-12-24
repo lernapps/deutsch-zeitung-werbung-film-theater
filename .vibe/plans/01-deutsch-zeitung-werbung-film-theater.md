@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -31,6 +31,13 @@ Kinder erkennen, wie Zeitung, Werbung, Film und Theater ihren Blick lenken: info
 - Commits gehen laufend auf `work` (Auftrag des Orchestrators, wegen Nutzungslimits; die Planregel „push nothing before Commit“ weicht dem).
 
 ## Notes
+
+### Vorgaben des Orchestrators zum Plan
+
+- Regler: Stufe ±1 **und** richtige Reihenfolge; jede Runde hat je eine Äußerung von Stufe 1 und 5.
+- Generierte Schlagzeilen und Slogans: nur ausgedachte Produkte und Marken ohne Ähnlichkeit zu echten; Absurdes selten.
+- Theater: ein kurzer gemeinfreier Auszug (Schiller „Wilhelm Tell“ oder Kleist „Der zerbrochne Krug“); falls zu schwer, Grund nennen.
+- FilmKamera, Treppenvergleich und die Regler-Erweiterung mit Commit melden.
 
 ### Karte (Strang `deutsch/texte-medien`, alle Richtstufe 7/8)
 
@@ -175,10 +182,11 @@ Issue und Regeln, Konzepte K-05, K-06, K-08, K-13. Quellen der Einzelbegriffe: f
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
 - [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: „Ja zum Plan E25, (a) bis (e) eingeschlossen.“ Vorgaben: Regler mit Reihenfolge und je einer Äußerung von Stufe 1 und 5; nur ausgedachte Marken, Absurdes selten; kurzer gemeinfreier Dramenauszug, sonst Grund nennen.
 
 ### Content method
 
@@ -243,7 +251,7 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
