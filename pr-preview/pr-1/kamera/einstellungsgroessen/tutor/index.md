@@ -54,15 +54,15 @@ Interaktiv: Die Kamera zum Ausprobieren zeigt acht Einstellungsgrößen: Weit (L
 - **Einstellungsgröße**: Wie groß Figur und Umgebung im Bild sind, also wie viel die Kamera zeigt.
 
 Von weit nach nah:
-- Größe | Was du siehst
-- Weit | weite Landschaft, Menschen winzig
-- Totale | die ganze Figur klein in der Umgebung
-- Halbtotale | die Figur von Kopf bis Fuß
-- Amerikanisch | etwa ab den Oberschenkeln
-- Halbnah | etwa ab der Hüfte
-- Nah | Kopf und Brust
-- Groß | das ganze Gesicht
-- Detail | ein kleiner Teil, zum Beispiel die Augen
+- Größe | Was du siehst | Kann zeigen
+- Weit | weite Landschaft, Menschen winzig | den Ort, die Figur verloren darin
+- Totale | die ganze Figur klein in der Umgebung | wo die Handlung spielt
+- Halbtotale | die Figur von Kopf bis Fuß | die Körperhaltung
+- Amerikanisch | etwa ab den Oberschenkeln | Haltung und Hände
+- Halbnah | etwa ab der Hüfte | Gesten
+- Nah | Kopf und Brust | Gesten und Miene
+- Groß | das ganze Gesicht | ein Gefühl
+- Detail | ein kleiner Teil, zum Beispiel die Augen | etwas Wichtiges
 
 Amerikanisch und Halbnah liegen dicht beieinander. Wo ein Bild genau dazwischen liegt, zählt in dieser App beides.
 
@@ -75,6 +75,8 @@ Amerikanisch und Halbnah liegen dicht beieinander. Wo ein Bild genau dazwischen 
 - Aufgabe `groesse-waehlen` (unten)
 
 ### Deine Einstellungen
+
+- Aufgabe `zettel` (unten)
 
 - Aufgabe `drei-einstellungen` (unten)
 
@@ -116,57 +118,57 @@ Amerikanisch und Halbnah liegen dicht beieinander. Wo ein Bild genau dazwischen 
   - Nr. 14: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Totale 2. Amerikanisch 3. Nah 4. Halbtotale → Lösung: Amerikanisch oder Halbnah
   - Nr. 15: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Halbtotale 2. Totale 3. Amerikanisch 4. Weit → Lösung: Totale
   - Nr. 16: Welche Einstellung siehst du? Das Bild zeigt Kopf und Brust. 1. Halbnah 2. Detail 3. Groß 4. Nah → Lösung: Nah
-  - Nr. 17: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Nah 2. Amerikanisch 3. Halbtotale 4. Totale → Lösung: Amerikanisch oder Halbnah
-  - Nr. 18: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Weit 2. Halbtotale 3. Amerikanisch 4. Totale → Lösung: Weit
-  - Nr. 19: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Detail 2. Groß 3. Halbnah 4. Nah → Lösung: Groß
-  - Nr. 20: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Nah 2. Totale 3. Amerikanisch 4. Halbtotale → Lösung: Amerikanisch oder Halbnah
-  - Nr. 21: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Nah 2. Halbtotale 3. Groß 4. Halbnah → Lösung: Halbnah oder Amerikanisch
-  - Nr. 22: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Halbtotale 2. Amerikanisch 3. Totale 4. Weit → Lösung: Weit
-  - Nr. 23: Welche Einstellung siehst du? Das Bild zeigt die Figur von Kopf bis Fuß, sie füllt das Bild. 1. Totale 2. Amerikanisch 3. Halbtotale 4. Weit → Lösung: Halbtotale
-  - Nr. 24: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Halbnah 2. Halbtotale 3. Nah 4. Groß → Lösung: Halbnah oder Amerikanisch
-  - Nr. 25: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Groß 2. Halbnah 3. Nah 4. Halbtotale → Lösung: Halbnah oder Amerikanisch
-  - Nr. 26: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Halbtotale 2. Totale 3. Nah 4. Amerikanisch → Lösung: Amerikanisch oder Halbnah
-  - Nr. 27: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Amerikanisch 2. Halbtotale 3. Nah 4. Totale → Lösung: Amerikanisch oder Halbnah
-  - Nr. 28: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Weit 2. Halbtotale 3. Amerikanisch 4. Totale → Lösung: Totale
-  - Nr. 29: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Detail 2. Groß 3. Nah 4. Halbnah → Lösung: Groß
-  - Nr. 30: Welche Einstellung siehst du? Das Bild zeigt Kopf und Brust. 1. Halbnah 2. Nah 3. Groß 4. Detail → Lösung: Nah
-  - Nr. 31: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Totale 2. Halbtotale 3. Amerikanisch 4. Nah → Lösung: Amerikanisch oder Halbnah
-  - Nr. 32: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Nah 2. Halbtotale 3. Halbnah 4. Groß → Lösung: Halbnah oder Amerikanisch
-  - Nr. 33: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Weit 2. Totale 3. Amerikanisch 4. Halbtotale → Lösung: Weit
-  - Nr. 34: Welche Einstellung siehst du? Das Bild zeigt nur ein kleines Stück, hier die Augen. 1. Groß 2. Nah 3. Detail 4. Halbnah → Lösung: Detail
-  - Nr. 35: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Halbtotale 2. Nah 3. Halbnah 4. Groß → Lösung: Halbnah oder Amerikanisch
-  - Nr. 36: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Halbtotale 2. Weit 3. Totale 4. Amerikanisch → Lösung: Weit
-  - Nr. 37: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Groß 2. Halbnah 3. Nah 4. Detail → Lösung: Groß
-  - Nr. 38: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Halbnah 2. Groß 3. Halbtotale 4. Nah → Lösung: Halbnah oder Amerikanisch
-  - Nr. 39: Welche Einstellung siehst du? Das Bild zeigt nur ein kleines Stück, hier die Augen. 1. Nah 2. Detail 3. Halbnah 4. Groß → Lösung: Detail
-  - Nr. 40: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Detail 2. Nah 3. Halbnah 4. Groß → Lösung: Groß
-  - Nr. 41: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Totale 2. Weit 3. Halbtotale 4. Amerikanisch → Lösung: Weit
-  - Nr. 42: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Weit 2. Halbtotale 3. Totale 4. Amerikanisch → Lösung: Weit
-  - Nr. 43: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Nah 2. Halbnah 3. Groß 4. Detail → Lösung: Groß
-  - Nr. 44: Welche Einstellung siehst du? Das Bild zeigt die Figur von Kopf bis Fuß, sie füllt das Bild. 1. Totale 2. Halbtotale 3. Weit 4. Amerikanisch → Lösung: Halbtotale
-  - Nr. 45: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Halbtotale 2. Amerikanisch 3. Weit 4. Totale → Lösung: Totale
-  - Nr. 46: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Amerikanisch 2. Halbtotale 3. Weit 4. Totale → Lösung: Totale
-  - Nr. 47: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Halbtotale 2. Totale 3. Weit 4. Amerikanisch → Lösung: Weit
-  - Nr. 48: Welche Einstellung siehst du? Das Bild zeigt die Figur von Kopf bis Fuß, sie füllt das Bild. 1. Totale 2. Weit 3. Halbtotale 4. Amerikanisch → Lösung: Halbtotale
-  - Nr. 49: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Amerikanisch 2. Halbtotale 3. Totale 4. Nah → Lösung: Amerikanisch oder Halbnah
-  - Nr. 50: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Amerikanisch 2. Totale 3. Halbtotale 4. Weit → Lösung: Totale
-  - Nr. 51: Welche Einstellung siehst du? Das Bild zeigt Kopf und Brust. 1. Groß 2. Halbnah 3. Detail 4. Nah → Lösung: Nah
-  - Nr. 52: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Halbtotale 2. Amerikanisch 3. Nah 4. Totale → Lösung: Amerikanisch oder Halbnah
-  - Nr. 53: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Halbtotale 2. Nah 3. Amerikanisch 4. Totale → Lösung: Amerikanisch oder Halbnah
-  - Nr. 54: Welche Einstellung siehst du? Das Bild zeigt die Figur von Kopf bis Fuß, sie füllt das Bild. 1. Amerikanisch 2. Totale 3. Weit 4. Halbtotale → Lösung: Halbtotale
-  - Nr. 55: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Halbnah 2. Nah 3. Groß 4. Halbtotale → Lösung: Halbnah oder Amerikanisch
-  - Nr. 56: Welche Einstellung siehst du? Das Bild zeigt Kopf und Brust. 1. Halbnah 2. Groß 3. Detail 4. Nah → Lösung: Nah
-  - Nr. 57: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Halbtotale 2. Weit 3. Amerikanisch 4. Totale → Lösung: Totale
-  - Nr. 58: Welche Einstellung siehst du? Das Bild zeigt die Figur von Kopf bis Fuß, sie füllt das Bild. 1. Amerikanisch 2. Weit 3. Halbtotale 4. Totale → Lösung: Halbtotale
-  - Nr. 59: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Groß 2. Halbnah 3. Detail 4. Nah → Lösung: Groß
-  - Nr. 60: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Halbnah 2. Detail 3. Groß 4. Nah → Lösung: Groß
-  - Nr. 61: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Halbnah 2. Detail 3. Nah 4. Groß → Lösung: Groß
-  - Nr. 62: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Totale 2. Weit 3. Amerikanisch 4. Halbtotale → Lösung: Totale
-  - Nr. 63: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Weit 2. Amerikanisch 3. Halbtotale 4. Totale → Lösung: Totale
-  - Nr. 64: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Halbtotale 2. Nah 3. Totale 4. Amerikanisch → Lösung: Amerikanisch oder Halbnah
-  - Nr. 65: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Halbnah 2. Halbtotale 3. Groß 4. Nah → Lösung: Halbnah oder Amerikanisch
-  - Nr. 66: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Nah 2. Groß 3. Halbnah 4. Detail → Lösung: Groß
-  - Nr. 67: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Groß 2. Detail 3. Halbnah 4. Nah → Lösung: Groß
+  - Nr. 17: Welche Einstellung siehst du? Das Bild zeigt Kopf und Brust. 1. Groß 2. Detail 3. Halbnah 4. Nah → Lösung: Nah
+  - Nr. 18: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Nah 2. Amerikanisch 3. Halbtotale 4. Totale → Lösung: Amerikanisch oder Halbnah
+  - Nr. 19: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Weit 2. Halbtotale 3. Amerikanisch 4. Totale → Lösung: Weit
+  - Nr. 20: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Detail 2. Groß 3. Halbnah 4. Nah → Lösung: Groß
+  - Nr. 21: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Nah 2. Totale 3. Amerikanisch 4. Halbtotale → Lösung: Amerikanisch oder Halbnah
+  - Nr. 22: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Nah 2. Halbtotale 3. Groß 4. Halbnah → Lösung: Halbnah oder Amerikanisch
+  - Nr. 23: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Halbtotale 2. Amerikanisch 3. Totale 4. Weit → Lösung: Weit
+  - Nr. 24: Welche Einstellung siehst du? Das Bild zeigt die Figur von Kopf bis Fuß, sie füllt das Bild. 1. Totale 2. Amerikanisch 3. Halbtotale 4. Weit → Lösung: Halbtotale
+  - Nr. 25: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Halbnah 2. Halbtotale 3. Nah 4. Groß → Lösung: Halbnah oder Amerikanisch
+  - Nr. 26: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Groß 2. Halbnah 3. Nah 4. Halbtotale → Lösung: Halbnah oder Amerikanisch
+  - Nr. 27: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Halbtotale 2. Totale 3. Nah 4. Amerikanisch → Lösung: Amerikanisch oder Halbnah
+  - Nr. 28: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Amerikanisch 2. Halbtotale 3. Nah 4. Totale → Lösung: Amerikanisch oder Halbnah
+  - Nr. 29: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Weit 2. Halbtotale 3. Amerikanisch 4. Totale → Lösung: Totale
+  - Nr. 30: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Detail 2. Groß 3. Nah 4. Halbnah → Lösung: Groß
+  - Nr. 31: Welche Einstellung siehst du? Das Bild zeigt Kopf und Brust. 1. Halbnah 2. Nah 3. Groß 4. Detail → Lösung: Nah
+  - Nr. 32: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Totale 2. Halbtotale 3. Amerikanisch 4. Nah → Lösung: Amerikanisch oder Halbnah
+  - Nr. 33: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Groß 2. Halbnah 3. Nah 4. Halbtotale → Lösung: Halbnah oder Amerikanisch
+  - Nr. 34: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Nah 2. Halbtotale 3. Halbnah 4. Groß → Lösung: Halbnah oder Amerikanisch
+  - Nr. 35: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Weit 2. Totale 3. Amerikanisch 4. Halbtotale → Lösung: Weit
+  - Nr. 36: Welche Einstellung siehst du? Das Bild zeigt nur ein kleines Stück, hier die Augen. 1. Groß 2. Nah 3. Detail 4. Halbnah → Lösung: Detail
+  - Nr. 37: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Halbtotale 2. Nah 3. Halbnah 4. Groß → Lösung: Halbnah oder Amerikanisch
+  - Nr. 38: Welche Einstellung siehst du? Das Bild zeigt Kopf und Brust. 1. Groß 2. Halbnah 3. Nah 4. Detail → Lösung: Nah
+  - Nr. 39: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Halbtotale 2. Weit 3. Totale 4. Amerikanisch → Lösung: Weit
+  - Nr. 40: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Groß 2. Halbnah 3. Nah 4. Detail → Lösung: Groß
+  - Nr. 41: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Halbnah 2. Groß 3. Halbtotale 4. Nah → Lösung: Halbnah oder Amerikanisch
+  - Nr. 42: Welche Einstellung siehst du? Das Bild zeigt nur ein kleines Stück, hier die Augen. 1. Nah 2. Detail 3. Halbnah 4. Groß → Lösung: Detail
+  - Nr. 43: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Detail 2. Nah 3. Halbnah 4. Groß → Lösung: Groß
+  - Nr. 44: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Totale 2. Weit 3. Halbtotale 4. Amerikanisch → Lösung: Weit
+  - Nr. 45: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Weit 2. Halbtotale 3. Totale 4. Amerikanisch → Lösung: Weit
+  - Nr. 46: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Nah 2. Halbnah 3. Groß 4. Detail → Lösung: Groß
+  - Nr. 47: Welche Einstellung siehst du? Das Bild zeigt die Figur von Kopf bis Fuß, sie füllt das Bild. 1. Totale 2. Halbtotale 3. Weit 4. Amerikanisch → Lösung: Halbtotale
+  - Nr. 48: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Halbtotale 2. Groß 3. Nah 4. Halbnah → Lösung: Halbnah oder Amerikanisch
+  - Nr. 49: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Halbtotale 2. Amerikanisch 3. Weit 4. Totale → Lösung: Totale
+  - Nr. 50: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Amerikanisch 2. Halbtotale 3. Weit 4. Totale → Lösung: Totale
+  - Nr. 51: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Halbtotale 2. Totale 3. Weit 4. Amerikanisch → Lösung: Weit
+  - Nr. 52: Welche Einstellung siehst du? Das Bild zeigt die Figur von Kopf bis Fuß, sie füllt das Bild. 1. Totale 2. Weit 3. Halbtotale 4. Amerikanisch → Lösung: Halbtotale
+  - Nr. 53: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Amerikanisch 2. Halbtotale 3. Totale 4. Nah → Lösung: Amerikanisch oder Halbnah
+  - Nr. 54: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Amerikanisch 2. Totale 3. Halbtotale 4. Weit → Lösung: Totale
+  - Nr. 55: Welche Einstellung siehst du? Das Bild zeigt Kopf und Brust. 1. Groß 2. Halbnah 3. Detail 4. Nah → Lösung: Nah
+  - Nr. 56: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Halbtotale 2. Amerikanisch 3. Nah 4. Totale → Lösung: Amerikanisch oder Halbnah
+  - Nr. 57: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von den Oberschenkeln an aufwärts. 1. Halbtotale 2. Nah 3. Amerikanisch 4. Totale → Lösung: Amerikanisch oder Halbnah
+  - Nr. 58: Welche Einstellung siehst du? Das Bild zeigt die Figur von Kopf bis Fuß, sie füllt das Bild. 1. Amerikanisch 2. Totale 3. Weit 4. Halbtotale → Lösung: Halbtotale
+  - Nr. 59: Welche Einstellung siehst du? Das Bild zeigt die Figur etwa von der Hüfte an aufwärts. 1. Halbnah 2. Nah 3. Groß 4. Halbtotale → Lösung: Halbnah oder Amerikanisch
+  - Nr. 60: Welche Einstellung siehst du? Das Bild zeigt Kopf und Brust. 1. Halbnah 2. Groß 3. Detail 4. Nah → Lösung: Nah
+  - Nr. 61: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Detail 2. Groß 3. Halbnah 4. Nah → Lösung: Groß
+  - Nr. 62: Welche Einstellung siehst du? Das Bild zeigt eine weite Landschaft, der Mensch ist winzig. 1. Weit 2. Halbtotale 3. Amerikanisch 4. Totale → Lösung: Weit
+  - Nr. 63: Welche Einstellung siehst du? Das Bild zeigt die ganze Figur klein in ihrer Umgebung. 1. Halbtotale 2. Weit 3. Amerikanisch 4. Totale → Lösung: Totale
+  - Nr. 64: Welche Einstellung siehst du? Das Bild zeigt die Figur von Kopf bis Fuß, sie füllt das Bild. 1. Amerikanisch 2. Weit 3. Halbtotale 4. Totale → Lösung: Halbtotale
+  - Nr. 65: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Groß 2. Halbnah 3. Detail 4. Nah → Lösung: Groß
+  - Nr. 66: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Halbnah 2. Detail 3. Groß 4. Nah → Lösung: Groß
+  - Nr. 67: Welche Einstellung siehst du? Das Bild zeigt das ganze Gesicht, fast formatfüllend. 1. Halbnah 2. Detail 3. Nah 4. Groß → Lösung: Groß
 
 ### Aufgabe groesse-waehlen
 
@@ -194,57 +196,69 @@ Amerikanisch und Halbnah liegen dicht beieinander. Wo ein Bild genau dazwischen 
   - Nr. 14: Welches Bild zeigt „Amerikanisch“? 1. die ganze Figur klein in ihrer Umgebung 2. die Figur etwa von den Oberschenkeln an aufwärts 3. Kopf und Brust 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Amerikanisch oder Halbnah
   - Nr. 15: Welches Bild zeigt „Totale“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. die ganze Figur klein in ihrer Umgebung 3. die Figur etwa von den Oberschenkeln an aufwärts 4. eine weite Landschaft, der Mensch ist winzig → Lösung: Totale
   - Nr. 16: Welches Bild zeigt „Nah“? 1. die Figur etwa von der Hüfte an aufwärts 2. nur ein kleines Stück, hier die Augen 3. das ganze Gesicht, fast formatfüllend 4. Kopf und Brust → Lösung: Nah
-  - Nr. 17: Welches Bild zeigt „Amerikanisch“? 1. Kopf und Brust 2. die Figur etwa von den Oberschenkeln an aufwärts 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. die ganze Figur klein in ihrer Umgebung → Lösung: Amerikanisch oder Halbnah
-  - Nr. 18: Welches Bild zeigt „Weit“? 1. eine weite Landschaft, der Mensch ist winzig 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die ganze Figur klein in ihrer Umgebung → Lösung: Weit
-  - Nr. 19: Welches Bild zeigt „Groß“? 1. nur ein kleines Stück, hier die Augen 2. das ganze Gesicht, fast formatfüllend 3. die Figur etwa von der Hüfte an aufwärts 4. Kopf und Brust → Lösung: Groß
-  - Nr. 20: Welches Bild zeigt „Amerikanisch“? 1. Kopf und Brust 2. die ganze Figur klein in ihrer Umgebung 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Amerikanisch oder Halbnah
-  - Nr. 21: Welches Bild zeigt „Halbnah“? 1. Kopf und Brust 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. das ganze Gesicht, fast formatfüllend 4. die Figur etwa von der Hüfte an aufwärts → Lösung: Halbnah oder Amerikanisch
-  - Nr. 22: Welches Bild zeigt „Weit“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. die Figur etwa von den Oberschenkeln an aufwärts 3. die ganze Figur klein in ihrer Umgebung 4. eine weite Landschaft, der Mensch ist winzig → Lösung: Weit
-  - Nr. 23: Welches Bild zeigt „Halbtotale“? 1. die ganze Figur klein in ihrer Umgebung 2. die Figur etwa von den Oberschenkeln an aufwärts 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. eine weite Landschaft, der Mensch ist winzig → Lösung: Halbtotale
-  - Nr. 24: Welches Bild zeigt „Halbnah“? 1. die Figur etwa von der Hüfte an aufwärts 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. Kopf und Brust 4. das ganze Gesicht, fast formatfüllend → Lösung: Halbnah oder Amerikanisch
-  - Nr. 25: Welches Bild zeigt „Halbnah“? 1. das ganze Gesicht, fast formatfüllend 2. die Figur etwa von der Hüfte an aufwärts 3. Kopf und Brust 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Halbnah oder Amerikanisch
-  - Nr. 26: Welches Bild zeigt „Amerikanisch“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. die ganze Figur klein in ihrer Umgebung 3. Kopf und Brust 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Amerikanisch oder Halbnah
-  - Nr. 27: Welches Bild zeigt „Amerikanisch“? 1. die Figur etwa von den Oberschenkeln an aufwärts 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. Kopf und Brust 4. die ganze Figur klein in ihrer Umgebung → Lösung: Amerikanisch oder Halbnah
-  - Nr. 28: Welches Bild zeigt „Totale“? 1. eine weite Landschaft, der Mensch ist winzig 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die ganze Figur klein in ihrer Umgebung → Lösung: Totale
-  - Nr. 29: Welches Bild zeigt „Groß“? 1. nur ein kleines Stück, hier die Augen 2. das ganze Gesicht, fast formatfüllend 3. Kopf und Brust 4. die Figur etwa von der Hüfte an aufwärts → Lösung: Groß
-  - Nr. 30: Welches Bild zeigt „Nah“? 1. die Figur etwa von der Hüfte an aufwärts 2. Kopf und Brust 3. das ganze Gesicht, fast formatfüllend 4. nur ein kleines Stück, hier die Augen → Lösung: Nah
-  - Nr. 31: Welches Bild zeigt „Amerikanisch“? 1. die ganze Figur klein in ihrer Umgebung 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die Figur etwa von den Oberschenkeln an aufwärts 4. Kopf und Brust → Lösung: Amerikanisch oder Halbnah
-  - Nr. 32: Welches Bild zeigt „Halbnah“? 1. Kopf und Brust 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die Figur etwa von der Hüfte an aufwärts 4. das ganze Gesicht, fast formatfüllend → Lösung: Halbnah oder Amerikanisch
-  - Nr. 33: Welches Bild zeigt „Weit“? 1. eine weite Landschaft, der Mensch ist winzig 2. die ganze Figur klein in ihrer Umgebung 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Weit
-  - Nr. 34: Welches Bild zeigt „Detail“? 1. das ganze Gesicht, fast formatfüllend 2. Kopf und Brust 3. nur ein kleines Stück, hier die Augen 4. die Figur etwa von der Hüfte an aufwärts → Lösung: Detail
-  - Nr. 35: Welches Bild zeigt „Halbnah“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. Kopf und Brust 3. die Figur etwa von der Hüfte an aufwärts 4. das ganze Gesicht, fast formatfüllend → Lösung: Halbnah oder Amerikanisch
-  - Nr. 36: Welches Bild zeigt „Weit“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. eine weite Landschaft, der Mensch ist winzig 3. die ganze Figur klein in ihrer Umgebung 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Weit
-  - Nr. 37: Welches Bild zeigt „Groß“? 1. das ganze Gesicht, fast formatfüllend 2. die Figur etwa von der Hüfte an aufwärts 3. Kopf und Brust 4. nur ein kleines Stück, hier die Augen → Lösung: Groß
-  - Nr. 38: Welches Bild zeigt „Halbnah“? 1. die Figur etwa von der Hüfte an aufwärts 2. das ganze Gesicht, fast formatfüllend 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. Kopf und Brust → Lösung: Halbnah oder Amerikanisch
-  - Nr. 39: Welches Bild zeigt „Detail“? 1. Kopf und Brust 2. nur ein kleines Stück, hier die Augen 3. die Figur etwa von der Hüfte an aufwärts 4. das ganze Gesicht, fast formatfüllend → Lösung: Detail
-  - Nr. 40: Welches Bild zeigt „Groß“? 1. nur ein kleines Stück, hier die Augen 2. Kopf und Brust 3. die Figur etwa von der Hüfte an aufwärts 4. das ganze Gesicht, fast formatfüllend → Lösung: Groß
-  - Nr. 41: Welches Bild zeigt „Weit“? 1. die ganze Figur klein in ihrer Umgebung 2. eine weite Landschaft, der Mensch ist winzig 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Weit
-  - Nr. 42: Welches Bild zeigt „Weit“? 1. eine weite Landschaft, der Mensch ist winzig 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die ganze Figur klein in ihrer Umgebung 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Weit
-  - Nr. 43: Welches Bild zeigt „Groß“? 1. Kopf und Brust 2. die Figur etwa von der Hüfte an aufwärts 3. das ganze Gesicht, fast formatfüllend 4. nur ein kleines Stück, hier die Augen → Lösung: Groß
-  - Nr. 44: Welches Bild zeigt „Halbtotale“? 1. die ganze Figur klein in ihrer Umgebung 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. eine weite Landschaft, der Mensch ist winzig 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Halbtotale
-  - Nr. 45: Welches Bild zeigt „Totale“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. die Figur etwa von den Oberschenkeln an aufwärts 3. eine weite Landschaft, der Mensch ist winzig 4. die ganze Figur klein in ihrer Umgebung → Lösung: Totale
-  - Nr. 46: Welches Bild zeigt „Totale“? 1. die Figur etwa von den Oberschenkeln an aufwärts 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. eine weite Landschaft, der Mensch ist winzig 4. die ganze Figur klein in ihrer Umgebung → Lösung: Totale
-  - Nr. 47: Welches Bild zeigt „Weit“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. die ganze Figur klein in ihrer Umgebung 3. eine weite Landschaft, der Mensch ist winzig 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Weit
-  - Nr. 48: Welches Bild zeigt „Halbtotale“? 1. die ganze Figur klein in ihrer Umgebung 2. eine weite Landschaft, der Mensch ist winzig 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Halbtotale
-  - Nr. 49: Welches Bild zeigt „Amerikanisch“? 1. die Figur etwa von den Oberschenkeln an aufwärts 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die ganze Figur klein in ihrer Umgebung 4. Kopf und Brust → Lösung: Amerikanisch oder Halbnah
-  - Nr. 50: Welches Bild zeigt „Totale“? 1. die Figur etwa von den Oberschenkeln an aufwärts 2. die ganze Figur klein in ihrer Umgebung 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. eine weite Landschaft, der Mensch ist winzig → Lösung: Totale
-  - Nr. 51: Welches Bild zeigt „Nah“? 1. das ganze Gesicht, fast formatfüllend 2. die Figur etwa von der Hüfte an aufwärts 3. nur ein kleines Stück, hier die Augen 4. Kopf und Brust → Lösung: Nah
-  - Nr. 52: Welches Bild zeigt „Amerikanisch“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. die Figur etwa von den Oberschenkeln an aufwärts 3. Kopf und Brust 4. die ganze Figur klein in ihrer Umgebung → Lösung: Amerikanisch oder Halbnah
-  - Nr. 53: Welches Bild zeigt „Amerikanisch“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. Kopf und Brust 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die ganze Figur klein in ihrer Umgebung → Lösung: Amerikanisch oder Halbnah
-  - Nr. 54: Welches Bild zeigt „Halbtotale“? 1. die Figur etwa von den Oberschenkeln an aufwärts 2. die ganze Figur klein in ihrer Umgebung 3. eine weite Landschaft, der Mensch ist winzig 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Halbtotale
-  - Nr. 55: Welches Bild zeigt „Halbnah“? 1. die Figur etwa von der Hüfte an aufwärts 2. Kopf und Brust 3. das ganze Gesicht, fast formatfüllend 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Halbnah oder Amerikanisch
-  - Nr. 56: Welches Bild zeigt „Nah“? 1. die Figur etwa von der Hüfte an aufwärts 2. das ganze Gesicht, fast formatfüllend 3. nur ein kleines Stück, hier die Augen 4. Kopf und Brust → Lösung: Nah
-  - Nr. 57: Welches Bild zeigt „Totale“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. eine weite Landschaft, der Mensch ist winzig 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die ganze Figur klein in ihrer Umgebung → Lösung: Totale
-  - Nr. 58: Welches Bild zeigt „Halbtotale“? 1. die Figur etwa von den Oberschenkeln an aufwärts 2. eine weite Landschaft, der Mensch ist winzig 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. die ganze Figur klein in ihrer Umgebung → Lösung: Halbtotale
-  - Nr. 59: Welches Bild zeigt „Groß“? 1. das ganze Gesicht, fast formatfüllend 2. die Figur etwa von der Hüfte an aufwärts 3. nur ein kleines Stück, hier die Augen 4. Kopf und Brust → Lösung: Groß
-  - Nr. 60: Welches Bild zeigt „Groß“? 1. die Figur etwa von der Hüfte an aufwärts 2. nur ein kleines Stück, hier die Augen 3. das ganze Gesicht, fast formatfüllend 4. Kopf und Brust → Lösung: Groß
-  - Nr. 61: Welches Bild zeigt „Groß“? 1. die Figur etwa von der Hüfte an aufwärts 2. nur ein kleines Stück, hier die Augen 3. Kopf und Brust 4. das ganze Gesicht, fast formatfüllend → Lösung: Groß
-  - Nr. 62: Welches Bild zeigt „Totale“? 1. die ganze Figur klein in ihrer Umgebung 2. eine weite Landschaft, der Mensch ist winzig 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Totale
-  - Nr. 63: Welches Bild zeigt „Totale“? 1. eine weite Landschaft, der Mensch ist winzig 2. die Figur etwa von den Oberschenkeln an aufwärts 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. die ganze Figur klein in ihrer Umgebung → Lösung: Totale
-  - Nr. 64: Welches Bild zeigt „Amerikanisch“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. Kopf und Brust 3. die ganze Figur klein in ihrer Umgebung 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Amerikanisch oder Halbnah
-  - Nr. 65: Welches Bild zeigt „Halbnah“? 1. die Figur etwa von der Hüfte an aufwärts 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. das ganze Gesicht, fast formatfüllend 4. Kopf und Brust → Lösung: Halbnah oder Amerikanisch
-  - Nr. 66: Welches Bild zeigt „Groß“? 1. Kopf und Brust 2. das ganze Gesicht, fast formatfüllend 3. die Figur etwa von der Hüfte an aufwärts 4. nur ein kleines Stück, hier die Augen → Lösung: Groß
-  - Nr. 67: Welches Bild zeigt „Groß“? 1. das ganze Gesicht, fast formatfüllend 2. nur ein kleines Stück, hier die Augen 3. die Figur etwa von der Hüfte an aufwärts 4. Kopf und Brust → Lösung: Groß
+  - Nr. 17: Welches Bild zeigt „Nah“? 1. das ganze Gesicht, fast formatfüllend 2. nur ein kleines Stück, hier die Augen 3. die Figur etwa von der Hüfte an aufwärts 4. Kopf und Brust → Lösung: Nah
+  - Nr. 18: Welches Bild zeigt „Amerikanisch“? 1. Kopf und Brust 2. die Figur etwa von den Oberschenkeln an aufwärts 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. die ganze Figur klein in ihrer Umgebung → Lösung: Amerikanisch oder Halbnah
+  - Nr. 19: Welches Bild zeigt „Weit“? 1. eine weite Landschaft, der Mensch ist winzig 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die ganze Figur klein in ihrer Umgebung → Lösung: Weit
+  - Nr. 20: Welches Bild zeigt „Groß“? 1. nur ein kleines Stück, hier die Augen 2. das ganze Gesicht, fast formatfüllend 3. die Figur etwa von der Hüfte an aufwärts 4. Kopf und Brust → Lösung: Groß
+  - Nr. 21: Welches Bild zeigt „Amerikanisch“? 1. Kopf und Brust 2. die ganze Figur klein in ihrer Umgebung 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Amerikanisch oder Halbnah
+  - Nr. 22: Welches Bild zeigt „Halbnah“? 1. Kopf und Brust 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. das ganze Gesicht, fast formatfüllend 4. die Figur etwa von der Hüfte an aufwärts → Lösung: Halbnah oder Amerikanisch
+  - Nr. 23: Welches Bild zeigt „Weit“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. die Figur etwa von den Oberschenkeln an aufwärts 3. die ganze Figur klein in ihrer Umgebung 4. eine weite Landschaft, der Mensch ist winzig → Lösung: Weit
+  - Nr. 24: Welches Bild zeigt „Halbtotale“? 1. die ganze Figur klein in ihrer Umgebung 2. die Figur etwa von den Oberschenkeln an aufwärts 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. eine weite Landschaft, der Mensch ist winzig → Lösung: Halbtotale
+  - Nr. 25: Welches Bild zeigt „Halbnah“? 1. die Figur etwa von der Hüfte an aufwärts 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. Kopf und Brust 4. das ganze Gesicht, fast formatfüllend → Lösung: Halbnah oder Amerikanisch
+  - Nr. 26: Welches Bild zeigt „Halbnah“? 1. das ganze Gesicht, fast formatfüllend 2. die Figur etwa von der Hüfte an aufwärts 3. Kopf und Brust 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Halbnah oder Amerikanisch
+  - Nr. 27: Welches Bild zeigt „Amerikanisch“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. die ganze Figur klein in ihrer Umgebung 3. Kopf und Brust 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Amerikanisch oder Halbnah
+  - Nr. 28: Welches Bild zeigt „Amerikanisch“? 1. die Figur etwa von den Oberschenkeln an aufwärts 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. Kopf und Brust 4. die ganze Figur klein in ihrer Umgebung → Lösung: Amerikanisch oder Halbnah
+  - Nr. 29: Welches Bild zeigt „Totale“? 1. eine weite Landschaft, der Mensch ist winzig 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die ganze Figur klein in ihrer Umgebung → Lösung: Totale
+  - Nr. 30: Welches Bild zeigt „Groß“? 1. nur ein kleines Stück, hier die Augen 2. das ganze Gesicht, fast formatfüllend 3. Kopf und Brust 4. die Figur etwa von der Hüfte an aufwärts → Lösung: Groß
+  - Nr. 31: Welches Bild zeigt „Nah“? 1. die Figur etwa von der Hüfte an aufwärts 2. Kopf und Brust 3. das ganze Gesicht, fast formatfüllend 4. nur ein kleines Stück, hier die Augen → Lösung: Nah
+  - Nr. 32: Welches Bild zeigt „Amerikanisch“? 1. die ganze Figur klein in ihrer Umgebung 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die Figur etwa von den Oberschenkeln an aufwärts 4. Kopf und Brust → Lösung: Amerikanisch oder Halbnah
+  - Nr. 33: Welches Bild zeigt „Halbnah“? 1. das ganze Gesicht, fast formatfüllend 2. die Figur etwa von der Hüfte an aufwärts 3. Kopf und Brust 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Halbnah oder Amerikanisch
+  - Nr. 34: Welches Bild zeigt „Halbnah“? 1. Kopf und Brust 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die Figur etwa von der Hüfte an aufwärts 4. das ganze Gesicht, fast formatfüllend → Lösung: Halbnah oder Amerikanisch
+  - Nr. 35: Welches Bild zeigt „Weit“? 1. eine weite Landschaft, der Mensch ist winzig 2. die ganze Figur klein in ihrer Umgebung 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Weit
+  - Nr. 36: Welches Bild zeigt „Detail“? 1. das ganze Gesicht, fast formatfüllend 2. Kopf und Brust 3. nur ein kleines Stück, hier die Augen 4. die Figur etwa von der Hüfte an aufwärts → Lösung: Detail
+  - Nr. 37: Welches Bild zeigt „Halbnah“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. Kopf und Brust 3. die Figur etwa von der Hüfte an aufwärts 4. das ganze Gesicht, fast formatfüllend → Lösung: Halbnah oder Amerikanisch
+  - Nr. 38: Welches Bild zeigt „Nah“? 1. das ganze Gesicht, fast formatfüllend 2. die Figur etwa von der Hüfte an aufwärts 3. Kopf und Brust 4. nur ein kleines Stück, hier die Augen → Lösung: Nah
+  - Nr. 39: Welches Bild zeigt „Weit“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. eine weite Landschaft, der Mensch ist winzig 3. die ganze Figur klein in ihrer Umgebung 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Weit
+  - Nr. 40: Welches Bild zeigt „Groß“? 1. das ganze Gesicht, fast formatfüllend 2. die Figur etwa von der Hüfte an aufwärts 3. Kopf und Brust 4. nur ein kleines Stück, hier die Augen → Lösung: Groß
+  - Nr. 41: Welches Bild zeigt „Halbnah“? 1. die Figur etwa von der Hüfte an aufwärts 2. das ganze Gesicht, fast formatfüllend 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. Kopf und Brust → Lösung: Halbnah oder Amerikanisch
+  - Nr. 42: Welches Bild zeigt „Detail“? 1. Kopf und Brust 2. nur ein kleines Stück, hier die Augen 3. die Figur etwa von der Hüfte an aufwärts 4. das ganze Gesicht, fast formatfüllend → Lösung: Detail
+  - Nr. 43: Welches Bild zeigt „Groß“? 1. nur ein kleines Stück, hier die Augen 2. Kopf und Brust 3. die Figur etwa von der Hüfte an aufwärts 4. das ganze Gesicht, fast formatfüllend → Lösung: Groß
+  - Nr. 44: Welches Bild zeigt „Weit“? 1. die ganze Figur klein in ihrer Umgebung 2. eine weite Landschaft, der Mensch ist winzig 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Weit
+  - Nr. 45: Welches Bild zeigt „Weit“? 1. eine weite Landschaft, der Mensch ist winzig 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die ganze Figur klein in ihrer Umgebung 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Weit
+  - Nr. 46: Welches Bild zeigt „Groß“? 1. Kopf und Brust 2. die Figur etwa von der Hüfte an aufwärts 3. das ganze Gesicht, fast formatfüllend 4. nur ein kleines Stück, hier die Augen → Lösung: Groß
+  - Nr. 47: Welches Bild zeigt „Halbtotale“? 1. die ganze Figur klein in ihrer Umgebung 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. eine weite Landschaft, der Mensch ist winzig 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Halbtotale
+  - Nr. 48: Welches Bild zeigt „Halbnah“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. das ganze Gesicht, fast formatfüllend 3. Kopf und Brust 4. die Figur etwa von der Hüfte an aufwärts → Lösung: Halbnah oder Amerikanisch
+  - Nr. 49: Welches Bild zeigt „Totale“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. die Figur etwa von den Oberschenkeln an aufwärts 3. eine weite Landschaft, der Mensch ist winzig 4. die ganze Figur klein in ihrer Umgebung → Lösung: Totale
+  - Nr. 50: Welches Bild zeigt „Totale“? 1. die Figur etwa von den Oberschenkeln an aufwärts 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. eine weite Landschaft, der Mensch ist winzig 4. die ganze Figur klein in ihrer Umgebung → Lösung: Totale
+  - Nr. 51: Welches Bild zeigt „Weit“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. die ganze Figur klein in ihrer Umgebung 3. eine weite Landschaft, der Mensch ist winzig 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Weit
+  - Nr. 52: Welches Bild zeigt „Halbtotale“? 1. die ganze Figur klein in ihrer Umgebung 2. eine weite Landschaft, der Mensch ist winzig 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. die Figur etwa von den Oberschenkeln an aufwärts → Lösung: Halbtotale
+  - Nr. 53: Welches Bild zeigt „Amerikanisch“? 1. die Figur etwa von den Oberschenkeln an aufwärts 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die ganze Figur klein in ihrer Umgebung 4. Kopf und Brust → Lösung: Amerikanisch oder Halbnah
+  - Nr. 54: Welches Bild zeigt „Totale“? 1. die Figur etwa von den Oberschenkeln an aufwärts 2. die ganze Figur klein in ihrer Umgebung 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. eine weite Landschaft, der Mensch ist winzig → Lösung: Totale
+  - Nr. 55: Welches Bild zeigt „Nah“? 1. das ganze Gesicht, fast formatfüllend 2. die Figur etwa von der Hüfte an aufwärts 3. nur ein kleines Stück, hier die Augen 4. Kopf und Brust → Lösung: Nah
+  - Nr. 56: Welches Bild zeigt „Amerikanisch“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. die Figur etwa von den Oberschenkeln an aufwärts 3. Kopf und Brust 4. die ganze Figur klein in ihrer Umgebung → Lösung: Amerikanisch oder Halbnah
+  - Nr. 57: Welches Bild zeigt „Amerikanisch“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. Kopf und Brust 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die ganze Figur klein in ihrer Umgebung → Lösung: Amerikanisch oder Halbnah
+  - Nr. 58: Welches Bild zeigt „Halbtotale“? 1. die Figur etwa von den Oberschenkeln an aufwärts 2. die ganze Figur klein in ihrer Umgebung 3. eine weite Landschaft, der Mensch ist winzig 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Halbtotale
+  - Nr. 59: Welches Bild zeigt „Halbnah“? 1. die Figur etwa von der Hüfte an aufwärts 2. Kopf und Brust 3. das ganze Gesicht, fast formatfüllend 4. die Figur von Kopf bis Fuß, sie füllt das Bild → Lösung: Halbnah oder Amerikanisch
+  - Nr. 60: Welches Bild zeigt „Nah“? 1. die Figur etwa von der Hüfte an aufwärts 2. das ganze Gesicht, fast formatfüllend 3. nur ein kleines Stück, hier die Augen 4. Kopf und Brust → Lösung: Nah
+  - Nr. 61: Welches Bild zeigt „Groß“? 1. nur ein kleines Stück, hier die Augen 2. das ganze Gesicht, fast formatfüllend 3. die Figur etwa von der Hüfte an aufwärts 4. Kopf und Brust → Lösung: Groß
+  - Nr. 62: Welches Bild zeigt „Weit“? 1. eine weite Landschaft, der Mensch ist winzig 2. die Figur von Kopf bis Fuß, sie füllt das Bild 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die ganze Figur klein in ihrer Umgebung → Lösung: Weit
+  - Nr. 63: Welches Bild zeigt „Totale“? 1. die Figur von Kopf bis Fuß, sie füllt das Bild 2. eine weite Landschaft, der Mensch ist winzig 3. die Figur etwa von den Oberschenkeln an aufwärts 4. die ganze Figur klein in ihrer Umgebung → Lösung: Totale
+  - Nr. 64: Welches Bild zeigt „Halbtotale“? 1. die Figur etwa von den Oberschenkeln an aufwärts 2. eine weite Landschaft, der Mensch ist winzig 3. die Figur von Kopf bis Fuß, sie füllt das Bild 4. die ganze Figur klein in ihrer Umgebung → Lösung: Halbtotale
+  - Nr. 65: Welches Bild zeigt „Groß“? 1. das ganze Gesicht, fast formatfüllend 2. die Figur etwa von der Hüfte an aufwärts 3. nur ein kleines Stück, hier die Augen 4. Kopf und Brust → Lösung: Groß
+  - Nr. 66: Welches Bild zeigt „Groß“? 1. die Figur etwa von der Hüfte an aufwärts 2. nur ein kleines Stück, hier die Augen 3. das ganze Gesicht, fast formatfüllend 4. Kopf und Brust → Lösung: Groß
+  - Nr. 67: Welches Bild zeigt „Groß“? 1. die Figur etwa von der Hüfte an aufwärts 2. nur ein kleines Stück, hier die Augen 3. Kopf und Brust 4. das ganze Gesicht, fast formatfüllend → Lösung: Groß
+
+### Aufgabe zettel
+
+- Aufgabe: Mia schiebt heimlich einen Zettel in die Tasche. Die Zuschauer sollen genau das bemerken. Welche Größe passt am besten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Totale: das ganze Klassenzimmer mit Mia darin – In der Totale geht die kleine Bewegung unter.
+  - ✓ Detail: die Hand, der Zettel, der Rand der Tasche – Das Kleine füllt das Bild, niemand kann es übersehen.
+  - ✗ Groß: Mias ganzes Gesicht mit ernster Miene – Man sähe das Gefühl, aber nicht den Zettel.
+- Lösung: Detail: die Hand, der Zettel, der Rand der Tasche
+- Erklärung: Erst überlegst du, was man sehen soll, dann wählst du die Größe.
+- Link: [../?via=tutor#zettel](../?via=tutor#zettel)
 
 ### Aufgabe drei-einstellungen
 

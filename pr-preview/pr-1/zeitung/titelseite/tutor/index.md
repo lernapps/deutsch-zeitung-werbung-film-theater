@@ -47,23 +47,27 @@ Die Teile einer Titelseite benennen und den Aufmacher wählen.
 
 Der Pausenfunk braucht eine Titelseite. Sie entscheidet, was die Leser zuerst sehen.
 
+Aus Kapitel 1 weißt du: Eine Nachricht informiert, ein Kommentar wertet, eine Reportage lässt miterleben. Eine Zeitung mischt alle drei, und die Redaktion entscheidet, was wo steht.
+
 Bild: Titelseite der erfundenen Schülerzeitung Pausenfunk mit großer Überschrift, Foto, Texten und einem Kasten. Bildunterschrift: So könnte die Titelseite aussehen. Wie heißen ihre Teile?
 
 ### Aufmacher und Vorspann
 
-- **Zeitungskopf**: Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe.
+- **Dachzeile**: Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht.
 
 - **Schlagzeile**: Die große Überschrift, die den Blick anzieht.
 
-- **Dachzeile**: Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht.
-
-- **Unterzeile**: Eine kleinere Zeile unter der Schlagzeile. Sie ergänzt eine Einzelheit.
-
-- Aufgabe `zeilen` (unten)
+- **Vorspann**: Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen.
 
 - **Bildunterschrift**: Der Satz unter einem Foto, der sagt, was darauf zu sehen ist.
 
-- **Vorspann**: Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen.
+- Aufgabe `zeilen` (unten)
+
+- **Zeitungskopf**: Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe.
+
+- **Unterzeile**: Eine kleinere Zeile unter der Schlagzeile. Sie ergänzt eine Einzelheit.
+
+- **Haupttext**: Der lange Text nach dem Vorspann.
 
 - **Anreißer**: Ein kurzer Hinweis auf der Titelseite auf einen Text weiter hinten.
 
@@ -73,13 +77,19 @@ Bild: Titelseite der erfundenen Schülerzeitung Pausenfunk mit großer Überschr
 
 - **Aufmacher**: Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile.
 
+- Aufgabe `reihenfolge` (unten)
+
 Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind davon betroffen?
 
 - Aufgabe `aufmacher` (unten)
 
-### Teile benennen
+### Die Aufmachung entscheidet
 
-- Aufgabe `reihenfolge` (unten)
+**Beispiel: Vorsicht, typischer Fehler**
+
+Der **Aufmacher** ist der ganze wichtigste Text. Die **Schlagzeile** ist nur seine große Überschrift.
+
+- Aufgabe `zwei-seiten` (unten)
 
 ### Aufgabe zeilen
 
@@ -101,6 +111,14 @@ Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind 
 - Erklärung: Vom Kopf bis zum Anreißer: Jedes Teil hat seine Aufgabe.
 - Link: [../?via=tutor#teile](../?via=tutor#teile)
 
+### Aufgabe reihenfolge
+
+- Aufgabe: So liest man den Aufmacher von oben nach unten. Ordne die Teile.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Dachzeile, 2. Schlagzeile, 3. Unterzeile, 4. Vorspann, 5. Haupttext
+- Erklärung: Die Dachzeile ordnet ein, die Schlagzeile zieht den Blick an, Unterzeile und Vorspann erklären mehr, dann folgt der Text.
+- Link: [../?via=tutor#reihenfolge](../?via=tutor#reihenfolge)
+
 ### Aufgabe aufmacher
 
 - Aufgabe: Welche Meldung sollte der Aufmacher der nächsten Ausgabe sein?
@@ -113,10 +131,14 @@ Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind 
 - Erklärung: Ein Aufmacher ist neu und betrifft viele.
 - Link: [../?via=tutor#aufmacher](../?via=tutor#aufmacher)
 
-### Aufgabe reihenfolge
+### Aufgabe zwei-seiten
 
-- Aufgabe: So liest man den Aufmacher von oben nach unten. Ordne die Teile.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Dachzeile, 2. Schlagzeile, 3. Unterzeile, 4. Vorspann, 5. Haupttext
-- Erklärung: Die Dachzeile ordnet ein, die Schlagzeile zieht den Blick an, Unterzeile und Vorspann erklären mehr, dann folgt der Text.
-- Link: [../?via=tutor#reihenfolge](../?via=tutor#reihenfolge)
+- Aufgabe: Titelseite A macht groß auf mit „Heizung kaputt: Unterricht fällt aus“. Titelseite B macht groß auf mit „Theater-AG probt“, die Heizung steht klein unten. Was bewirkt B?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wer nur kurz hinschaut, kann den Ausfall übersehen. – Was klein unten steht, wirkt weniger wichtig.
+  - ✗ Die Nachricht zur Heizung wird dadurch zu einer Meinung. – Der Platz ändert nicht, ob ein Satz informiert.
+  - ✗ Die Heizung wird zuerst gelesen, weil sie näher am Rand steht. – Der Blick geht zuerst zur größten Schlagzeile.
+- Lösung: Wer nur kurz hinschaut, kann den Ausfall übersehen.
+- Erklärung: Schon die Aufmachung lenkt den Blick.
+- Link: [../?via=tutor#zwei-seiten](../?via=tutor#zwei-seiten)
