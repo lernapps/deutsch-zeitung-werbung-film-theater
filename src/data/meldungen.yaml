@@ -30,7 +30,9 @@
 - id: mehrere
   text: "{anzahl} Sätze liegen noch nicht richtig. Einer davon:"
 - id: vergleich
-  text: "Vergleiche „{a}“ und „{b}“ Welcher Satz liegt näher bei „{links}“, welcher bei „{rechts}“? Achte auf die Wörter, die eine Meinung zeigen."
+  text: "Vergleiche zwei Sätze. Erstens: „{a}“ Zweitens: „{b}“ Welcher liegt näher bei „{links}“, welcher bei „{rechts}“? Achte auf das, was eine Meinung zeigt oder dich auffordert, nicht auf die Länge."
+- id: reihe
+  text: "„{davor}“ steht noch über „{danach}“ Zähle in beiden, was eine Meinung zeigt oder dich auffordert. Die Länge zählt nicht. Der Satz mit weniger davon gehört näher zu „{links}“."
 - id: unvollstaendig
   text: "Tipp bei jedem Satz eine Stufe an."
 - id: waehle

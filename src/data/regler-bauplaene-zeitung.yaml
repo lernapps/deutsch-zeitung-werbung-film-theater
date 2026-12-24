@@ -2,14 +2,15 @@
 # Stufe = 1 + Summe der Gewichte der eingesetzten Signale, höchstens 5. fakt: die Frage, die der Satz ohne Meinung beantwortet.
 # Alles ist erfunden. Höchstens eine von sieben Aussagen ist absurd.
 - botschaft: radweg
-  satz: "Der Stadtrat hat am Dienstag{adverb} {adjektiv} Radweg an der Gartenstraße beschlossen.{zusatz}"
+  satz: "Der Stadtrat hat am Dienstag{adverb} {adjektiv} Radweg an der Gartenstraße{detail} beschlossen.{zusatz}"
   fakt: "Wer hat was wann beschlossen?"
   signale:
     - { stelle: adverb, mit: " endlich", name: "„endlich“", gewicht: 1 }
-    - { stelle: adjektiv, ohne: "einen", mit: "einen klugen", name: "„klugen“", gewicht: 1 }
+    - { stelle: adjektiv, ohne: "einen", mit: "einen tollen", name: "„tollen“", gewicht: 1 }
     - { stelle: zusatz, mit: " Das ist die beste Idee des Jahres!", name: "der Superlativ „beste“", gewicht: 2 }
+    - { stelle: detail, mit: " nach zwei Stunden Beratung mit 12 zu 5 Stimmen", name: "Einzelheit", gewicht: 0 }
 - botschaft: brunnen
-  satz: "Die Schule hat im Mai{adverb} {adjektiv} Trinkbrunnen auf dem Hof aufgestellt.{zusatz}"
+  satz: "Die Schule hat im Mai{adverb} {adjektiv} Trinkbrunnen auf dem Hof{detail} aufgestellt.{zusatz}"
   fakt: "Wer hat was wann aufgestellt?"
   signale:
     - { stelle: adverb, mit: " zum Glück", name: "„zum Glück“", gewicht: 1 }
@@ -20,8 +21,9 @@
         name: "die Aufforderung „Probiert … aus“",
         gewicht: 2,
       }
+    - { stelle: detail, mit: " zusammen mit dem Förderverein für 900 Euro", name: "Einzelheit", gewicht: 0 }
 - botschaft: bus
-  satz: "Die Verkehrsbetriebe streichen ab März{adverb} {adjektiv} Buslinie zum Waldbad.{zusatz}"
+  satz: "Die Verkehrsbetriebe streichen ab März{adverb} {adjektiv} Buslinie zum Waldbad{detail}.{zusatz}"
   fakt: "Wer streicht was ab wann?"
   signale:
     - { stelle: adverb, mit: " leider", name: "„leider“", gewicht: 1 }
@@ -32,15 +34,17 @@
         name: "die Übertreibung „Schlimmer könnte es kaum kommen“",
         gewicht: 2,
       }
+    - { stelle: detail, mit: " wegen zu weniger Fahrgäste und hoher Kosten", name: "Einzelheit", gewicht: 0 }
 - botschaft: buecherei
-  satz: "Die Bücherei am Markt bekommt ab April{adverb} {adjektiv} Leseraum.{zusatz}"
+  satz: "Die Bücherei am Markt bekommt ab April{adverb} {adjektiv} Leseraum{detail}.{zusatz}"
   fakt: "Wer bekommt was ab wann?"
   signale:
     - { stelle: adverb, mit: " endlich", name: "„endlich“", gewicht: 1 }
     - { stelle: adjektiv, ohne: "einen", mit: "einen traumhaften", name: "„traumhaften“", gewicht: 1 }
     - { stelle: zusatz, mit: " Geht alle hin!", name: "die Aufforderung „Geht alle hin“", gewicht: 2 }
+    - { stelle: detail, mit: " mit zwölf Plätzen, zwei Sofas und einem Tisch", name: "Einzelheit", gewicht: 0 }
 - botschaft: fest
-  satz: "Der Sportverein hat am Samstag{adverb} {adjektiv} Fest mit 300 Gästen gefeiert.{zusatz}"
+  satz: "Der Sportverein hat am Samstag{adverb} {adjektiv} Fest mit 300 Gästen{detail} gefeiert.{zusatz}"
   fakt: "Wer hat was wann mit wie vielen Gästen gefeiert?"
   signale:
     - { stelle: adverb, mit: " zum Glück", name: "„zum Glück“", gewicht: 1 }
@@ -51,20 +55,22 @@
         name: "die Übertreibung „So schön war es noch nie“",
         gewicht: 2,
       }
+    - { stelle: detail, mit: " auf dem Platz hinter der alten Turnhalle", name: "Einzelheit", gewicht: 0 }
 - botschaft: spielplatz
-  satz: "Die Gemeinde hat im Herbst{adverb} {adjektiv} Klettergerüst am Spielplatz abgebaut.{zusatz}"
+  satz: "Die Gemeinde hat im Herbst{adverb} {adjektiv} Klettergerüst am Spielplatz{detail} abgebaut.{zusatz}"
   fakt: "Wer hat was wann abgebaut?"
   signale:
     - { stelle: adverb, mit: " leider", name: "„leider“", gewicht: 1 }
-    - { stelle: adjektiv, ohne: "ein", mit: "ein beliebtes", name: "„beliebtes“", gewicht: 1 }
+    - { stelle: adjektiv, ohne: "ein", mit: "ein herrliches", name: "„herrliches“", gewicht: 1 }
     - {
         stelle: zusatz,
         mit: " Das darf so nicht bleiben!",
-        name: "die Aufforderung „Das darf so nicht bleiben“",
+        name: "die Forderung „Das darf so nicht bleiben“",
         gewicht: 2,
       }
+    - { stelle: detail, mit: " nach einer Prüfung wegen morscher Balken", name: "Einzelheit", gewicht: 0 }
 - botschaft: enten
-  satz: "Der Stadtrat hat gestern{adverb} {adjektiv} Plan beschlossen, dass Enten im Rathaus wohnen dürfen.{zusatz}"
+  satz: "Der Stadtrat hat gestern{detail}{adverb} {adjektiv} Plan beschlossen, dass Enten im Rathaus wohnen dürfen.{zusatz}"
   fakt: "Wer hat was wann beschlossen?"
   signale:
     - { stelle: adverb, mit: " endlich", name: "„endlich“", gewicht: 1 }
@@ -75,3 +81,4 @@
         name: "der Superlativ „das Schönste“",
         gewicht: 2,
       }
+    - { stelle: detail, mit: " nach langer Debatte mit 9 zu 8 Stimmen", name: "Einzelheit", gewicht: 0 }

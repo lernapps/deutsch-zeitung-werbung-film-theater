@@ -69,7 +69,7 @@ export interface Signal {
   mit: string;
   /** Wie die Rückmeldung das Signal nennt, zum Beispiel „„klugen““. */
   name: string;
-  /** Wie viele Stufen das Signal zieht, meist 1 oder 2. */
+  /** Wie viele Stufen das Signal zieht, meist 1 oder 2; 0 für eine zusätzliche Tatsache ohne Meinung. */
   gewicht: number;
 }
 
@@ -293,6 +293,8 @@ function situation(
   return { items: [], ziel: s.stufe, situation: s.text, merkmale: s.merkmale, erlaubt };
 }
 
+const gross = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+
 const aufzaehlung = (namen: readonly string[]) =>
   namen.length < 2 ? namen.join("") : `${namen.slice(0, -1).join(", ")} und ${namen.at(-1)}`;
 
@@ -300,7 +302,8 @@ const aufzaehlung = (namen: readonly string[]) =>
 export function baue(props: Pick<ReglerProps, "texte">, plan: Bauplan): Fassung[] {
   return Array.from({ length: 2 ** plan.signale.length }, (_, bits) => {
     const an = plan.signale.map((_, i) => (bits & (1 << i)) > 0);
-    const namen = plan.signale.filter((_, i) => an[i]).map((s) => s.name);
+    // Signale mit Gewicht 0 sind nur zusätzliche Tatsachen: Sie verlängern den Satz und werten nicht.
+    const namen = plan.signale.filter((s, i) => an[i] && s.gewicht > 0).map((s) => s.name);
     const stufe = Math.min(
       STUFEN,
       plan.signale.reduce((summe, s, i) => summe + (an[i] ? s.gewicht : 0), 1),
@@ -313,7 +316,7 @@ export function baue(props: Pick<ReglerProps, "texte">, plan: Bauplan): Fassung[
       ? meldung(props, namen.length > 1 ? "signale-mehrere" : "signale-eins", { signale: aufzaehlung(namen) })
       : "-";
     const zuLinks = meldung(props, namen.length ? "fakt" : "nur-fakt", { fakt: plan.fakt });
-    return { botschaft: plan.botschaft, stufe, text: text.trim(), zuLinks, zuRechts };
+    return { botschaft: plan.botschaft, stufe, text: text.trim(), zuLinks, zuRechts: gross(zuRechts) };
   });
 }
 
@@ -445,8 +448,11 @@ export function reason(task: Task, answer: Answer, props: ReglerProps, _lang?: s
   if (task.modus === "reihe") {
     for (let k = 1; k < werte.length; k++) {
       const [davor, danach] = [task.items[werte[k - 1] ?? 0], task.items[werte[k] ?? 0]];
-      if (davor && danach && davor.stufe > danach.stufe)
-        return `${meldung(props, "reihe", { davor: davor.text, danach: danach.text, links: task.paar.links })} ${zug(props, task.paar, danach, true)}`;
+      if (davor && danach && davor.stufe > danach.stufe) {
+        const satz = meldung(props, "reihe", { davor: davor.text, danach: danach.text, links: task.paar.links });
+        // Beim Bauplan sagt die Meldung selbst, worauf man achtet.
+        return props.bauplaene?.length ? satz : `${satz} ${zug(props, task.paar, danach, true)}`;
+      }
     }
     return undefined;
   }
