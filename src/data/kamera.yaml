@@ -73,7 +73,7 @@
     id: normal,
     art: perspektive,
     name: Normalsicht,
-    merkmal: "die Figur auf Augenhöhe, der Horizont liegt in der Mitte",
+    merkmal: "die Figur auf Augenhöhe, der Horizont liegt auf der Höhe ihrer Augen",
     wirkung: "Sie kann nüchtern und gleichberechtigt wirken.",
   }
 - {
