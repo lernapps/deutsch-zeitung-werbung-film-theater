@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 2 }
 ---
@@ -98,6 +98,18 @@ deutsch-figuren-und-innere-welt (auch nur `work`). Sortieren: deutsch-medien-ent
 
 Lernlandkarte (8 Bausteinseiten), `.vibe/research-deutsch.md` in lernapps/apps (nur die Zeilen der 8 Bausteine),
 Issue und Regeln, Konzepte K-05, K-06, K-08, K-13. Quellen der Einzelbegriffe: folgen im Content-Guide.
+
+### Prüfungen (ganze App und Fach)
+
+Behoben: tote Übungen nur im alten Dev-Server (Neustart, nachgeprüft); Bücher „Kompass“ und „Baumhaus“ und Jonna werden
+erzählt; Begriffe (Teile der Titelseite und Anzeige, Szene, Akt, Figurenname, Ton im Bild, Steckbrief) stehen vor den
+Aufgaben; „Benenne die Teile“ ohne Legende davor; Dramenkarten ohne Klammern und Anführungszeichen; mehrdeutige
+Werbesätze, Ressorts, Reportage-Karten und Treppenschritte geändert; Normalsicht mit Horizont auf Augenhöhe; Verstärker
+statt „jetzt“/„sogar“; schwache Ablenker ersetzt; richtige Antwort nicht an Länge oder Stelle erkennbar (Test).
+
+Bewusst so gelassen: Die Reportage liegt auf dem Regler in der Mitte (Konzept im Issue), jetzt erklärt. Zuordnen- und
+Ordnen-Rückmeldungen nennen keinen Grund (Plattform). Nebentext-Quelle schwach. Nicht extern geprüft: AIDA,
+Einstellungsgrößen, Montagebegriffe, Teile der Zeitung (Fachwissen der Prüfperson, Quellen im Content-Guide).
 
 ## Explore
 
@@ -281,7 +293,7 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
 - [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -293,7 +305,7 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.

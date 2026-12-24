@@ -1,3 +1,9 @@
 title: Aufbau einer Zeitung
 summary: Titelseite, Ressorts und was eine Online-Zeitung anders macht.
 pages: [titelseite, ressorts-und-online]
+selfAssessment:
+  pages:
+    - exercises:
+        - /zeitung/titelseite/#zeilen
+        - /zeitung/titelseite/#aufmacher
+        - /zeitung/ressorts-und-online/#schlagzeilen

@@ -1,3 +1,9 @@
 title: Werbung untersuchen
 summary: Wie eine Anzeige Aufmerksamkeit holt, was sie bei dir bewirken will und wie ein Werbespot gebaut ist.
 pages: [das-brauchst-du, anzeige, wirkung-und-spot]
+selfAssessment:
+  pages:
+    - exercises:
+        - /werbung/anzeige/#angabe-oder-wirkung
+        - /werbung/anzeige/#mittel
+        - /werbung/wirkung-und-spot/#zahlen

@@ -1,3 +1,11 @@
 title: Nachricht, Kommentar, Reportage
 summary: Wo ein Text informiert und wo er wertet, und woran du eine Reportage erkennst.
 pages: [das-brauchst-du, informieren-oder-werten, nachricht-und-kommentar, reportage]
+selfAssessment:
+  pages:
+    - exercises:
+        - /nachricht/informieren-oder-werten/#regler-einordnen
+        - /nachricht/nachricht-und-kommentar/#w-fragen-anfang
+    - exercises:
+        - /nachricht/nachricht-und-kommentar/#luegt-kommentar
+        - /nachricht/reportage/#steckbrief-r

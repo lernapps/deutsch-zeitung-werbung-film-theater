@@ -1,3 +1,8 @@
 title: Schnitt, Montage und Ton
 summary: Wie ein Film Bilder verbindet und was du hörst, auch wenn du es nicht siehst.
 pages: [das-brauchst-du, schnitt-und-montage, ton]
+selfAssessment:
+  pages:
+    - exercises:
+        - /schnitt/schnitt-und-montage/#mittel
+        - /schnitt/ton/#tonquelle

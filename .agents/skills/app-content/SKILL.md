@@ -107,7 +107,8 @@ https://projekt-gutenberg.org/authors/friedrich-schiller/books/friedrich-schille
 ## Adding a chapter or round
 
 1. Baustein in der Karte wählen. 2. Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `app.yaml` eintragen.
-3. Daten in `src/data/`, `scope` je Seite, `open-task` am Ende. 4. `npx vp build`, `npx --no -- lernapps check`.
+3. Daten in `src/data/`, `scope` je Seite, `open-task` am Ende. 4. `npx vp build`, `npx --no -- lernapps check`. 5. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill
+`lernapps-explainer-self-assessment` sagt (ganze App rund 20).
 
 ## Rules learned from mistakes
 
