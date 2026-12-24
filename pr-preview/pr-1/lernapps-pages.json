@@ -113,6 +113,28 @@
       "competencies": [
         "buch-und-film-vergleichen"
       ]
+    },
+    {
+      "path": "theater/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/spielszene-untersuchen",
+        "deutsch/epik-lyrik-dramatik"
+      ]
+    },
+    {
+      "path": "theater/dramentext/",
+      "title": "Der Dramentext",
+      "competencies": [
+        "drama-aufbau"
+      ]
+    },
+    {
+      "path": "theater/erzaehlung-zu-szene/",
+      "title": "Aus einer Erzählung wird eine Szene",
+      "competencies": [
+        "drama-aufbau"
+      ]
     }
   ]
 }

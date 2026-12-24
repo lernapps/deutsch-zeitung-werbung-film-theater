@@ -9,7 +9,8 @@ Schlagzeile, Vorspann), die Ressorts und die Online-Zeitung. In Kapitel 3 geht e
 sprachliche Mittel, informieren oder beeinflussen, Zielgruppe und Drehbuch. In Kapitel 4 geht es um Kamera:
 Einstellungsgrößen von Weit bis Detail und fünf Perspektiven. In Kapitel 5 geht es um Schnitt, Überblendung,
 Parallelmontage und Zeitraffung und um Ton im Bild oder aus dem Off. In Kapitel 6 geht es darum, ein Buch mit
-seiner Verfilmung zu vergleichen und Änderungen begründet zu bewerten.
+seiner Verfilmung zu vergleichen und Änderungen begründet zu bewerten. In Kapitel 7 geht es um Figurenrede,
+Regieanweisung, Monolog und Dialog und darum, eine Erzählung in eine Szene zu verwandeln.
 
 ## Nachricht, Kommentar, Reportage
 
@@ -124,6 +125,25 @@ dann dasselbe Ereignis, kein neues.
 
 Eine Änderung in der Verfilmung ist nicht automatisch gut oder schlecht. Ein Urteil nennt, was verändert ist, und
 begründet mit der Wirkung auf Handlung, Figur oder Spannung.
+
+## Drama auf der Bühne
+
+### Das brauchst du hier
+
+Literatur hat drei große Gattungen: Epik (erzählt), Lyrik (Gedichte), Dramatik (zum Spielen). In einer Spielszene
+sprechen und handeln Figuren.
+
+### Der Dramentext
+
+Ein Drama besteht aus Figurenrede (dem gesprochenen Text) und Regieanweisungen (was man tut, sieht oder hört). Die
+Regieanweisungen nennt man auch Nebentext. Ein Dialog ist ein Gespräch zwischen Figuren, ein Monolog spricht eine
+Figur allein. Dramen sind in Szenen und oft in Aufzüge (Akte) gegliedert. Der Auszug stammt aus Friedrich Schillers
+„Wilhelm Tell“.
+
+### Aus einer Erzählung wird eine Szene
+
+Eine Erzählung wird durch eine Erzählstimme berichtet. Im Drama sprechen und handeln die Figuren selbst; was sie denken,
+muss gesagt oder gezeigt werden. Beim Umschreiben wird aus dem Erzählersatz eine Regieanweisung oder eine Rede.
 
 ## Gehört nicht dazu
 
