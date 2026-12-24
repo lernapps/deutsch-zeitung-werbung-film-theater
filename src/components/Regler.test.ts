@@ -56,4 +56,19 @@ describe("Regler mit Bauplan", () => {
     expect(meldung).toContain("keine Meinung");
     expect(meldung).not.toMatch(/Stufe \d/);
   });
+
+  it("Ordnen nach der Länge löst die Reihe in weniger als 15 % der Aufgaben", () => {
+    const reihe: ReglerProps = { ...props, modus: "reihe" };
+    for (const richtung of [1, -1]) {
+      let treffer = 0;
+      for (let seed = 1; seed <= 2000; seed++) {
+        const task = generate(seed, reihe);
+        const folge = task.items
+          .map((_, i) => i)
+          .sort((a, b) => richtung * ((task.items[a]?.text.length ?? 0) - (task.items[b]?.text.length ?? 0)));
+        if (check(task, { werte: folge })) treffer++;
+      }
+      expect(treffer / 2000).toBeLessThan(0.15);
+    }
+  });
 });

@@ -49,7 +49,7 @@ Wiederholungsseiten (`das-brauchst-du`): nachricht (textfunktionen), werbung (ve
 
 ## Exercise patterns
 
-- **Einschätzen:** `vue-component` `Regler` (Daten `src/data/regler-*.yaml`). Prüft Stufe ±1 und Reihenfolge.
+- **Einschätzen:** `vue-component` `Regler` (Daten `src/data/regler-*.yaml`). Prüft Stufe ±1 und Reihenfolge. In `reihe` darf Ordnen nach der Länge nicht zum Ziel führen (Test).
 - **Zuordnen:** `Steckbrief` (Merkmale, Textstellen) und `Sortieren` (Karten in Fächer).
 - **Markieren:** `MarkingExercise` (K-16 der Plattform).
 - **Ablesen:** `FilmKamera` (Einstellungsgröße, Perspektive).

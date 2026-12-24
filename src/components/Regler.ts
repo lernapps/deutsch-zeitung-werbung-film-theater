@@ -266,17 +266,30 @@ function fassungNah(props: ReglerProps, next: () => number): Pick<Task, "items" 
 const geordnet = (items: readonly Fassung[], folge: readonly number[]) =>
   folge.every((i, k) => k === 0 || (items[folge[k - 1] ?? 0]?.stufe ?? 0) <= (items[i]?.stufe ?? 0));
 
-/** `reihe`: Fassungen einer Botschaft auf verschiedenen Stufen, am Anfang nie schon richtig geordnet. */
+/** Ob schon das Ordnen nach der Länge (kurz nach lang oder umgekehrt) die Lösung trifft. */
+function nachLaenge(items: readonly Fassung[]): boolean {
+  const lang = [...items].sort((a, b) => a.text.length - b.text.length || a.stufe - b.stufe);
+  const folge = lang.map((_, i) => i);
+  return geordnet(lang, folge) || geordnet([...lang].reverse(), folge);
+}
+
+/**
+ * `reihe`: Fassungen einer Botschaft auf verschiedenen Stufen, am Anfang nie schon richtig geordnet und möglichst
+ * nicht allein nach der Länge zu ordnen.
+ */
 function reihe(props: ReglerProps, next: () => number): Fassung[] {
   const anzahl = props.anzahl ?? 4;
-  const b = eines(botschaften(props.fassungen), next);
-  const jeStufe = new Map<number, Fassung>();
-  for (const f of mischen(
-    props.fassungen.filter((x) => x.botschaft === b),
-    next,
-  ))
-    jeStufe.set(f.stufe, f);
-  const items = mischen([...jeStufe.values()], next).slice(0, anzahl);
+  let items: Fassung[] = [];
+  for (let versuch = 0; versuch < 50 && (!versuch || nachLaenge(items)); versuch++) {
+    const b = eines(botschaften(props.fassungen), next);
+    const jeStufe = new Map<number, Fassung>();
+    for (const f of mischen(
+      props.fassungen.filter((x) => x.botschaft === b),
+      next,
+    ))
+      jeStufe.set(f.stufe, f);
+    items = mischen([...jeStufe.values()], next).slice(0, anzahl);
+  }
   const start = items.map((_, i) => i);
   if (geordnet(items, start)) items.reverse();
   return items;

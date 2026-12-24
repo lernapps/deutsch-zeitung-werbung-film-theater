@@ -265,8 +265,9 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Ja, die anderen Seiten folgen diesem Muster. (Orchestrator) Sortieren nach Länge unter 15 % bringen.
 - [ ] Kapitel 1 fertig: Steckbrief kopieren; Wiederholung, nachricht-und-kommentar, reportage.
 - [ ] Kapitel 2 Zeitung: Sortieren kopieren und um Bauplan erweitern; titelseite mit gezeichneter Titelseite, ressorts-und-online.
 - [ ] Kapitel 3 Werbung: Wiederholung, anzeige, wirkung-und-spot mit gezeichneten Anzeigen.
