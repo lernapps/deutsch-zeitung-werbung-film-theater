@@ -1,4 +1,4 @@
-# Schlagzeilen und Ressorts. Alles erfunden. JSON ist gültiges YAML.
+# Sortier-Runden: Ressorts und Werbesprache. Alles erfunden. JSON ist gültiges YAML.
 [
   {
     "id": "ressorts",
@@ -131,6 +131,107 @@
           "woerter": [{ "name": "ort", "werte": "Lindenfeld|Grünberg|Ebersbach" }],
           "auch": "lokales",
           "grenzfall": "Musik gehört zu Kultur, und das Fest ist in der Stadt, also passt auch Lokales.",
+        },
+      ],
+  },
+  {
+    "id": "werbesprache",
+    "auftrag": "Welches sprachliche Mittel steckt in diesen Werbesätzen?",
+    "faecher":
+      [
+        { "id": "superlativ", "name": "Superlativ" },
+        { "id": "vergleich", "name": "Vergleich" },
+        { "id": "metapher", "name": "Metapher" },
+        { "id": "aufforderung", "name": "Aufforderung" },
+        { "id": "alliteration", "name": "Alliteration" },
+        { "id": "reim", "name": "Reim" },
+      ],
+    "karten":
+      [
+        {
+          "id": "su1",
+          "text": "{produkt}: das Beste, was es gibt!",
+          "fach": "superlativ",
+          "hinweis": "Steht ein Wort für die höchste Stufe da?",
+          "woerter": [{ "name": "produkt", "werte": "Blubberbirne|Pfützenhopser|Tintenfrosch" }],
+        },
+        {
+          "id": "su2",
+          "text": "Die {adj} Limo der Welt",
+          "fach": "superlativ",
+          "hinweis": "Achte auf die Endung am Adjektiv.",
+          "woerter": [{ "name": "adj", "werte": "frischeste|leckerste|fruchtigste" }],
+        },
+        {
+          "id": "vg1",
+          "text": "{produkt}: leicht wie eine Feder",
+          "fach": "vergleich",
+          "hinweis": "Steht „wie“ da?",
+          "woerter": [{ "name": "produkt", "werte": "Blubberbirne|Pfützenhopser|Tintenfrosch" }],
+        },
+        {
+          "id": "vg2",
+          "text": "Frisch wie ein Morgen am {ort}",
+          "fach": "vergleich",
+          "hinweis": "Wird etwas mit etwas anderem verglichen? Womit?",
+          "woerter": [{ "name": "ort", "werte": "See|Bach|Meer" }],
+        },
+        {
+          "id": "me1",
+          "text": "Ein Sommer in der Flasche",
+          "fach": "metapher",
+          "hinweis": "Ist wirklich ein Sommer in der Flasche?",
+        },
+        {
+          "id": "me2",
+          "text": "{produkt}: dein Turbo für den Schultag",
+          "fach": "metapher",
+          "hinweis": "Ist es wirklich ein Turbo?",
+          "woerter": [{ "name": "produkt", "werte": "Blubberbirne|Pfützenhopser|Tintenfrosch" }],
+        },
+        {
+          "id": "au1",
+          "text": "Hol dir {produkt}!",
+          "fach": "aufforderung",
+          "hinweis": "Wird dir etwas befohlen oder empfohlen?",
+          "woerter": [{ "name": "produkt", "werte": "Blubberbirne|Pfützenhopser|Tintenfrosch" }],
+        },
+        {
+          "id": "au2",
+          "text": "Probier es noch heute!",
+          "fach": "aufforderung",
+          "hinweis": "Will der Satz, dass du etwas tust?",
+        },
+        {
+          "id": "al1",
+          "text": "Bunt, bissig, beliebt",
+          "fach": "alliteration",
+          "hinweis": "Achte auf den ersten Laut der Wörter.",
+        },
+        {
+          "id": "al2",
+          "text": "Pfiffig, praktisch, preiswert",
+          "fach": "alliteration",
+          "hinweis": "Achte auf den ersten Laut der Wörter.",
+        },
+        {
+          "id": "re1",
+          "text": "Trink die Birne, kühl die Stirne",
+          "fach": "reim",
+          "hinweis": "Lies laut: Klingen die Enden gleich?",
+        },
+        {
+          "id": "re2",
+          "text": "Mit dem Frosch schreibst du fix, ohne Klecks und ohne Tricks",
+          "fach": "reim",
+          "hinweis": "Lies laut: Klingen die Enden gleich?",
+        },
+        {
+          "id": "gr1",
+          "text": "So frisch, als käme es direkt vom Baum",
+          "fach": "vergleich",
+          "hinweis": "Wird die Frische mit etwas verglichen?",
+          "grenzfall": "„als käme“ vergleicht auch ohne „wie“: Es ist so frisch wie vom Baum.",
         },
       ],
   },

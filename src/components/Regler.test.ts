@@ -5,6 +5,7 @@ import { parse } from "yaml";
 import bauRoh from "../data/regler-bauplaene-zeitung.yaml?raw";
 import paareRoh from "../data/regler-polpaare.yaml?raw";
 import texteRoh from "../data/meldungen.yaml?raw";
+import werbungRoh from "../data/regler-bauplaene-werbung.yaml?raw";
 import { baue, check, generate, reason, solution, wrong, type Bauplan, type ReglerProps } from "./Regler.ts";
 
 const bauplaene = parse(bauRoh) as Bauplan[];
@@ -58,17 +59,21 @@ describe("Regler mit Bauplan", () => {
   });
 
   it("Ordnen nach der Länge löst die Reihe in weniger als 15 % der Aufgaben", () => {
-    const reihe: ReglerProps = { ...props, modus: "reihe" };
-    for (const richtung of [1, -1]) {
-      let treffer = 0;
-      for (let seed = 1; seed <= 2000; seed++) {
-        const task = generate(seed, reihe);
-        const folge = task.items
-          .map((_, i) => i)
-          .sort((a, b) => richtung * ((task.items[a]?.text.length ?? 0) - (task.items[b]?.text.length ?? 0)));
-        if (check(task, { werte: folge })) treffer++;
+    for (const [plaene, polpaar] of [
+      [bauplaene, "informieren-werten"],
+      [parse(werbungRoh) as Bauplan[], "informieren-beeinflussen"],
+    ] as const)
+      for (const richtung of [1, -1]) {
+        const reihe: ReglerProps = { ...props, modus: "reihe", polpaar, bauplaene: plaene };
+        let treffer = 0;
+        for (let seed = 1; seed <= 2000; seed++) {
+          const task = generate(seed, reihe);
+          const folge = task.items
+            .map((_, i) => i)
+            .sort((a, b) => richtung * ((task.items[a]?.text.length ?? 0) - (task.items[b]?.text.length ?? 0)));
+          if (check(task, { werte: folge })) treffer++;
+        }
+        expect(treffer / 2000).toBeLessThan(0.15);
       }
-      expect(treffer / 2000).toBeLessThan(0.15);
-    }
   });
 });

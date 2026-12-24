@@ -1,0 +1,151 @@
+title: Eine Anzeige zerlegen
+description: "Die Teile einer Anzeige benennen und sprachliche Mittel erkennen."
+competencies: [werbung-untersuchen]
+scope: |
+  Eine Werbeanzeige soll Aufmerksamkeit wecken und zum Kaufen anregen. Typische Teile sind Produktname, Slogan (ein
+  kurzer, einprägsamer Spruch), Blickfang (auch Eyecatcher: was den Blick zuerst holt), Produktbild, Angaben zum
+  Produkt und eine Aufforderung. Werbesprache nutzt Superlative, Vergleiche, Metaphern, Aufforderungen, Alliterationen
+  (gleicher Anlaut) und Reime.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was holt deinen Blick?
+    blocks:
+      - type: labelled-figure
+        image: images/anzeige-limo.svg
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+        alt: "Erfundene Werbeanzeige für die Limonade Blubberbirne. 1 Produktname. 2 Slogan „Ein Sommer in der Flasche“. 3 lachende Birne als Blickfang. 4 Produktbild der Flasche. 5 Angaben zu Saft, Menge und Preis. 6 Knopf mit „Hol sie dir!“."
+        labels:
+          - { x: 4, y: 8.4, text: Produktname }
+          - { x: 4, y: 17, text: Slogan }
+          - { x: 14, y: 45, text: Blickfang }
+          - { x: 90, y: 45, text: Produktbild }
+          - { x: 4, y: 76, text: Angaben zum Produkt }
+          - { x: 15, y: 84, text: Aufforderung }
+  - type: section
+    id: regel
+    title: Teile und Mittel
+    blocks:
+      - type: definition
+        term: Slogan
+        explanation: "Ein kurzer, einprägsamer Spruch, der zum Produkt gehört."
+      - type: definition
+        term: Blickfang
+        explanation: "Was den Blick zuerst festhält, zum Beispiel eine große Figur oder eine kräftige Farbe. Man sagt auch Eyecatcher."
+      - type: definition
+        term: Superlativ
+        explanation: "Die höchste Steigerungsform: die beste, das frischeste."
+      - type: definition
+        term: Alliteration
+        explanation: "Mehrere Wörter beginnen mit demselben Laut: bunt, bissig, beliebt."
+      - type: table
+        caption: Sprachliche Mittel in der Werbung
+        header: [Mittel, Beispiel]
+        rows:
+          - [Superlativ, "die **leckerste** Limo"]
+          - [Vergleich, "frisch **wie** ein Bach"]
+          - [Metapher, ein Sommer in der Flasche]
+          - [Aufforderung, "**Hol** sie dir!"]
+          - [Alliteration, "**b**unt, **b**issig, **b**eliebt"]
+          - [Reim, "Trink die Birne, kühl die Stirne"]
+      - type: single-choice
+        id: angabe-oder-wirkung
+        text: "In der Anzeige steht „Mit 30 % Birnensaft, 0,5 Liter, 1,20 Euro“. Was tun diese Angaben?"
+        options:
+          - text: Sie informieren, denn man kann sie nachprüfen.
+            correct: true
+            info: "Saftanteil, Menge und Preis kann man messen oder nachschauen."
+          - text: Sie beeinflussen, weil alles in einer Anzeige Werbung ist.
+            correct: false
+            info: "Auch in Anzeigen stehen nachprüfbare Angaben. Frag bei jedem Satz neu."
+          - text: Sie sind der Slogan der Marke.
+            correct: false
+            info: "Ein Slogan ist ein einprägsamer Spruch. Hier steht eine Liste von Angaben."
+        explanation: "Eine Anzeige mischt Angaben und Werbewirkung. Beides kannst du trennen."
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
+      - type: matching
+        id: teile-anzeige
+        text: Benenne die Teile der Anzeige.
+        material:
+          - type: labelled-figure
+            image: images/anzeige-limo.svg
+            legend: false
+            source: eigene Zeichnung
+            licence: CC-BY-4.0
+            alt: "Anzeige mit sechs nummerierten Stellen: 1 große Schrift oben, 2 Zeile darunter, 3 lachende Frucht, 4 Flasche, 5 Zeile mit Zahlen, 6 roter Knopf."
+            labels:
+              - { x: 4, y: 8.4, text: Produktname }
+              - { x: 4, y: 17, text: Slogan }
+              - { x: 14, y: 45, text: Blickfang }
+              - { x: 90, y: 45, text: Produktbild }
+              - { x: 4, y: 76, text: Angaben zum Produkt }
+              - { x: 15, y: 84, text: Aufforderung }
+        pairsFrom: material
+        explanation: "Name, Slogan, Blickfang, Bild, Angaben und Aufforderung: So baut sich eine Anzeige auf."
+      - type: vue-component
+        id: mittel
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: werbesprache
+          anzahl: 6
+          texte:
+            karte: "Wähle zu jedem Werbesatz das sprachliche Mittel."
+            falsch: "Falsche Zuordnungen: {n}. Schau auf „{karte}“: „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: "Wähle bei jedem Satz ein Mittel."
+            grenzfall: "Dieser Satz war knifflig:"
+        examples:
+          accepted:
+            [
+              {
+                answer:
+                  {
+                    "su2": "superlativ",
+                    "me2": "metapher",
+                    "gr1": "vergleich",
+                    "re2": "reim",
+                    "al1": "alliteration",
+                    "au2": "aufforderung",
+                  },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer:
+                  {
+                    "su2": "metapher",
+                    "me2": "metapher",
+                    "gr1": "vergleich",
+                    "re2": "reim",
+                    "al1": "alliteration",
+                    "au2": "aufforderung",
+                  },
+                seed: 1,
+              },
+            ]
+  - type: section
+    id: selbst
+    title: Dein Werbeslogan
+    blocks:
+      - type: open-task
+        id: slogan
+        task: |
+          Erfinde ein Produkt (keine echte Marke) und schreib drei Slogans dazu: einen mit Vergleich, einen mit
+          Alliteration, einen mit Aufforderung. Schreib zu jedem, was er beim Leser erreichen will.
+        points:
+          - text: Mein Produkt ist erfunden.
+            source: /werbung/anzeige/#regel
+          - text: Ein Slogan vergleicht, einer alliteriert, einer fordert auf, und ich kann die Stelle zeigen.
+            source: /werbung/anzeige/#regel
+          - text: Zu jedem Slogan steht, was er bewirken soll.
+            source: /werbung/anzeige/#regel
+        solution: |
+          Produkt „Wupp“, eine Trinkflasche. Vergleich: „Leicht wie eine Feder“ (soll bequem wirken). Alliteration:
+          „Wupp, wir wandern“ (soll im Kopf bleiben). Aufforderung: „Füll auf und los!“ (soll zum Kaufen und Nutzen
+          drängen).

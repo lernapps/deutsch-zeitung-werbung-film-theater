@@ -270,7 +270,7 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
       Creator: Ja, die anderen Seiten folgen diesem Muster. (Orchestrator) Sortieren nach Länge unter 15 % bringen.
 - [x] Kapitel 1 fertig: Steckbrief kopieren; Wiederholung, nachricht-und-kommentar, reportage.
 - [x] Kapitel 2 Zeitung: Sortieren kopieren und um Bauplan erweitern; titelseite mit gezeichneter Titelseite, ressorts-und-online.
-- [ ] Kapitel 3 Werbung: Wiederholung, anzeige, wirkung-und-spot mit gezeichneten Anzeigen.
+- [x] Kapitel 3 Werbung: Wiederholung, anzeige, wirkung-und-spot mit gezeichneten Anzeigen.
 - [ ] Kapitel 4 Kamera: FilmKamera bauen; einstellungsgroessen, perspektive.
 - [ ] Kapitel 5 Schnitt und Ton: Wiederholung, schnitt-und-montage, ton mit Storyboards.
 - [ ] Kapitel 6 Buch und Film: Handlungstreppe und Figurenkarte kopieren, Treppenvergleich bauen; Wiederholung, zwei-treppen, aenderungen-bewerten.

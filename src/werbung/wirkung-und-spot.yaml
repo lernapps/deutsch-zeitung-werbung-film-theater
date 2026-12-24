@@ -1,0 +1,116 @@
+title: Wirkung und Werbespot
+description: "Werbung auf den Regler legen, die Zielgruppe bestimmen und ein Drehbuch planen."
+competencies: [werbung-untersuchen]
+scope: |
+  Werbung informiert und will beeinflussen: fühlen, wollen oder kaufen. Ein altes Modell dafür heißt AIDA
+  (Aufmerksamkeit, Interesse, Wunsch, Handlung); es beschreibt, was Werbende erreichen wollen, und sagt nicht, wie
+  Menschen wirklich entscheiden. Die Zielgruppe sind die Menschen, die die Werbung ansprechen soll. Ein Drehbuch für
+  einen Spot sagt Szene für Szene, was man sieht und hört.
+blocks:
+  - type: section
+    id: aida
+    title: Vom Hinschauen zum Kaufen
+    blocks:
+      - type: text
+        text: "Werbende wollen Schritt für Schritt etwas bewirken. Ein bekanntes, altes Modell dafür ist **AIDA**: Aufmerksamkeit, Interesse, Wunsch (englisch *desire*), Handlung (englisch *action*). Nicht jede Werbung und nicht jeder Mensch folgt diesen Schritten."
+      - type: definition
+        term: AIDA
+        explanation: "Ein altes Werbemodell: Aufmerksamkeit, Interesse, Wunsch (desire), Handlung (action)."
+      - type: definition
+        term: Zielgruppe
+        explanation: "Die Menschen, die eine Werbung besonders ansprechen soll."
+      - type: ordering
+        id: aida-schritte
+        text: "Ein Spot für die Rollrakete. Ordne, was er nacheinander erreichen will (AIDA)."
+        items:
+          - "Ein Kind saust an der Kamera vorbei, es knallt ein Trommelschlag."
+          - "Man sieht die zwei Bremsen aus der Nähe."
+          - "Das Kind lacht mit Freunden: „So will ich auch fahren!“"
+          - "Unten steht: „Jetzt im Laden holen.“"
+        explanation: "Erst hinschauen (Aufmerksamkeit), dann mehr wissen wollen (Interesse), dann haben wollen (Wunsch), dann etwas tun (Handlung)."
+      - type: single-choice
+        id: zielgruppe
+        text: "Der Spot zeigt Kinder, die mit dem Roller zur Schule fahren, und am Ende sagt eine Mutter: „Zwei Bremsen, damit du sicher bist.“ Wen soll er vor allem ansprechen?"
+        options:
+          - text: Nur Kinder, weil man Kinder sieht.
+            correct: false
+            info: "Kinder sind im Bild, aber der letzte Satz richtet sich an jemanden, der auf Sicherheit achtet."
+          - text: Kinder, die es cool finden, und Eltern, die bezahlen und auf Sicherheit achten.
+            correct: true
+            info: "Bild für die Kinder, Satz zur Sicherheit für die Eltern."
+          - text: Erwachsene, die selbst Roller fahren.
+            correct: false
+            info: "Es geht um Kinder auf dem Schulweg."
+        explanation: "Eine Werbung kann mehrere Zielgruppen ansprechen: wer benutzt und wer bezahlt."
+  - type: section
+    id: regler
+    title: Informieren oder beeinflussen?
+    blocks:
+      - type: text
+        text: "Der zweite Regler: links informiert ein Satz (was es ist, was es kostet), rechts will er beeinflussen. Gezählt wird wie vorher: ein wertendes Wort eine Stufe, ein Zusatzsatz zwei. Eine Stufe daneben zählt, wenn die Reihenfolge stimmt."
+      - type: vue-component
+        id: regler-werbung
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: informieren-beeinflussen
+          polpaare: { data: regler-polpaare }
+          fassungen: []
+          bauplaene: { data: regler-bauplaene-werbung }
+          texte: { data: meldungen-werbung }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { "werte": [5, 1, 4, 2] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [1, 5, 2, 4] }, seed: 1 }]
+      - type: vue-component
+        id: regler-werbung-reihe
+        component: Regler
+        props:
+          modus: reihe
+          polpaar: informieren-beeinflussen
+          polpaare: { data: regler-polpaare }
+          fassungen: []
+          bauplaene: { data: regler-bauplaene-werbung }
+          texte: { data: meldungen-werbung }
+          anzahl: 4
+        examples:
+          accepted: [{ answer: { "werte": [1, 3, 2, 0] }, seed: 1 }]
+          rejected: [{ answer: { "werte": [0, 2, 3, 1] }, seed: 1 }]
+      - type: single-choice
+        id: zahlen
+        text: "„9 von 10 Kindern greifen zum Tintenfrosch.“ Wie gehst du damit um?"
+        options:
+          - text: Es ist eine Zahl, also informiert der Satz einfach.
+            correct: false
+            info: "Eine Zahl allein sagt nichts darüber, wer gefragt wurde."
+          - text: Ich frage, wer gefragt wurde und wie, denn die Zahl soll mich überzeugen.
+            correct: true
+            info: "Ohne Angaben kann man die Zahl nicht prüfen, und sie soll zum Kaufen bewegen."
+          - text: Zahlen in Werbung sind immer gelogen.
+            correct: false
+            info: "Man kann das nicht wissen. Man kann nachfragen und prüfen."
+        explanation: "Auch Zahlen können beeinflussen, wenn man nicht weiß, woher sie kommen."
+  - type: section
+    id: drehbuch
+    title: Ein Spot im Drehbuch
+    blocks:
+      - type: table
+        caption: Ein kurzes Drehbuch
+        header: [Szene, Bild, Ton]
+        rows:
+          - ["1", "Regen, eine Pfütze, ein gelber Stiefel springt hinein.", "Lautes Platschen."]
+          - ["2", "Nahaufnahme: trockene Socke.", "Kind: „Immer noch trocken!“"]
+          - ["3", "Der Stiefel im Laden, Preisschild 25 Euro.", "Sprecherin: „Pfützenhopser. Jetzt im Laden.“"]
+      - type: open-task
+        id: spot
+        task: "Plane einen Spot mit vier Szenen für dein erfundenes Produkt. Schreib zu jeder Szene, was man sieht und was man hört."
+        points:
+          - text: Jede Szene hat ein Bild und einen Ton.
+            source: /werbung/wirkung-und-spot/#drehbuch
+          - text: Die erste Szene holt Aufmerksamkeit, die letzte sagt, was man tun soll.
+            source: /werbung/wirkung-und-spot/#aida
+          - text: Ich kann sagen, welche Zielgruppe ich ansprechen will und woran man das merkt.
+            source: /werbung/wirkung-und-spot/#aida
+        solution: |
+          Zielgruppe: Wandernde Familien. 1: Ein Rucksack fällt in den Bach, Platschen. 2: Er treibt oben, ein Kind ruft
+          „Der schwimmt!“. 3: Nahaufnahme trockene Brote. 4: Flasche und Rucksack im Regal, „Wupp. Ab nach draußen.“

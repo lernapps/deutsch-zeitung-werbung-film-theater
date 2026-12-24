@@ -21,6 +21,7 @@ blocks:
         component: Sortieren
         props:
           runden: { data: sortieren }
+          auswahl: ressorts
           anzahl: 6
           texte:
             karte: "Wähle zu jeder Schlagzeile ein Ressort."

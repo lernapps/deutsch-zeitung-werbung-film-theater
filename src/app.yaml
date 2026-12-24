@@ -8,7 +8,7 @@ intro: |
   Entscheidungen zu erkennen: wo ein Text informiert und wo er wertet, wie Werbung beeinflusst, wohin die Kamera
   schaut und wie ein Drama gebaut ist. Alle Zeitungen, Marken, Filme und Personen sind erfunden.
 languages: [de]
-chapters: [nachricht, zeitung]
+chapters: [nachricht, zeitung, werbung]
 sources:
   - title: Lernlandkarte Deutsch (lernapps.net)
     url: https://lernapps.net/apps/map/deutsch/
@@ -19,7 +19,8 @@ scope:
     findet. Signale sind wertende Adjektive, Wörter wie „endlich“, „leider“ oder „zum Glück“, Superlative, Übertreibungen
     und Aufforderungen. Die Nachricht berichtet sachlich, der Kommentar sagt begründet die Meinung einer genannten Person,
     die Reportage macht ein wirkliches Ereignis miterlebbar. In Kapitel 2 geht es um die Titelseite (Aufmacher,
-    Schlagzeile, Vorspann), die Ressorts und die Online-Zeitung.
+    Schlagzeile, Vorspann), die Ressorts und die Online-Zeitung. In Kapitel 3 geht es um Werbung: Teile einer Anzeige,
+    sprachliche Mittel, informieren oder beeinflussen, Zielgruppe und Drehbuch.
   out:
     - Einen Kommentar oder eine Reportage als längeren Text bewerten oder benoten
     - Argumentationen untersuchen, Falschmeldungen prüfen, Manipulation durch Sprache

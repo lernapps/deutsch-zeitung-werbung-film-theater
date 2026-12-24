@@ -1,0 +1,78 @@
+# Bauplan wie in regler-bauplaene-zeitung. Erfundene Produkte. JSON ist gültiges YAML.
+[
+  {
+    "botschaft": "limo",
+    "satz": "Die Blubberbirne ist{adverb} {adjektiv} Limonade mit Birnensaft{detail} und kostet 1,20 Euro.{zusatz}",
+    "fakt": "Was ist es und was kostet es?",
+    "signale":
+      [
+        { "stelle": "adverb", "mit": " endlich", "name": "„endlich“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "eine", "mit": "eine traumhafte", "name": "„traumhafte“", "gewicht": 1 },
+        { "stelle": "zusatz", "mit": " Hol sie dir!", "name": "die Aufforderung „Hol sie dir“", "gewicht": 2 },
+        { "stelle": "detail", "mit": " in der 0,5-Liter-Flasche", "name": "Einzelheit", "gewicht": 0 },
+      ],
+  },
+  {
+    "botschaft": "stiefel",
+    "satz": "Der Pfützenhopser ist{adverb} {adjektiv} Gummistiefel in Gelb{detail} und kostet 25 Euro.{zusatz}",
+    "fakt": "Was ist es und was kostet es?",
+    "signale":
+      [
+        { "stelle": "adverb", "mit": " wirklich", "name": "„wirklich“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "ein", "mit": "ein fantastischer", "name": "„fantastischer“", "gewicht": 1 },
+        { "stelle": "zusatz", "mit": " Das Beste für nasse Tage!", "name": "der Superlativ „das Beste“", "gewicht": 2 },
+        { "stelle": "detail", "mit": " in den Größen 28 bis 42", "name": "Einzelheit", "gewicht": 0 },
+      ],
+  },
+  {
+    "botschaft": "stift",
+    "satz": "Der Tintenfrosch ist{adverb} {adjektiv} Füller für die Schule{detail} und kostet 9 Euro.{zusatz}",
+    "fakt": "Was ist es und was kostet es?",
+    "signale":
+      [
+        { "stelle": "adverb", "mit": " jetzt", "name": "„jetzt“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "ein", "mit": "ein genialer", "name": "„genialer“", "gewicht": 1 },
+        {
+          "stelle": "zusatz",
+          "mit": " Sei dabei, sonst schreiben die anderen schöner!",
+          "name": "der Druck „sonst schreiben die anderen schöner“",
+          "gewicht": 2,
+        },
+        { "stelle": "detail", "mit": " mit drei Ersatzpatronen", "name": "Einzelheit", "gewicht": 0 },
+      ],
+  },
+  {
+    "botschaft": "roller",
+    "satz": "Die Rollrakete ist{adverb} {adjektiv} Roller mit zwei Bremsen{detail} und kostet 60 Euro.{zusatz}",
+    "fakt": "Was ist es und was kostet es?",
+    "signale":
+      [
+        { "stelle": "adverb", "mit": " sogar", "name": "„sogar“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "ein", "mit": "ein superschneller", "name": "„superschneller“", "gewicht": 1 },
+        {
+          "stelle": "zusatz",
+          "mit": " Fahr allen davon!",
+          "name": "die Aufforderung „Fahr allen davon“",
+          "gewicht": 2,
+        },
+        { "stelle": "detail", "mit": " und einem Ständer", "name": "Einzelheit", "gewicht": 0 },
+      ],
+  },
+  {
+    "botschaft": "socken",
+    "satz": "Die Mondsocke ist{adverb} {adjektiv} Socke{detail}, die im Dunkeln leuchtet, und kostet 4 Euro.{zusatz}",
+    "fakt": "Was ist es und was kostet es?",
+    "signale":
+      [
+        { "stelle": "adverb", "mit": " jetzt", "name": "„jetzt“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "eine", "mit": "eine zauberhafte", "name": "„zauberhafte“", "gewicht": 1 },
+        {
+          "stelle": "zusatz",
+          "mit": " Nie wieder die zweite suchen, nur heute!",
+          "name": "der Zeitdruck „nur heute“",
+          "gewicht": 2,
+        },
+        { "stelle": "detail", "mit": " aus Baumwolle in drei Größen", "name": "Einzelheit", "gewicht": 0 },
+      ],
+  },
+]
