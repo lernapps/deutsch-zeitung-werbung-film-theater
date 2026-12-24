@@ -64,6 +64,8 @@
           "fach": "sport",
           "hinweis": "Geht es um eine sportliche Leistung?",
           "woerter": [{ "name": "ort", "werte": "Lindenfeld|Grünberg|Ebersbach" }],
+          "auch": "lokales",
+          "grenzfall": "Eine sportliche Leistung (Sport) von jemandem aus dem Ort (Lokales).",
         },
         {
           "id": "ku1",
@@ -72,6 +74,8 @@
           "hinweis": "Geht es um Bühne, Musik, Bücher oder Kunst?",
           "woerter":
             [{ "name": "stueck", "werte": "Der verlorene Schlüssel|Die Nacht im Museum|Das große Missverständnis" }],
+          "auch": "lokales",
+          "grenzfall": "Theater (Kultur) an eurer Schule, also auch Lokales.",
         },
         {
           "id": "ku2",
@@ -79,6 +83,8 @@
           "fach": "kultur",
           "hinweis": "Geht es um Kunst und Ausstellungen?",
           "woerter": [{ "name": "kuenstler", "werte": "Malerin Nora Klee|Die Kunst-AG|Fotograf Ali Demir" }],
+          "auch": "lokales",
+          "grenzfall": "Es geht um Kunst (Kultur) an einem Ort bei euch (Lokales).",
         },
         {
           "id": "lo1",
@@ -105,6 +111,7 @@
           "hinweis": "Wo passiert es?",
           "woerter": [{ "name": "ort", "werte": "Lindenfeld|Grünberg|Ebersbach" }],
           "grenzfall": "Selten geht es so lustig zu. Weil es im Ort passiert, gehört die Meldung trotzdem zu Lokales.",
+          "auch": "panorama",
         },
         {
           "id": "g1",
@@ -174,7 +181,7 @@
   },
   {
     "id": "werbesprache",
-    "auftrag": "Welches sprachliche Mittel steckt in diesen Werbesätzen?",
+    "auftrag": "Welches sprachliche Mittel steckt in diesen Werbesätzen? Die Produktnamen zählen nicht mit.",
     "faecher":
       [
         { "id": "superlativ", "name": "Superlativ" },
@@ -201,6 +208,8 @@
           "fach": "superlativ",
           "hinweis": "Wird etwas als das Höchste hingestellt, was geht?",
           "woerter": [{ "name": "produkt", "werte": "Rollrakete|Blubberbirne|Tintenfrosch" }],
+          "auch": "metapher",
+          "grenzfall": "Ein Produkt wird „Start“ genannt: Das ist auch eine Metapher.",
         },
         {
           "id": "su3",
@@ -212,7 +221,7 @@
         },
         {
           "id": "vg1",
-          "text": "Weich wie eine Wolke",
+          "text": "Weich wie ein Kissen",
           "fach": "vergleich",
           "hinweis": "Wird etwas mit „wie“ oder „als“ neben etwas anderes gestellt?",
         },
@@ -221,7 +230,7 @@
           "text": "Frisch wie ein Morgen am {ort}",
           "fach": "vergleich",
           "hinweis": "Wird etwas mit „wie“ oder „als“ neben etwas anderes gestellt?",
-          "woerter": [{ "name": "ort", "werte": "See|Bach|Meer" }],
+          "woerter": [{ "name": "ort", "werte": "See|Bach" }],
         },
         {
           "id": "vg3",
@@ -286,6 +295,8 @@
           "text": "Socken raus, ab aus dem Haus",
           "fach": "reim",
           "hinweis": "Sprich laut: Klingen zwei Wortenden gleich?",
+          "auch": "aufforderung",
+          "grenzfall": "Hier steckt neben dem Reim auch eine Aufforderung: „raus“ drängt zum Handeln.",
         },
         {
           "id": "re2",
@@ -304,6 +315,8 @@
           "text": "Die Blubberbirne: einfach birnig-frisch",
           "fach": "neuwort",
           "hinweis": "Steht ein Wort da, das es so noch nicht gab?",
+          "auch": "alliteration",
+          "grenzfall": "Neben dem neuen Wort klingen auch die Anlaute gleich (B, b).",
         },
         {
           "id": "en1",
@@ -476,14 +489,14 @@
       [
         {
           "id": "fn1",
-          "text": "{n} (steht vor dem ersten Satz der Zeile)",
+          "text": "„{n}“ vor einem Doppelpunkt",
           "fach": "figurenname",
           "hinweis": "Sagt das jemand, oder steht dort, wer spricht?",
           "woerter": [{ "name": "n", "werte": "Mia|Jonas|Frau Brandt|Opa" }],
         },
         {
           "id": "fn2",
-          "text": "{n} (steht vor dem ersten Satz der Zeile)",
+          "text": "„{n}“ vor einem Doppelpunkt",
           "fach": "figurenname",
           "hinweis": "Wird hier etwas gesprochen, oder steht da ein Name?",
           "woerter": [{ "name": "n", "werte": "Emil|Lina|Herr Kaya|Die Nachbarin" }],
@@ -551,12 +564,12 @@
   },
   {
     "id": "umschreiben",
-    "auftrag": "Aus der Erzählung wird eine Szene: „Mara wusste, dass sie zu spät war. Leise öffnete sie die Tür. Sie hoffte, niemand würde sie bemerken. „Na, auch schon da?“, fragte Herr Kaya.“ Was wird aus jedem Teil?",
+    "auftrag": "Aus der Erzählung wird eine Szene: „Mara wusste, dass sie zu spät war. Leise öffnete sie die Tür. Sie hoffte, niemand würde sie bemerken. ‚Na, auch schon da?‘, fragte Herr Kaya.“ Was kannst du fast so übernehmen, und was musst du neu gestalten?",
     "faecher":
       [
-        { "id": "rede", "name": "wird Figurenrede" },
-        { "id": "regie", "name": "wird Regieanweisung" },
-        { "id": "zeigen", "name": "muss erst sichtbar oder hörbar gemacht werden" },
+        { "id": "rede", "name": "bleibt als Figurenrede" },
+        { "id": "regie", "name": "wird zur Regieanweisung" },
+        { "id": "zeigen", "name": "Gedanke: muss neu gestaltet werden" },
       ],
     "karten":
       [
@@ -606,8 +619,8 @@
         },
         {
           "id": "v3",
-          "text": "Wünsche: in Buch und Film will sie herausfinden, was ihr Opa am See gesucht hat.",
-          "fach": "gleich",
+          "text": "Wünsche: im Buch will sie wissen, was ihr Opa gesucht hat, im Film will sie die Briefe allein lesen.",
+          "fach": "wichtig",
           "hinweis": "Vergleiche, was sie will.",
         },
         {
@@ -619,6 +632,12 @@
         {
           "id": "v5",
           "text": "Familie: in Buch und Film gehört der Kompass ihrem Opa.",
+          "fach": "gleich",
+          "hinweis": "Ist hier überhaupt etwas anders?",
+        },
+        {
+          "id": "v6",
+          "text": "Handlung: in Buch und Film rudert sie selbst auf den See hinaus.",
           "fach": "gleich",
           "hinweis": "Ist hier überhaupt etwas anders?",
         },

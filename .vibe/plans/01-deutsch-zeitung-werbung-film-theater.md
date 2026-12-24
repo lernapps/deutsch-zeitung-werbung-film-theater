@@ -104,6 +104,9 @@ Issue und Regeln, Konzepte K-05, K-06, K-08, K-13. Quellen der Einzelbegriffe: f
 - Fable-Prüfung (Passung, Didaktik, Trivialität, Progression): Befunde A1–A6, B1–B9, C1–C7 umgesetzt (f8d7076 und
   folgender Stand). Hauptpunkt war Trivialität: Wortlaut-Hinweise, absolute Wörter in falschen Antworten, immer eine
   Karte je Fach.
+- Zweite Runde Kind und Fachperson über die geänderten Seiten: abgelehnte richtige Lösungen (Werbesprache, Ressorts,
+  Vergleich Buch und Film), schiefe Sätze im Werbe-Regler, verschachtelte Anführungszeichen und Begriffe vor ihrer
+  Erklärung behoben. Offen (Plattform): Bei 360 px bleibt in Ordnen-Aufgaben wenig Platz für den Text.
 
 Behoben: tote Übungen nur im alten Dev-Server (Neustart, nachgeprüft); Bücher „Kompass“ und „Baumhaus“ und Jonna werden
 erzählt; Begriffe (Teile der Titelseite und Anzeige, Szene, Akt, Figurenname, Ton im Bild, Steckbrief) stehen vor den

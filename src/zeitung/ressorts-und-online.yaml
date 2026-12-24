@@ -61,7 +61,7 @@ blocks:
               seed: 1
           rejected:
             - answer:
-                ku2: lokales
+                ku2: wirtschaft
                 ku1: kultur
                 g1: lokales
                 g3: kultur

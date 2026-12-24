@@ -46,13 +46,6 @@ blocks:
             correct: true
             info: "Saftanteil, Menge und Preis kann man messen oder nachschauen."
         explanation: "Eine Anzeige mischt Angaben und Werbewirkung. Beides kannst du trennen."
-      - type: example
-        title: Vorsicht, typischer Fehler
-        blocks:
-          - type: text
-            text:
-              "„Frisch“ ist noch kein Superlativ, „die frischeste“ schon. Und bei der Alliteration zählt der Laut, nicht der
-              Buchstabe: „Vier Fische“ alliteriert."
       - type: definition
         term: Aufforderung
         explanation: "Ein Satz, der dich zum Handeln drängt, etwa „Greif zu!“."
@@ -101,7 +94,7 @@ blocks:
         caption: Sprachliche Mittel in der Werbung
         header:
           - Mittel und Beispiel
-          - So erkennst du es; kann bewirken
+          - Erkennungszeichen und mögliche Wirkung
         rows:
           - - "Superlativ: die **leckerste** Limo"
             - das Höchste (am …sten, „das Beste“); wirkt unschlagbar
@@ -119,6 +112,13 @@ blocks:
             - neues Wort; fällt auf
           - - "Englisch: so fresh"
             - englische Wörter; wirkt modern
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text:
+              "„Frisch“ ist noch kein Superlativ, „die frischeste“ schon. Und bei der Alliteration zählt der Laut, nicht der
+              Buchstabe: „Vier Fische“ alliteriert."
   - type: section
     id: uebung
     title: Jetzt du
@@ -169,7 +169,7 @@ blocks:
             source: /werbung/anzeige/#regel
         solution:
           "Vergleich: „stark wie ein Bär“. Reim: „Bär“ und „leer“ klingen am Ende ähnlich. Aufforderung: „Greif zu“ und
-          „mach die Schüssel leer“. Alliteration: „Brummi“ und „Bär“."
+          „mach die Schüssel leer“."
   - type: section
     id: selbst
     title: Dein Werbeslogan

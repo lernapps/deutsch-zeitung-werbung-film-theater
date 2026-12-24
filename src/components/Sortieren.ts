@@ -79,7 +79,7 @@ export interface Task {
 export type Answer = Record<string, string>;
 
 /** Der Kartentext als Zitat im Satz: ohne Schlusspunkt (Amtliches Regelwerk: Der Punkt fällt, wenn der Satz weitergeht). */
-export const zitat = (text: string) => text.replace(/\.$/, "");
+export const zitat = (text: string) => text.replace(/\.$/, "").replaceAll("„", "‚").replaceAll("“", "‘");
 
 export function rundeVon(props: Props, id: string): Runde | undefined {
   return props.runden.find((r) => r.id === id);

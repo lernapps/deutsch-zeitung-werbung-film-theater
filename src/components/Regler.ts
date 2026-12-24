@@ -407,7 +407,12 @@ export function wrong(task: Task): Answer {
 /** Der Text eines Schlüssels aus den Daten, mit {name} ersetzt. */
 export function meldung(props: Pick<ReglerProps, "texte">, id: string, werte: Record<string, string | number> = {}) {
   const text = props.texte.find((m) => m.id === id)?.text ?? id;
-  return text.replace(/\{(\w+)\}/g, (ganz, name: string) => String(werte[name] ?? ganz));
+  // Steht der Platzhalter in „…“, werden Anführungszeichen im eingesetzten Text zu ‚…‘.
+  return text.replace(/(„?)\{(\w+)\}/g, (ganz, auf: string, name: string) => {
+    if (werte[name] === undefined) return ganz;
+    const wert = String(werte[name]);
+    return auf ? auf + wert.replaceAll("„", "‚").replaceAll("“", "‘") : wert;
+  });
 }
 
 /** Der Name einer Stufe, zum Beispiel für Screenreader. */

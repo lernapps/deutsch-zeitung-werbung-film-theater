@@ -103,10 +103,10 @@ blocks:
           "Eine Figur findet im Flur einen Brief und erschrickt. Ordne die Einstellungen so, dass man erst sieht, wo sie
           ist, und am Ende das Gefühl."
         items:
-          - "Totale: der leere Schulflur, die Figur kommt herein."
-          - "Halbnah: sie bückt sich und hebt einen Brief auf."
-          - "Detail: die ersten Wörter auf dem Brief."
-          - "Groß: ihr Gesicht, die Augen weit aufgerissen."
+          - "Totale: leerer Flur, sie kommt."
+          - "Halbnah: Sie hebt einen Brief auf."
+          - "Detail: erste Wörter im Brief."
+          - "Groß: Ihre Augen werden weit."
         explanation: "Erst der Ort, dann die Handlung, dann die wichtige Sache, dann die Reaktion. So führt die Montage den Blick."
       - type: single-choice
         id: was-ginge-verloren

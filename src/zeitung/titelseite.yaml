@@ -87,6 +87,12 @@ blocks:
               - { x: 96, y: 79, text: Anreißer }
         pairsFrom: material
         explanation: "Vom Kopf bis zum Anreißer: Jedes Teil hat seine Aufgabe."
+      - type: definition
+        term: Meldung
+        explanation: "Eine kurze Nachricht über ein Ereignis."
+      - type: definition
+        term: Aufmacher
+        explanation: "Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile."
       - type: ordering
         id: reihenfolge
         text: "So liest man den Aufmacher von oben nach unten. Ordne die Teile."
@@ -94,12 +100,6 @@ blocks:
         explanation:
           "Die Dachzeile ordnet ein, die Schlagzeile zieht den Blick an, Unterzeile und Vorspann erklären mehr, dann
           folgt der Text."
-      - type: definition
-        term: Meldung
-        explanation: "Eine kurze Nachricht über ein Ereignis."
-      - type: definition
-        term: Aufmacher
-        explanation: "Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile."
       - type: text
         text: "Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind davon betroffen?"
       - type: single-choice

@@ -28,7 +28,7 @@ blocks:
         explanation: "Ein begründetes Urteil verbindet die Änderung mit ihrer Wirkung."
       - type: matching
         id: gedanken-zeigen
-        text: "Jonnas Buch erzählt, was in ihr vorgeht. Womit kann der Film das zeigen? Ordne zu."
+        text: "Das Buch erzählt, was in Jonna vorgeht. Womit kann der Film das zeigen? Ordne zu."
         pairs:
           - left: „Jonna schämt sich.“
             right: "Geste: Sie zieht die Kapuze tief ins Gesicht."
@@ -37,7 +37,7 @@ blocks:
           - left: „Jonna überlegt, ob sie es sagt.“
             right: "Großaufnahme: Der Mund geht auf und wieder zu."
           - left: „Jonna fällt ein, was die Nachbarin sagte.“
-            right: "Off: Man hört die Stimme, niemand ist zu sehen."
+            right: "Off: Man hört die Stimme der Nachbarin, sie ist nicht zu sehen."
         explanation: "Der Film braucht Bilder und Töne für das, was das Buch in Worte fasst."
   - type: section
     id: figur
@@ -90,7 +90,7 @@ blocks:
           runden:
             data: sortieren
           auswahl: figurvergleich
-          anzahl: 5
+          anzahl: 6
           texte:
             karte: Wähle zu jedem Unterschied.
             falsch: "Falsche Zuordnungen: {n}. Schau auf „{karte}“: „{gewaehlt}“ passt nicht. {hinweis}"
@@ -99,19 +99,21 @@ blocks:
         examples:
           accepted:
             - answer:
-                v3: gleich
-                v2: wichtig
+                v3: wichtig
+                v6: gleich
                 v5: gleich
-                v1: neben
+                v2: wichtig
                 v4: wichtig
+                v1: neben
               seed: 1
           rejected:
             - answer:
-                v3: wichtig
-                v2: wichtig
+                v3: gleich
+                v6: gleich
                 v5: gleich
-                v1: neben
+                v2: wichtig
                 v4: wichtig
+                v1: neben
               seed: 1
   - type: section
     id: selbst

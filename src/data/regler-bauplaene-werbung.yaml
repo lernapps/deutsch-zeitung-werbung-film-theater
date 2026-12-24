@@ -2,7 +2,7 @@
 [
   {
     "botschaft": "limo",
-    "satz": "Die Blubberbirne ist {adjektiv} Limonade mit Birnensaft{detail}{mehr} und kostet {preis}.{zusatz}",
+    "satz": "Die Blubberbirne ist {adjektiv} Limonade mit Birnensaft{detail} und kostet {preis}.{mehr}{zusatz}",
     "fakt": "Was ist es und was kostet es?",
     "signale":
       [
@@ -12,7 +12,7 @@
         { "stelle": "detail", "mit": " in der 0,5-Liter-Flasche", "name": "Einzelheit", "gewicht": 0 },
         {
           "stelle": "mehr",
-          "mit": " aus 30 Prozent Saft in der Glasflasche mit Schraubverschluss",
+          "mit": " Sie enthält 30 Prozent Saft, und die Flasche hat einen Schraubverschluss.",
           "name": "Einzelheit",
           "gewicht": 0,
         },
@@ -20,7 +20,7 @@
   },
   {
     "botschaft": "stiefel",
-    "satz": "Der Pfützenhopser ist {adjektiv} Gummistiefel in Gelb{detail}{mehr} und kostet {preis}.{zusatz}",
+    "satz": "Der Pfützenhopser ist {adjektiv} Gummistiefel in Gelb{detail} und kostet {preis}.{mehr}{zusatz}",
     "fakt": "Was ist es und was kostet es?",
     "signale":
       [
@@ -30,7 +30,7 @@
         { "stelle": "detail", "mit": " in den Größen 28 bis 42", "name": "Einzelheit", "gewicht": 0 },
         {
           "stelle": "mehr",
-          "mit": " mit fester Sohle, Innenfutter und zwei Griffschlaufen",
+          "mit": " Er hat eine feste Sohle, Innenfutter und zwei Griffschlaufen.",
           "name": "Einzelheit",
           "gewicht": 0,
         },
@@ -38,7 +38,7 @@
   },
   {
     "botschaft": "stift",
-    "satz": "Der Tintenfrosch ist {adjektiv} Füller für die Schule{detail}{mehr} und kostet {preis}.{zusatz}",
+    "satz": "Der Tintenfrosch ist {adjektiv} Füller für die Schule{detail} und kostet {preis}.{mehr}{zusatz}",
     "fakt": "Was ist es und was kostet es?",
     "signale":
       [
@@ -53,7 +53,7 @@
         { "stelle": "detail", "mit": " mit drei Ersatzpatronen", "name": "Einzelheit", "gewicht": 0 },
         {
           "stelle": "mehr",
-          "mit": " mit Kappe, Metallclip und einer Feder aus Stahl",
+          "mit": " Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl.",
           "name": "Einzelheit",
           "gewicht": 0,
         },
@@ -61,7 +61,7 @@
   },
   {
     "botschaft": "roller",
-    "satz": "Die Rollrakete ist {adjektiv} Roller mit zwei Bremsen{detail}{mehr} und kostet {preis}.{zusatz}",
+    "satz": "Die Rollrakete ist {adjektiv} Roller mit zwei Bremsen{detail} und kostet {preis}.{mehr}{zusatz}",
     "fakt": "Was ist es und was kostet es?",
     "signale":
       [
@@ -76,7 +76,7 @@
         { "stelle": "detail", "mit": " und einem Ständer", "name": "Einzelheit", "gewicht": 0 },
         {
           "stelle": "mehr",
-          "mit": " mit Klingel, Gepäckhaken und höhenverstellbarem Lenker",
+          "mit": " Er hat eine Klingel, einen Gepäckhaken und einen höhenverstellbaren Lenker.",
           "name": "Einzelheit",
           "gewicht": 0,
         },
@@ -84,7 +84,7 @@
   },
   {
     "botschaft": "socken",
-    "satz": "Die Mondsocke ist {adjektiv} Socke{detail}{mehr}, die im Dunkeln leuchtet, und kostet {preis}.{zusatz}",
+    "satz": "Die Mondsocke ist {adjektiv} Socke{detail}, die im Dunkeln leuchtet, und kostet {preis}.{mehr}{zusatz}",
     "fakt": "Was ist es und was kostet es?",
     "signale":
       [
@@ -97,7 +97,12 @@
           "gewicht": 2,
         },
         { "stelle": "detail", "mit": " aus Baumwolle in drei Größen", "name": "Einzelheit", "gewicht": 0 },
-        { "stelle": "mehr", "mit": " mit verstärkter Ferse, waschbar bei 40 Grad", "name": "Einzelheit", "gewicht": 0 },
+        {
+          "stelle": "mehr",
+          "mit": " Sie hat eine verstärkte Ferse und ist bei 40 Grad waschbar.",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
       ],
   },
 ]

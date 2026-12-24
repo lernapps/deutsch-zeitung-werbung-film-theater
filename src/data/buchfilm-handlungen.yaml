@@ -19,7 +19,7 @@
       }
     - {
         id: d,
-        text: "Jonna rudert allein auf den See und findet eine Blechdose mit Briefen.",
+        text: "Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose.",
         grund: "Sie rudert erst, nachdem sie von der Suche am See gehört hat.",
       }
     - {

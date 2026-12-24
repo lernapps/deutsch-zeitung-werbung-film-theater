@@ -58,12 +58,12 @@ blocks:
           "Gerade lief laute Musik. Plötzlich ist es still, und die Figur öffnet langsam eine Tür. Was kann die Stille
           bewirken?"
         options:
-          - text: Sie kann fröhlich wirken, weil die laute Musik weitergeht.
+          - text: Sie kann fröhlich wirken, weil man die laute Musik los ist.
             correct: false
-            info: Die Musik geht nicht weiter, es ist still.
-          - text: Sie kann zeigen, dass die Szene vorbei ist und die Figur geht.
+            info: Ein langsames Öffnen in plötzlicher Stille wirkt selten heiter.
+          - text: Sie kann zeigen, dass die Figur sich an ein Fest erinnert.
             correct: false
-            info: Die Figur öffnet gerade erst die Tür, es geht weiter.
+            info: Für eine Erinnerung an ein Fest gibt die Stille keinen Hinweis.
           - text: Sie kann Spannung erzeugen, weil man auf ein Geräusch wartet.
             correct: true
             info: Die Stille lenkt die Aufmerksamkeit auf das, was gleich kommt.

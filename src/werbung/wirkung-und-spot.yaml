@@ -43,10 +43,10 @@ blocks:
           - text: Kinder, die es cool finden, und Eltern, die bezahlen und auf Sicherheit achten.
             correct: true
             info: "Bild für die Kinder, Satz zur Sicherheit für die Eltern."
-          - text: Nur die Kinder, denn im ganzen Spot sieht man vor allem Kinder beim Fahren.
+          - text: Die Kinder, denn im Spot sieht man vor allem Kinder, die mit dem Roller fahren.
             correct: false
             info: "Kinder sind im Bild, aber der letzte Satz richtet sich an jemanden, der auf Sicherheit achtet."
-          - text: Erwachsene, die selbst Roller fahren.
+          - text: Kinder, die schon Roller fahren, und Erwachsene, die selbst einen suchen.
             correct: false
             info: "Es geht um Kinder auf dem Schulweg."
         explanation: "Eine Werbung kann mehrere Zielgruppen ansprechen: wer benutzt und wer bezahlt."
@@ -58,7 +58,7 @@ blocks:
         text:
           "So siehst du, welche Wörter dich in einer Anzeige lenken wollen. Der zweite Regler: links informiert ein Satz
           (was es ist, was es kostet), rechts will er beeinflussen. Gezählt wird wie vorher: ein wertendes Wort eine
-          Stufe (auch beim Preis, etwa „nur“ oder „unschlagbare“), ein Zusatzsatz zwei. Eine Stufe daneben zählt, wenn
+          Stufe (auch beim Preis, etwa „nur“ oder „unschlagbare“), ein werbender Zusatzsatz zwei. Weitere Angaben zählen nicht. Eine Stufe daneben zählt, wenn
           die Reihenfolge stimmt."
       - type: vue-component
         id: regler-werbung

@@ -168,7 +168,8 @@
   {
     "id": "r-zitat",
     "text": "‚So eine Riesenknolle habe ich noch nie gesehen!‘, rief Aylin.",
-    "zeigt": [{ "gattung": "reportage", "merkmal": "stimmen", "grund": "Eine Beteiligte spricht in wörtlicher Rede." }],
+    "zeigt":
+      [{ "gattung": "reportage", "merkmal": "stimmen", "grund": "Eine beteiligte Person spricht in wörtlicher Rede." }],
   },
   {
     "id": "r-zeit",
@@ -292,7 +293,8 @@
   {
     "id": "r2-zitat",
     "text": "‚Ist das kalt!‘, rief Jonas und lachte.",
-    "zeigt": [{ "gattung": "reportage", "merkmal": "stimmen", "grund": "Eine Beteiligte spricht in wörtlicher Rede." }],
+    "zeigt":
+      [{ "gattung": "reportage", "merkmal": "stimmen", "grund": "Eine beteiligte Person spricht in wörtlicher Rede." }],
   },
   {
     "id": "r2-zeit",

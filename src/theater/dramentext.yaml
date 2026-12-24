@@ -137,7 +137,7 @@ blocks:
             info: Jetzt sind mehr Figuren da, nicht nur eine.
           - text: eine neue Szene
             correct: true
-            info: Kommt jemand dazu oder geht, beginnt oft ein neuer Abschnitt.
+            info: Kommt jemand dazu oder geht, beginnt oft ein neuer Abschnitt (auch Auftritt genannt).
         explanation: Akte sind große Teile, Szenen die Abschnitte darin.
   - type: section
     id: tell

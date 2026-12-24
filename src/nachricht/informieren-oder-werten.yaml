@@ -102,7 +102,7 @@ blocks:
                 - Schöner kann ein Schulhof gar nicht sein
                 - Probiert das Wasser unbedingt aus
                 - So einen Brunnen braucht jede Schule
-            - task: Jetzt markiere jeden ganzen Satz, der nur informiert.
+            - task: Markiere jeden ganzen Satz, der nur informiert.
               category: Information
               passages:
                 - Am Montag hat die Schule einen Trinkbrunnen auf dem Hof eingeweiht
@@ -129,7 +129,7 @@ blocks:
         text:
           "Nun bekommt jeder Satz seinen Platz: ganz links informiert er nur, ganz rechts wertet er am stärksten. So zählst
           du: Ohne Signal ist es Stufe 1. Jedes wertende Wort (auch ein Ausdruck wie „dringend nötig“) rückt den Satz
-          eine Stufe nach rechts, ein ganzer Zusatzsatz (Übertreibung, Aufforderung) zwei. Bei 5 ist Schluss. Eine Stufe
+          eine Stufe nach rechts, ein ganzer Zusatzsatz (Übertreibung, Aufforderung) zwei. Eine weitere Angabe ohne Wertung zählt nicht. Bei 5 ist Schluss. Eine Stufe
           daneben zählt noch, wenn die Reihenfolge deiner Sätze stimmt. Lange Sätze sind nicht automatisch wertend."
       - type: vue-component
         id: regler-einordnen
