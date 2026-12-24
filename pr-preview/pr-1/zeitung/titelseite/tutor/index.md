@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=aufmacher`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=zeilen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/zeitung/titelseite/?via=tutor#aufmacher`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/zeitung/titelseite/?via=tutor#zeilen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -47,39 +47,39 @@ Die Teile einer Titelseite benennen und den Aufmacher wählen.
 
 Der Pausenfunk braucht eine Titelseite. Sie entscheidet, was die Leser zuerst sehen.
 
-Bild: Titelseite der erfundenen Schülerzeitung Pausenfunk. 1 Zeitungskopf mit dem Namen. 2 Dachzeile „Neuer Trinkbrunnen auf dem Hof“. 3 Schlagzeile „Wasser für alle“. 4 Unterzeile „Förderverein zahlt 900 Euro dazu“. 5 Vorspann, fett, drei Zeilen. 6 Bildunterschrift unter dem Foto. 7 Anreißer zum Sport. Beschriftungen: 1 Zeitungskopf, 2 Dachzeile, 3 Schlagzeile, 4 Unterzeile, 5 Vorspann, 6 Bildunterschrift, 7 Anreißer
+Bild: Titelseite der erfundenen Schülerzeitung Pausenfunk mit großer Überschrift, Foto, Texten und einem Kasten. Bildunterschrift: So könnte die Titelseite aussehen. Wie heißen ihre Teile?
 
 ### Aufmacher und Vorspann
 
-- **Aufmacher**: Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile.
+- **Zeitungskopf**: Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe.
+
+- **Schlagzeile**: Die große Überschrift, die den Blick anzieht.
+
+- **Dachzeile**: Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht.
+
+- **Unterzeile**: Eine kleinere Zeile unter der Schlagzeile. Sie ergänzt eine Einzelheit.
+
+- Aufgabe `zeilen` (unten)
+
+- **Bildunterschrift**: Der Satz unter einem Foto, der sagt, was darauf zu sehen ist.
 
 - **Vorspann**: Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen.
 
 - **Anreißer**: Ein kurzer Hinweis auf der Titelseite auf einen Text weiter hinten.
 
+- Aufgabe `teile` (unten)
+
+- **Meldung**: Eine kurze Nachricht über ein Ereignis.
+
+- **Aufmacher**: Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile.
+
 Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind davon betroffen?
 
 - Aufgabe `aufmacher` (unten)
 
-- Aufgabe `zeilen` (unten)
-
 ### Teile benennen
 
-- Aufgabe `teile` (unten)
-
 - Aufgabe `reihenfolge` (unten)
-
-### Aufgabe aufmacher
-
-- Aufgabe: Welche Meldung sollte der Aufmacher der nächsten Ausgabe sein?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Lehrer hat sich eine neue Kaffeetasse gekauft. – Das betrifft fast niemanden an der Schule.
-  - ✗ Vor drei Jahren wurde der Fahrradkeller gestrichen. – Das ist alt. Eine Titelseite zeigt, was jetzt wichtig ist.
-  - ✓ Ab Montag fällt der Nachmittagsunterricht wegen der Heizung aus. – Es ist neu und betrifft viele, und sie müssen jetzt handeln.
-- Lösung: Ab Montag fällt der Nachmittagsunterricht wegen der Heizung aus.
-- Erklärung: Ein Aufmacher ist neu und betrifft viele.
-- Link: [../?via=tutor#aufmacher](../?via=tutor#aufmacher)
 
 ### Aufgabe zeilen
 
@@ -100,6 +100,18 @@ Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind 
 - Lösung: 1 – Zeitungskopf; 2 – Dachzeile; 3 – Schlagzeile; 4 – Unterzeile; 5 – Vorspann; 6 – Bildunterschrift; 7 – Anreißer
 - Erklärung: Vom Kopf bis zum Anreißer: Jedes Teil hat seine Aufgabe.
 - Link: [../?via=tutor#teile](../?via=tutor#teile)
+
+### Aufgabe aufmacher
+
+- Aufgabe: Welche Meldung sollte der Aufmacher der nächsten Ausgabe sein?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Theater-AG probt seit gestern ein neues Stück in der Aula. – Neu, aber es betrifft nur wenige, und niemand muss etwas tun.
+  - ✗ Die neue Schulbibliothek wurde schon vor drei Monaten eröffnet. – Sie betrifft viele, ist aber nicht mehr neu.
+  - ✓ Ab Montag fällt wegen der Heizung der Nachmittagsunterricht aus. – Es ist neu, betrifft viele, und alle müssen jetzt handeln.
+- Lösung: Ab Montag fällt wegen der Heizung der Nachmittagsunterricht aus.
+- Erklärung: Ein Aufmacher ist neu und betrifft viele.
+- Link: [../?via=tutor#aufmacher](../?via=tutor#aufmacher)
 
 ### Aufgabe reihenfolge
 

@@ -85,7 +85,7 @@ Ein Film besteht aus vielen Einstellungen. Der **Schnitt** entscheidet, was du d
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Weil zwei Handlungen im Wechsel gezeigt werden, die zusammengehören. – Der Wechsel zeigt: Das eine hängt mit dem anderen zusammen, und es kann knapp werden.
-  - ✗ Weil die Bilder weich ineinander übergehen. – Das wäre eine Überblendung.
+  - ✗ Weil die beiden Bilder weich ineinander übergehen und sich kurz überdecken. – Das wäre eine Überblendung.
   - ✗ Weil eine lange Zeit in kurzer Zeit gezeigt wird. – Das wäre eine Zeitraffung.
 - Lösung: Weil zwei Handlungen im Wechsel gezeigt werden, die zusammengehören.
 - Erklärung: Bei der Parallelmontage wechseln zwei Handlungen ab.

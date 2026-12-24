@@ -31,7 +31,7 @@ beste Idee des Jahres) und Aufforderungen (Probiert das aus!). Nicht jedes Adjek
 
 Eine Nachricht berichtet sachlich, was geschehen ist. Sie beantwortet am Anfang die W-Fragen (wer, was, wann, wo) und
 stellt das Wichtigste nach vorn; Einzelheiten folgen. Sie enthält keine Meinung der Schreibenden. Ein Kommentar ist
-namentlich gezeichnet, sagt eine Meinung zu einem aktuellen Ereignis und begründet sie. Auch im Kommentar müssen die
+mit dem Namen der Person unterschrieben, sagt eine Meinung zu einem aktuellen Ereignis und begründet sie. Auch im Kommentar müssen die
 Tatsachen stimmen. Werten heißt nicht lügen. In vielen Zeitungen stehen Kommentare gekennzeichnet, oft mit dem Wort
 „Kommentar“ oder „Meinung“.
 
@@ -136,7 +136,7 @@ sprechen und handeln Figuren.
 ### Der Dramentext
 
 Ein Drama besteht aus Figurenrede (dem gesprochenen Text) und Regieanweisungen (was man tut, sieht oder hört). Die
-Regieanweisungen nennt man auch Nebentext. Ein Dialog ist ein Gespräch zwischen Figuren, ein Monolog spricht eine
+Regieanweisungen gehören zum Nebentext, also zu allem, was nicht gesprochen wird. Ein Dialog ist ein Gespräch zwischen Figuren, ein Monolog spricht eine
 Figur allein. Dramen sind in Szenen und oft in Aufzüge (Akte) gegliedert. Der Auszug stammt aus Friedrich Schillers
 „Wilhelm Tell“.
 

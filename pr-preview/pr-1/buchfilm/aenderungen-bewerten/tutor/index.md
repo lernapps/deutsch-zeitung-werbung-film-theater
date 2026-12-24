@@ -53,11 +53,19 @@ Sag nicht nur „Der Film ist schlechter“. Nenne die Änderung und erkläre, w
 
 ### Eine Figur, zwei Karten
 
-Vergleiche Jonna im Buch mit Jonna im Film. Sortiere zuerst beide Karten, dann sieh, was sich ändert.
+Vergleiche Jonna im Buch mit Jonna im Film. Lies beide, sortiere dann beide Karten.
+
+**Beispiel: Jonna im Buch und im Film**
+
+**Im Buch:** Jonnas Haare sind zu einem dicken Zopf geflochten. Sie ist vorsichtig und überlegt lange. Sie möchte wissen, was ihr Opa am See gesucht hat. Ihrem Bruder vertraut sie nur halb.
+
+**Im Film:** Jonna trägt eine gelbe Regenjacke. Sie ist mutig und rudert trotz Gewitter. Sie will die Briefe allein lesen. Ihren Bruder lässt sie zu Hause.
 
 - Aufgabe `karte-buch` (unten)
 
 - Aufgabe `karte-film` (unten)
+
+- Aufgabe `wesen` (unten)
 
 ### Dein Urteil
 
@@ -68,18 +76,18 @@ Vergleiche Jonna im Buch mit Jonna im Film. Sortiere zuerst beide Karten, dann s
 - Aufgabe: Welches Urteil über die Änderung „Jonna liest die Briefe allein statt mit ihrem Bruder“ ist begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Jonna wirkt dadurch selbstständiger, aber die Versöhnung mit dem Bruder fällt weg. – Änderung und Wirkung stehen beide da, auch ein Verlust.
-  - ✗ Der Film ist doof, weil er nicht wie das Buch ist. – Das sagt nur, dass er anders ist, nicht was das bewirkt.
-  - ✗ Der Film ist besser, weil er neuer ist. – Neu ist kein Grund für gut.
-- Lösung: Jonna wirkt dadurch selbstständiger, aber die Versöhnung mit dem Bruder fällt weg.
+  - ✓ Jonna wirkt selbstständiger, doch die Nähe zum Bruder geht verloren. – Änderung und Wirkung stehen beide da, auch ein Verlust.
+  - ✗ Der Film ist schlechter, weil er an dieser Stelle vom Buch abweicht. – Das sagt nur, dass er anders ist, nicht was das bewirkt.
+  - ✗ Die Änderung ist gut, weil ein Steg am See immer schön aussieht. – Ein schönes Bild sagt nichts darüber, was sich an Jonna oder der Handlung ändert.
+- Lösung: Jonna wirkt selbstständiger, doch die Nähe zum Bruder geht verloren.
 - Erklärung: Ein begründetes Urteil verbindet die Änderung mit ihrer Wirkung.
 - Link: [../?via=tutor#urteil](../?via=tutor#urteil)
 
 ### Aufgabe gedanken-zeigen
 
-- Aufgabe: Wie kann ein Film zeigen, was eine Figur denkt? Ordne zu.
+- Aufgabe: Wie kann ein Film zeigen, was in einer Figur vorgeht? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Sie hat Angst.“ – Zitternde Hände in Detailaufnahme; „Er denkt an den Sommer.“ – Überblendung zu hellen Bildern vom Strand; „Sie überlegt, ob sie es sagt.“ – Großaufnahme, sie öffnet den Mund und schweigt; „Er erinnert sich an die Stimme.“ – Stimme aus dem Off
+- Lösung: „Sie schämt sich.“ – Sie zieht die Kapuze tief ins Gesicht und schaut zu Boden.; „Er vermisst jemanden.“ – Er hält lange ein altes Foto, dazu leise Musik.; „Sie überlegt, ob sie es sagt.“ – Großaufnahme: Sie öffnet den Mund und schließt ihn wieder.; „Ihm fällt ein, was die Oma sagte.“ – Er bleibt stehen, die Stimme der Oma kommt aus dem Off.
 - Erklärung: Der Film braucht Bilder und Töne für das, was das Buch in Worte fasst.
 - Link: [../?via=tutor#gedanken-zeigen](../?via=tutor#gedanken-zeigen)
 
@@ -152,6 +160,18 @@ Vergleiche Jonna im Buch mit Jonna im Film. Sortiere zuerst beide Karten, dann s
   - Nr. 22: Wohin gehört jede Stelle über Jonna im Film? - „Sie ist mutig und rudert trotz Gewitter.“ - „Sie trägt eine gelbe Regenjacke.“ - „Sie will die Briefe allein lesen.“ - „Ihren Bruder lässt sie zu Hause.“ → Lösung: - „Sie ist mutig und rudert trotz Gewitter.“ → Eigenschaften - „Sie trägt eine gelbe Regenjacke.“ → Aussehen - „Sie will die Briefe allein lesen.“ → Wünsche - „Ihren Bruder lässt sie zu Hause.“ → Beziehungen
   - Nr. 23: Wohin gehört jede Stelle über Jonna im Film? - „Ihren Bruder lässt sie zu Hause.“ - „Sie ist mutig und rudert trotz Gewitter.“ - „Sie trägt eine gelbe Regenjacke.“ - „Sie will die Briefe allein lesen.“ → Lösung: - „Ihren Bruder lässt sie zu Hause.“ → Beziehungen - „Sie ist mutig und rudert trotz Gewitter.“ → Eigenschaften - „Sie trägt eine gelbe Regenjacke.“ → Aussehen - „Sie will die Briefe allein lesen.“ → Wünsche
   - Nr. 24: Wohin gehört jede Stelle über Jonna im Film? - „Ihren Bruder lässt sie zu Hause.“ - „Sie ist mutig und rudert trotz Gewitter.“ - „Sie will die Briefe allein lesen.“ - „Sie trägt eine gelbe Regenjacke.“ → Lösung: - „Ihren Bruder lässt sie zu Hause.“ → Beziehungen - „Sie ist mutig und rudert trotz Gewitter.“ → Eigenschaften - „Sie will die Briefe allein lesen.“ → Wünsche - „Sie trägt eine gelbe Regenjacke.“ → Aussehen
+
+### Aufgabe wesen
+
+- Aufgabe: Welcher Unterschied zwischen den zwei Karten verändert Jonnas Wesen am stärksten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Im Buch trägt sie einen Zopf, im Film eine gelbe Regenjacke. – Das betrifft nur das Aussehen.
+  - ✓ Im Buch zögert sie lange, im Film wagt sie viel. – Aus der vorsichtigen wird eine mutige Jonna: Das ändert, wie sie ist.
+  - ✗ Im Buch geht es um den Opa, im Film um die Briefe vom See. – Die Briefe gehören zum Opa. Die Wünsche widersprechen sich nicht.
+- Lösung: Im Buch zögert sie lange, im Film wagt sie viel.
+- Erklärung: Eigenschaften prägen eine Figur stärker als Aussehen.
+- Link: [../?via=tutor#wesen](../?via=tutor#wesen)
 
 ### Aufgabe urteil-schreiben
 

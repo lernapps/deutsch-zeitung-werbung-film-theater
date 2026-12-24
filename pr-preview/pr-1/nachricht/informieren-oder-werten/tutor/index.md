@@ -83,7 +83,7 @@ fragen wir nur, was der Satz tut.
 
 ### Signale finden
 
-Lena hat für den Pausenfunk einen Entwurf geschrieben. Die Redaktion will wissen, wo ihre Meinung steht.
+Lena aus der Redaktion hat für den Pausenfunk einen Entwurf geschrieben. Die Redaktion will wissen, wo ihre Meinung steht.
 
 - Aufgabe `meinung-markieren` (unten)
 
@@ -130,7 +130,7 @@ Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu we
 - Link zu Nummer n: `../?meinung-markieren=n&via=tutor#meinung-markieren`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Markiere jeden ganzen Satz, in dem Lena selbst wertet oder dich zu etwas auffordert. Am Montag hat die Schule einen Trinkbrunnen auf dem Hof eingeweiht. Endlich müssen wir nicht mehr mit leeren Flaschen herumlaufen. Der Brunnen steht neben der Turnhalle und ist einen Meter hoch. Schöner kann ein Schulhof gar nicht sein. Der Förderverein hat 900 Euro dazugegeben. Probiert das Wasser unbedingt aus. So einen Brunnen braucht jede Schule. Der Hausmeister sagte, er finde den Brunnen überflüssig. → Lösung: - Z. 2: „Endlich müssen wir nicht mehr mit leeren Flaschen herumlaufen.“ - Z. 4: „Schöner kann ein Schulhof gar nicht sein.“ - Z. 6: „Probiert das Wasser unbedingt aus.“ - Z. 7: „So einen Brunnen braucht jede Schule.“
-  - Nr. 2: Nun umgekehrt. Markiere jeden ganzen Satz, der nur informiert. Am Montag hat die Schule einen Trinkbrunnen auf dem Hof eingeweiht. Endlich müssen wir nicht mehr mit leeren Flaschen herumlaufen. Der Brunnen steht neben der Turnhalle und ist einen Meter hoch. Schöner kann ein Schulhof gar nicht sein. Der Förderverein hat 900 Euro dazugegeben. Probiert das Wasser unbedingt aus. So einen Brunnen braucht jede Schule. Der Hausmeister sagte, er finde den Brunnen überflüssig. → Lösung: - Z. 1: „Am Montag hat die Schule einen Trinkbrunnen auf dem Hof eingeweiht.“ - Z. 3: „Der Brunnen steht neben der Turnhalle und ist einen Meter hoch.“ - Z. 5: „Der Förderverein hat 900 Euro dazugegeben.“ - Z. 8: „Der Hausmeister sagte, er finde den Brunnen überflüssig.“
+  - Nr. 2: Jetzt markiere jeden ganzen Satz, der nur informiert. Am Montag hat die Schule einen Trinkbrunnen auf dem Hof eingeweiht. Endlich müssen wir nicht mehr mit leeren Flaschen herumlaufen. Der Brunnen steht neben der Turnhalle und ist einen Meter hoch. Schöner kann ein Schulhof gar nicht sein. Der Förderverein hat 900 Euro dazugegeben. Probiert das Wasser unbedingt aus. So einen Brunnen braucht jede Schule. Der Hausmeister sagte, er finde den Brunnen überflüssig. → Lösung: - Z. 1: „Am Montag hat die Schule einen Trinkbrunnen auf dem Hof eingeweiht.“ - Z. 3: „Der Brunnen steht neben der Turnhalle und ist einen Meter hoch.“ - Z. 5: „Der Förderverein hat 900 Euro dazugegeben.“ - Z. 8: „Der Hausmeister sagte, er finde den Brunnen überflüssig.“
 
 ### Aufgabe regler-einordnen
 

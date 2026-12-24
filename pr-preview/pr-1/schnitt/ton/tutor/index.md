@@ -45,9 +45,11 @@ Ton im Bild und aus dem Off, Musik und Stille, mit einem Storyboard.
 
 ### Woher kommt der Ton?
 
-- **Off**: Außerhalb des Bildes: Man hört etwas, dessen Quelle man nicht sieht.
+Im Drehbuch eurer Medienwoche steht nicht nur, was man sieht, sondern auch, was man hört.
 
-- **Storyboard**: Eine Folge gezeichneter Felder, die zeigt, was die Kamera nacheinander aufnehmen soll.
+- **Ton im Bild**: Die Quelle des Tons ist zu sehen, zum Beispiel ein klingelndes Handy auf dem Tisch.
+
+- **Off**: Außerhalb des Bildes: Man hört etwas, dessen Quelle man nicht sieht.
 
 - Aufgabe `tonquelle` (unten)
 
@@ -62,6 +64,8 @@ Eine Figur geht allein über den leeren Hof. Einmal hörst du leise, langsame Mu
 - Aufgabe `zweimal-musik` (unten)
 
 ### Ein Storyboard
+
+- **Storyboard**: Eine Folge gezeichneter Felder, die zeigt, was die Kamera nacheinander aufnehmen soll.
 
 Bild: Storyboard mit vier Feldern: 1 Halbtotale, eine Figur vor einer Tür. 2 Groß, ein erschrockenes Gesicht. 3 Detail, ein Briefumschlag. 4 Totale, die kleine Figur vor einem Haus. Bildunterschrift: Vier Einstellungen eines kurzen Films.
 
@@ -137,10 +141,10 @@ Bild: Storyboard mit vier Feldern: 1 Halbtotale, eine Figur vor einer Tür. 2 Gr
 - Aufgabe: Gerade lief laute Musik. Plötzlich ist es still, und die Figur öffnet langsam eine Tür. Was kann die Stille bewirken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie zeigt, dass der Ton kaputt ist. – In einem Film ist Stille meist gewollt.
-  - ✗ Sie sagt, dass die Figur taub ist. – Davon sagt das Bild nichts.
-  - ✓ Sie kann Spannung erzeugen, weil man auf das nächste Geräusch wartet. – Die Stille lenkt die Aufmerksamkeit auf das, was gleich kommt.
-- Lösung: Sie kann Spannung erzeugen, weil man auf das nächste Geräusch wartet.
+  - ✗ Sie nimmt jede Spannung, weil nun nichts mehr passieren kann. – Gerade das Warten in der Stille kann spannend sein.
+  - ✗ Sie zeigt sicher, dass die Figur in Wahrheit nichts hören kann. – Davon sagt das Bild nichts.
+  - ✓ Sie kann Spannung erzeugen, weil man auf ein Geräusch wartet. – Die Stille lenkt die Aufmerksamkeit auf das, was gleich kommt.
+- Lösung: Sie kann Spannung erzeugen, weil man auf ein Geräusch wartet.
 - Erklärung: Auch Stille gehört zum Ton und kann Spannung machen.
 - Link: [../?via=tutor#stille-wirkung](../?via=tutor#stille-wirkung)
 

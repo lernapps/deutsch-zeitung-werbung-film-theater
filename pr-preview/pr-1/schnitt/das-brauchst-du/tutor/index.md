@@ -46,3 +46,5 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 - Ein **Geräusch** zeigt, wo man ist: Meeresrauschen, Schulglocke.
 - **Musik** kann eine Stimmung nahelegen.
 - **Stille** kann Spannung machen.
+
+Das brauchst du vor allem für die Seite „Ton im Film“.
