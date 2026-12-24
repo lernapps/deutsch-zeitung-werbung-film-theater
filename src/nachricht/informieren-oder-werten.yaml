@@ -173,12 +173,12 @@ blocks:
         id: zahl-oder-meinung
         text: "„Der Eintritt ins Waldbad kostet für Kinder 3 Euro, das sind 50 Cent mehr als im Vorjahr.“ Was tut dieser Satz?"
         options:
-          - text: Er informiert, denn Preis und Vergleich kann man nachprüfen.
-            correct: true
-            info: "„mehr“ vergleicht zwei Zahlen. Ob das zu teuer ist, sagt der Satz nicht."
           - text: Er wertet, denn „mehr“ heißt, dass es zu teuer ist.
             correct: false
             info: "„Zu teuer“ steht nicht da. Das denkst du dir dazu."
+          - text: Er informiert, denn Preis und Vergleich kann man nachprüfen.
+            correct: true
+            info: "„mehr“ vergleicht zwei Zahlen. Ob das zu teuer ist, sagt der Satz nicht."
           - text: Er wertet, denn er nennt den Vergleich nur, damit du dich ärgerst.
             correct: false
             info: "Welche Absicht jemand hat, sieht man an diesem Satz nicht. Prüfe, was da steht."
