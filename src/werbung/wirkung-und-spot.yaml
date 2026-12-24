@@ -23,10 +23,10 @@ blocks:
         id: aida-schritte
         text: "Ein Spot für die Rollrakete. Ordne, was er nacheinander erreichen will (AIDA)."
         items:
-          - "Ein Kind saust an der Kamera vorbei, es knallt ein Trommelschlag."
-          - "Man sieht die zwei Bremsen aus der Nähe."
-          - "Das Kind lacht mit Freunden: „So will ich auch fahren!“"
-          - "Unten steht: „Jetzt im Laden holen.“"
+          - "Trommelschlag, ein Kind saust vorbei."
+          - "Nah: die zwei Bremsen."
+          - "Freunde lachen: „Will ich auch!“"
+          - "Schrift: „Jetzt im Laden.“"
         explanation: "Erst hinschauen (Aufmerksamkeit), dann mehr wissen wollen (Interesse), dann haben wollen (Wunsch), dann etwas tun (Handlung)."
       - type: single-choice
         id: zielgruppe
@@ -96,11 +96,11 @@ blocks:
     blocks:
       - type: table
         caption: Ein kurzes Drehbuch
-        header: [Szene, Bild, Ton]
+        header: [Szene und Bild, Ton]
         rows:
-          - ["1", "Regen, eine Pfütze, ein gelber Stiefel springt hinein.", "Lautes Platschen."]
-          - ["2", "Nahaufnahme: trockene Socke.", "Kind: „Immer noch trocken!“"]
-          - ["3", "Der Stiefel im Laden, Preisschild 25 Euro.", "Sprecherin: „Pfützenhopser. Jetzt im Laden.“"]
+          - ["1: Regen, ein gelber Stiefel springt in eine Pfütze.", "Lautes Platschen."]
+          - ["2: Nah: eine trockene Socke.", "Kind: „Immer noch trocken!“"]
+          - ["3: Der Stiefel im Laden, Preis 25 Euro.", "Sprecherin: „Jetzt im Laden.“"]
       - type: open-task
         id: spot
         task: "Plane einen Spot mit vier Szenen für dein erfundenes Produkt. Schreib zu jeder Szene, was man sieht und was man hört."

@@ -74,6 +74,8 @@ function waehleArt(id: string, wert: string): void {
 const nummer = (id: string) => task.value.szenen.indexOf(id) + 1;
 const text = (id: string) => vergleich.value?.film.find((s) => s.id === id)?.text ?? "";
 const neu = computed(() => {
+  // Erst wenn jeder Buchschritt eine Szene oder „fehlt“ hat, steht fest, was der Film hinzufügt.
+  if (vergleich.value?.buch.some((b) => !szene.value[b.id])) return meldung(props, "offen");
   const frei = task.value.szenen.filter((id) => !Object.values(szene.value).includes(id));
   return frei.length
     ? frei.map((id) => meldung(props, "film", { nr: nummer(id) })).join(", ")
@@ -125,7 +127,16 @@ const neu = computed(() => {
   min-width: 0;
 }
 
+/* Die Überschrift steht im Rahmen statt auf ihm, damit lange Sätze umbrechen. */
+.tv-schritt legend {
+  float: left;
+  width: 100%;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
 .tv-wahl {
+  clear: both;
   display: flex;
   flex-wrap: wrap;
   align-items: center;

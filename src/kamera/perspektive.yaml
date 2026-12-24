@@ -27,13 +27,13 @@ blocks:
         explanation: "Die Höhe, aus der die Kamera auf das Gezeigte blickt."
       - type: table
         caption: Fünf Perspektiven
-        header: [Perspektive, Blick, Kann wirken]
+        header: [Perspektive, "Blick, kann wirken"]
         rows:
-          - [Vogelperspektive, senkrecht von oben, "verloren, klein"]
-          - [Aufsicht, schräg von oben, "unterlegen"]
-          - [Normalsicht, auf Augenhöhe, "nüchtern, gleich auf gleich"]
-          - [Untersicht, schräg von unten, "groß, mächtig"]
-          - [Froschperspektive, vom Boden aus, "riesig, bedrohlich"]
+          - [Vogelperspektive, "senkrecht von oben: verloren, klein"]
+          - [Aufsicht, "schräg von oben: unterlegen"]
+          - [Normalsicht, "auf Augenhöhe: nüchtern, gleich auf gleich"]
+          - [Untersicht, "schräg von unten: groß, mächtig"]
+          - [Froschperspektive, "vom Boden aus: riesig, bedrohlich"]
       - type: single-choice
         id: kein-gesetz
         text: "Eine Figur ist in Untersicht gefilmt. Was kann man sicher sagen?"

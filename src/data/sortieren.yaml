@@ -372,14 +372,10 @@
         },
         {
           "id": "fn2",
-          "text": "{n}, {m}",
+          "text": "{n}",
           "fach": "figurenname",
-          "hinweis": "Wird hier etwas gesprochen?",
-          "woerter":
-            [
-              { "name": "n", "werte": "EMIL|LINA" },
-              { "name": "m", "werte": "Klassensprecher|Hausmeister|die Nachbarin" },
-            ],
+          "hinweis": "Wird hier etwas gesprochen, oder steht da ein Name?",
+          "woerter": [{ "name": "n", "werte": "EMIL|LINA|HERR KAYA|DIE NACHBARIN" }],
         },
         {
           "id": "fr1",

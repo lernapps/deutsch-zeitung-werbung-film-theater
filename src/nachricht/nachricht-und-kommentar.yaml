@@ -76,10 +76,10 @@ blocks:
         id: wichtigstes-zuerst
         text: "Ordne die Sätze wie in einer Nachricht: das Wichtigste zuerst, die Einzelheiten danach."
         items:
-          - "Der Sportverein hat am Samstag sein Sommerfest gefeiert, 300 Gäste kamen auf den Platz hinter der Turnhalle."
-          - "Höhepunkt war ein Staffellauf, bei dem vier Jugendmannschaften antraten."
-          - "Für den Kuchenstand hatten Eltern 20 Bleche gebacken."
-          - "Die Plakate zum Fest hingen seit Anfang Juni an den Bushaltestellen."
+          - "Der Sportverein feierte am Samstag sein Fest mit 300 Gästen."
+          - "Höhepunkt war ein Staffellauf mit vier Jugendteams."
+          - "Eltern hatten 20 Bleche Kuchen gebacken."
+          - "Die Plakate hingen seit Anfang Juni aus."
         explanation: "Zuerst Wer, was, wann, wo. Danach, was am meisten zählt, und zuletzt Nebensachen wie die Plakate."
       - type: single-choice
         id: luegt-kommentar

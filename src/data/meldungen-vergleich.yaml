@@ -19,6 +19,8 @@
   text: "Szene {nr}"
 - id: neu
   text: "Ohne Partner, also im Film hinzugefügt: {szenen}"
+- id: offen
+  text: "erst sichtbar, wenn du jeden Buchschritt zugeordnet hast"
 - id: keine
   text: "noch keine"
 - id: falsch-szene

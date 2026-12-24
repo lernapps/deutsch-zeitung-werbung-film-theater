@@ -106,11 +106,11 @@ blocks:
         text: |
           *Tell tritt auf mit der Armbrust.*
 
-          Durch diese hohle Gasse muss er kommen,
-          Es führt kein andrer Weg nach Küssnacht – Hier
-          Vollend ich's – Die Gelegenheit ist günstig.
-          Dort der Holunderstrauch verbirgt mich ihm,
-          Von dort herab kann ihn mein Pfeil erlangen,
+          Durch diese hohle Gasse muss er kommen,\
+          Es führt kein andrer Weg nach Küssnacht – Hier\
+          Vollend ich's – Die Gelegenheit ist günstig.\
+          Dort der Holunderstrauch verbirgt mich ihm,\
+          Von dort herab kann ihn mein Pfeil erlangen,\
           Des Weges Enge wehret den Verfolgern.
         origin:
           author: Friedrich Schiller
