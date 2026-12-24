@@ -1,0 +1,9 @@
+title: Die Kamera im Film
+summary: Wie nah und von wo die Kamera schaut, und was das mit dir machen kann.
+pages: [einstellungsgroessen, perspektive]
+selfAssessment:
+  pages:
+    - exercises:
+        - /kamera/einstellungsgroessen/#groesse-bestimmen
+        - /kamera/perspektive/#perspektive-bestimmen
+        - /kamera/perspektive/#ausgeschimpft

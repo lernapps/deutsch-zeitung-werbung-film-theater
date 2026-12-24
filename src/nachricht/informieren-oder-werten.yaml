@@ -1,0 +1,245 @@
+title: Informieren oder werten?
+description: "Sätze auf den Regler schieben und die Signale finden, die eine Meinung zeigen."
+competencies: [nachricht-und-kommentar]
+scope: |
+  Ein Text informiert, wenn er sagt, was geschehen ist: wer, was, wann, wo. Er wertet, wenn er zeigt, wie jemand das
+  findet. Die Zeugenprobe hilft: Würde jeder, der dabei war, das genauso sagen? Signale fürs Werten sind wertende
+  Adjektive (klug, großartig), Wörter wie „endlich“, „leider“ und „zum Glück“, Superlative und Übertreibungen (die
+  beste Idee des Jahres) und Aufforderungen (Probiert das aus!). Nicht jedes Adjektiv wertet: „neu“, „rot“ oder
+  „800 Meter lang“ kann man nachprüfen. Informieren heißt nicht automatisch wahr, werten heißt nicht falsch.
+blocks:
+  - type: section
+    id: einstieg
+    title: Drei Sätze für den Pausenfunk
+    blocks:
+      - type: text
+        text:
+          Eine Nachricht ist ein Zeitungstext, der berichtet, was geschehen ist. Die Redaktion schreibt eine Nachricht über
+          den neuen Radweg. Drei Entwürfe liegen auf dem Tisch, sie unterscheiden sich nur in einzelnen Wörtern.
+      - type: single-choice
+        id: nachrichtensatz
+        text: Die Redaktion braucht einen Satz für eine Nachricht. Welcher passt?
+        options:
+          - text: Der Stadtrat hat am Dienstag den Radweg beschlossen.
+            correct: true
+            info: "Jeder, der bei der Sitzung war, würde diesen Satz genauso sagen."
+          - text: Der Stadtrat hat endlich den Radweg beschlossen.
+            correct: false
+            info: "„Endlich“ sagt, dass jemand schon lange darauf gewartet hat. Das ist eine Meinung."
+          - text: Der Stadtrat hat den tollen Radweg beschlossen.
+            correct: false
+            info: "„Tollen“ sagt, wie jemand den Radweg findet."
+        explanation: "Eine Nachricht informiert. Sie sagt, was geschehen ist, und überlässt das Urteil den Lesenden."
+  - type: section
+    id: regel
+    title: Informieren und werten
+    blocks:
+      - type: text
+        text: |
+          Ein Satz **informiert**, wenn er sagt, was ist oder was geschehen ist: wer, was, wann, wo und wie viel. Er **wertet**, wenn er zeigt, wie jemand das findet,
+          oder dich dazu drängt, es auch so zu sehen.
+
+          So prüfst du es, mit der **Zeugenprobe**: Stell dir viele Zeugen vor, die alles gesehen haben. Würde jeder den
+          Satz genauso sagen, oder könnte man ihn nachprüfen? Dann informiert er. Sagt ihn nur, wer es so sieht, dann wertet er.
+      - type: definition
+        term: informieren
+        explanation: Sagen, was ist oder was geschehen ist, so dass man es nachprüfen kann.
+      - type: definition
+        term: werten
+        explanation:
+          "Zeigen, wie jemand etwas findet, zum Beispiel gut, schlecht oder zu spät, oder dazu drängen, es auch so zu
+          sehen."
+      - type: table
+        caption: Welche Signale zeigen, dass ein Satz wertet?
+        header: [Signal, Beispiel]
+        rows:
+          - [wertendes Adjektiv, ein **kluger** Plan]
+          - ["Wörter wie endlich, leider, zum Glück", "**Leider** fällt das Fest aus."]
+          - ["Superlativ (höchste Steigerung) oder Übertreibung", die **beste** Idee des Jahres]
+          - [Aufforderung oder Forderung, "**Kommt alle!**"]
+          - ["Ein Satz, der sagt, was sein **sollte**", Daran **muss** sich etwas ändern.]
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Der **neue** Radweg ist **800 Meter lang**.“ Hier stehen Adjektive, und trotzdem informiert der Satz: „Neu“
+              und „800 Meter lang“ kann man nachprüfen. Nicht jedes Adjektiv wertet. Frag immer mit der Zeugenprobe.
+
+              Auch nicht jeder Superlativ wertet: „der **längste** Fluss“ kann man messen. Und wer eine fremde Meinung
+              berichtet („Die Bürgermeisterin nannte den Radweg überfällig.“), informiert: Dass sie das gesagt hat, kann
+              man nachprüfen.
+
+              Und noch etwas: Ein informierender Satz kann falsch sein, und eine Meinung kann gut begründet sein. Hier
+              fragen wir nur, was der Satz tut.
+  - type: section
+    id: finden
+    title: Signale finden
+    blocks:
+      - type: text
+        text:
+          "Lena aus der Redaktion hat für den Pausenfunk einen Entwurf geschrieben. Die Redaktion will wissen, wo ihre
+          Meinung steht."
+      - type: vue-component
+        id: meinung-markieren
+        component: MarkingExercise
+        props:
+          text: |
+            Am Montag hat die Schule einen Trinkbrunnen auf dem Hof eingeweiht.
+            Endlich müssen wir nicht mehr mit leeren Flaschen herumlaufen.
+            Der Brunnen steht neben der Turnhalle und ist einen Meter hoch.
+            Schöner kann ein Schulhof gar nicht sein.
+            Der Förderverein hat 900 Euro dazugegeben.
+            Probiert das Wasser unbedingt aus.
+            So einen Brunnen braucht jede Schule.
+            Der Hausmeister sagte, er finde den Brunnen überflüssig.
+          credit: "Erfundener Text für diese App, CC BY 4.0"
+          tasks:
+            - task: Markiere jeden ganzen Satz, in dem Lena selbst wertet oder dich zu etwas auffordert.
+              category: Meinung
+              passages:
+                - Endlich müssen wir nicht mehr mit leeren Flaschen herumlaufen
+                - Schöner kann ein Schulhof gar nicht sein
+                - Probiert das Wasser unbedingt aus
+                - So einen Brunnen braucht jede Schule
+            - task: Markiere jeden ganzen Satz, der nur informiert.
+              category: Information
+              passages:
+                - Am Montag hat die Schule einen Trinkbrunnen auf dem Hof eingeweiht
+                - Der Brunnen steht neben der Turnhalle und ist einen Meter hoch
+                - Der Förderverein hat 900 Euro dazugegeben
+                - Der Hausmeister sagte, er finde den Brunnen überflüssig
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - { quote: "Endlich müssen wir nicht mehr mit leeren Flaschen herumlaufen" }
+                - { quote: "Schöner kann ein Schulhof gar nicht sein" }
+                - { quote: "Probiert das Wasser unbedingt aus" }
+                - { quote: "So einen Brunnen braucht jede Schule" }
+          rejected:
+            - seed: 1
+              answer:
+                - { quote: "Der Förderverein hat 900 Euro dazugegeben" }
+  - type: section
+    id: regler
+    title: Auf den Regler
+    blocks:
+      - type: text
+        text:
+          "Nun bekommt jeder Satz seinen Platz: ganz links informiert er nur, ganz rechts wertet er am stärksten. So zählst
+          du: Ohne Signal ist es Stufe 1. Jedes wertende Wort (auch ein Ausdruck wie „dringend nötig“) rückt den Satz
+          eine Stufe nach rechts, ein ganzer Zusatzsatz (Übertreibung, Aufforderung) zwei. Eine weitere Angabe ohne Wertung zählt nicht. Bei 5 ist Schluss. Eine Stufe
+          daneben zählt noch, wenn die Reihenfolge deiner Sätze stimmt. Lange Sätze sind nicht automatisch wertend."
+      - type: vue-component
+        id: regler-einordnen
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: informieren-werten
+          polpaare: { data: regler-polpaare }
+          fassungen: []
+          bauplaene: { data: regler-bauplaene-zeitung }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted:
+            - answer:
+                werte:
+                  - 5
+                  - 1
+                  - 4
+                  - 2
+              seed: 1
+          rejected:
+            - answer:
+                werte:
+                  - 1
+                  - 5
+                  - 2
+                  - 4
+              seed: 1
+      - type: text
+        text: "Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu wertend."
+      - type: vue-component
+        id: regler-reihe
+        component: Regler
+        props:
+          modus: reihe
+          polpaar: informieren-werten
+          polpaare: { data: regler-polpaare }
+          fassungen: []
+          bauplaene: { data: regler-bauplaene-zeitung }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted:
+            - answer:
+                werte:
+                  - 0
+                  - 3
+                  - 2
+                  - 1
+              seed: 1
+          rejected:
+            - answer:
+                werte:
+                  - 1
+                  - 2
+                  - 3
+                  - 0
+              seed: 1
+  - type: section
+    id: pruefen
+    title: Kannst du es auch ohne Signalwort?
+    blocks:
+      - type: single-choice
+        id: sollte
+        text: "„So ein Radweg gehört in jede Straße.“ Was tut dieser Satz?"
+        options:
+          - text: Er informiert, denn man kann die Straßen zählen.
+            correct: false
+            info: "Zählen kann man Straßen, aber nicht, ob ein Radweg dort hingehört."
+          - text: Er informiert, denn er enthält kein Wort wie „leider“.
+            correct: false
+            info: "Ein fehlendes Signalwort heißt noch nicht, dass niemand wertet. Frag mit der Zeugenprobe."
+          - text: Er wertet, denn er sagt, was sein sollte.
+            correct: true
+            info: "Ob der Radweg irgendwohin „gehört“, ist eine Meinung."
+        explanation: "Auch ohne Signalwort wertet ein Satz, der sagt, was sein sollte."
+      - type: single-choice
+        id: zahl-oder-meinung
+        text: "„Der Eintritt ins Waldbad kostet für Kinder 3 Euro, das sind 50 Cent mehr als im Vorjahr.“ Was tut dieser Satz?"
+        options:
+          - text: Er wertet, denn „mehr“ heißt, dass es zu teuer ist.
+            correct: false
+            info: "„Zu teuer“ steht nicht da. Das denkst du dir dazu."
+          - text: Er informiert, denn Preis und Vergleich kann man nachprüfen.
+            correct: true
+            info: "„mehr“ vergleicht zwei Zahlen. Ob das zu teuer ist, sagt der Satz nicht."
+          - text: Er wertet, denn er nennt den Vergleich nur, damit du dich ärgerst.
+            correct: false
+            info: "Welche Absicht jemand hat, sieht man an diesem Satz nicht. Prüfe, was da steht."
+        explanation: "Ein Vergleich mit Zahlen informiert. Erst ein Wort wie „leider“ oder „viel zu teuer“ würde werten."
+  - type: section
+    id: selbst
+    title: Dein Satz für den Pausenfunk
+    blocks:
+      - type: open-task
+        id: sachlich-umschreiben
+        task: |
+          Milan hat geschrieben: „Unsere tolle Fußballmannschaft hat gegen die Schule aus Grünberg zum Glück mit sagenhaften 3 zu 1 gewonnen, ein Wahnsinnsspiel!“
+
+          1. Schreib daraus einen Satz, der nur informiert.
+          2. Schreib danach einen eigenen Satz, in dem du deine Meinung dazu zeigst, und unterstreiche oder nenne dein Signal.
+        points:
+          - text: In meinem ersten Satz stehen keine wertenden Wörter, auch nicht als Nomen wie „Wahnsinnsspiel“.
+            source: /nachricht/informieren-oder-werten/#regel
+          - text: Der erste Satz nennt genau, wer gegen wen gewonnen hat und wie hoch.
+            source: /nachricht/informieren-oder-werten/#regel
+          - text: Mein zweiter Satz hat mindestens ein Signal, das ich benennen kann.
+            source: /nachricht/informieren-oder-werten/#regel
+        solution: |
+          Informierend: „Die Fußballmannschaft unserer Schule hat gegen die Schule aus Grünberg mit 3 zu 1 gewonnen.“
+
+          Mit Meinung zum Beispiel: „Zum Glück hat unsere Fußballmannschaft mit 3 zu 1 gewonnen.“ Das Signal ist „zum Glück“.

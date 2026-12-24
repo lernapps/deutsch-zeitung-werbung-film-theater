@@ -1,0 +1,23 @@
+# Texte der FilmKamera.
+- id: frage-bild
+  text: "Welche Einstellung siehst du?"
+- id: frage-bild-perspektive
+  text: "Aus welcher Perspektive ist das gezeichnet?"
+- id: frage-wahl
+  text: "Welches Bild zeigt „{name}“?"
+- id: bild
+  text: "Bild {nr}: {merkmal}"
+- id: ausschnitt
+  text: "Bildausschnitt: {merkmal}"
+- id: falsch
+  text: "Im Bild siehst du {merkmal}. Das ist „{richtig}“, nicht „{gewaehlt}“: Bei „{gewaehlt}“ siehst du {gmerkmal}."
+- id: falsch-bild
+  text: "Dieses Bild zeigt {gmerkmal}, das ist „{gewaehlt}“. Gesucht ist „{richtig}“: {merkmal}."
+- id: unbeantwortet
+  text: "Wähle zuerst eine Antwort."
+- id: legende
+  text: "Antwort"
+- id: groesse-waehlen
+  text: "Einstellungsgröße"
+- id: perspektive-waehlen
+  text: "Perspektive"

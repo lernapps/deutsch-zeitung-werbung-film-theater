@@ -1,0 +1,129 @@
+title: Kameraperspektive
+description: "Aus welcher Höhe die Kamera schaut und was das bewirken kann."
+competencies: [einstellungsgroessen-und-perspektive]
+scope: |
+  Die Perspektive sagt, aus welcher Höhe die Kamera auf eine Figur schaut: Vogelperspektive, Aufsicht, Normalsicht,
+  Untersicht, Froschperspektive. Wirkungen wie „mächtig“ oder „klein“ sind möglich, aber keine Regel.
+blocks:
+  - type: section
+    id: probieren
+    title: Heb und senk die Kamera
+    blocks:
+      - type: text
+        text: "Dieselbe Figur, verschiedene Höhen. Achte darauf, wo der Horizont liegt."
+      - type: vue-component
+        component: FilmKameraAnzeige
+        nojs:
+          "Die Kamera zum Ausprobieren zeigt fünf Perspektiven: Vogelperspektive (senkrecht von oben), Aufsicht (schräg von
+          oben), Normalsicht (Augenhöhe), Untersicht (schräg von unten), Froschperspektive (vom Boden aus)."
+        props:
+          art: perspektive
+          einstellungen: { data: kamera }
+          texte: { data: meldungen-kamera }
+  - type: section
+    id: regel
+    title: Oben, Augenhöhe, unten
+    blocks:
+      - type: definition
+        term: Kameraperspektive
+        explanation: "Die Höhe, aus der die Kamera auf das Gezeigte blickt."
+      - type: table
+        caption: Fünf Perspektiven
+        header: [Perspektive, "Blick, kann wirken"]
+        rows:
+          - [Vogelperspektive, "senkrecht oder sehr steil von oben: verloren, klein"]
+          - [Aufsicht, "schräg von oben: unterlegen"]
+          - [Normalsicht, "auf Augenhöhe: nüchtern, gleich auf gleich"]
+          - [Untersicht, "schräg von unten: groß, mächtig"]
+          - [Froschperspektive, "vom Boden aus: riesig, bedrohlich"]
+      - type: single-choice
+        id: kein-gesetz
+        text: "Ein kleiner Hund ist in Untersicht gefilmt, er wedelt und bellt hell. Was passt?"
+        options:
+          - text: Die Kamera steht tiefer als der Hund; er kann größer wirken, hier eher komisch.
+            correct: true
+            info: Die Höhe sieht man. Wie es wirkt, hängt auch davon ab, was die Figur tut.
+          - text: Die Kamera steht tiefer als der Hund; darum sollst du ihn als gefährlich verstehen.
+            correct: false
+            info: Ein wedelnder Hund wird durch Untersicht allein nicht gefährlich.
+          - text: Die Kamera steht höher als der Hund; er kann dadurch unterlegen wirken.
+            correct: false
+            info: "Untersicht heißt: Die Kamera schaut von unten."
+        explanation: "Perspektiven legen Wirkungen nahe, sie bestimmen sie nicht allein."
+  - type: section
+    id: uebung
+    title: Bestimme und wähle
+    blocks:
+      - type: vue-component
+        id: perspektive-bestimmen
+        component: FilmKamera
+        props:
+          modus: bestimmen
+          art: perspektive
+          einstellungen: { data: kamera }
+          texte: { data: meldungen-kamera }
+        examples:
+          accepted: [{ answer: "unter", seed: 1 }]
+          rejected: [{ answer: "aufsicht", seed: 1 }]
+      - type: vue-component
+        id: perspektive-waehlen
+        component: FilmKamera
+        props:
+          modus: waehlen
+          art: perspektive
+          einstellungen: { data: kamera }
+          texte: { data: meldungen-kamera }
+        examples:
+          accepted: [{ answer: "unter", seed: 1 }]
+          rejected: [{ answer: "aufsicht", seed: 1 }]
+  - type: section
+    id: zuordnen
+    title: Wirkung mit Vorsicht
+    blocks:
+      - type: matching
+        id: blick-wirkung
+        text: "Welche Perspektive passt am ehesten zu welcher Absicht? Ordne zu."
+        pairs:
+          - left: Vogelperspektive
+            right: Ein Kind steht allein auf dem riesigen leeren Schulhof.
+          - left: Normalsicht
+            right: Zwei Freundinnen reden auf der Bank, keine bestimmt.
+          - left: Untersicht
+            right: Der neue Trainer baut sich vor der Mannschaft auf.
+          - left: Aufsicht
+            right: Lea hat verloren und schaut zur Siegerin hoch; wir sehen Lea mit deren Augen.
+        explanation: "Diese Wirkungen sind möglich, keine Regeln. Handlung, Ton und Schnitt wirken mit."
+      - type: single-choice
+        id: ausgeschimpft
+        text: "Ein Kind wird ausgeschimpft. Die Zuschauer sollen spüren, wie klein es sich fühlt. Welche Kamera passt am
+          besten?"
+        options:
+          - text: "Aufsicht: von oben auf das Kind, etwa aus der Höhe der schimpfenden Person."
+            correct: true
+            info: "Von oben kann das Kind klein und unterlegen wirken."
+          - text: "Untersicht: von unten auf das Kind, aus der Höhe seiner Schuhe."
+            correct: false
+            info: "Von unten wirkt das Kind eher groß. Das ist das Gegenteil."
+          - text: "Totale in Normalsicht: der ganze Schulhof, die Kamera auf Augenhöhe mit dem Kind."
+            correct: false
+            info: "Auf Augenhöhe begegnet man ihm gleich auf gleich. Klein fühlen zeigt das kaum."
+        explanation: "Erst überlegst du, was wirken soll, dann wählst du Höhe und Größe."
+  - type: section
+    id: selbst
+    title: Kamera mit Absicht
+    blocks:
+      - type: open-task
+        id: absicht
+        task:
+          "Ein Film zeigt, wie ein Kind zum ersten Mal allein vor die Klasse tritt. Wähle Größe und Perspektive für das Kind
+          und für die Klasse und begründe beides."
+        points:
+          - text: Ich nenne für beide Bilder eine Größe und eine Perspektive.
+            source: /kamera/perspektive/#regel
+          - text: Ich begründe mit „kann wirken“, nicht als Gesetz.
+            source: /kamera/perspektive/#regel
+          - text: Ich habe gesagt, was man in jedem Bild sieht.
+            source: /kamera/einstellungsgroessen/#regel
+        solution: |
+          Das Kind: Nah, Aufsicht. Es kann klein und unsicher wirken. Die Klasse: Totale, Normalsicht vom Pult aus, so
+          sieht man, wie viele ihm zuschauen.

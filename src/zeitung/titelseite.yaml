@@ -1,0 +1,142 @@
+title: Die Titelseite
+description: "Die Teile einer Titelseite benennen und den Aufmacher wählen."
+competencies: [zeitung-aufbau]
+scope: |
+  Auf der Titelseite stehen oben der Zeitungskopf mit dem Namen der Zeitung und dann die wichtigsten Texte. Die
+  größte Nachricht heißt Aufmacher. Zu einer Schlagzeile (der großen Überschrift) können eine Dachzeile darüber und
+  eine Unterzeile darunter gehören. Der Vorspann fasst das Wichtigste in wenigen Sätzen zusammen. Unter einem Foto
+  steht die Bildunterschrift. Ein Anreißer ist ein kurzer Hinweis auf einen Text weiter hinten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Der erste Blick
+    blocks:
+      - type: text
+        text: "Der Pausenfunk braucht eine Titelseite. Sie entscheidet, was die Leser zuerst sehen."
+      - type: text
+        text:
+          "Aus Kapitel 1 weißt du: Eine Nachricht informiert, ein Kommentar wertet, eine Reportage lässt miterleben. Eine
+          Zeitung mischt alle drei, und die Redaktion entscheidet, was wo steht."
+      - type: figure
+        image: images/titelseite.svg
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+        alt: "Titelseite der erfundenen Schülerzeitung Pausenfunk mit großer Überschrift, Foto, Texten und einem Kasten."
+        caption: "So könnte die Titelseite aussehen. Wie heißen ihre Teile?"
+  - type: section
+    id: regel
+    title: Aufmacher und Vorspann
+    blocks:
+      - type: definition
+        term: Dachzeile
+        explanation: "Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht."
+      - type: definition
+        term: Schlagzeile
+        explanation: "Die große Überschrift, die den Blick anzieht."
+      - type: definition
+        term: Vorspann
+        explanation: Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen.
+      - type: definition
+        term: Bildunterschrift
+        explanation: "Der Satz unter einem Foto, der sagt, was darauf zu sehen ist."
+      - type: single-choice
+        id: zeilen
+        text: "Über der Schlagzeile „Wasser für alle“ steht „Neuer Trinkbrunnen auf dem Hof“. Wozu dient diese Zeile?"
+        options:
+          - text: Sie sagt als Dachzeile, worum es bei der Schlagzeile geht.
+            correct: true
+            info: "Die Schlagzeile weckt Neugier, die Dachzeile ordnet ein."
+          - text: Sie ist die Bildunterschrift und erklärt das Foto.
+            correct: false
+            info: "Eine Bildunterschrift steht unter dem Foto."
+          - text: Sie ist der Vorspann und fasst den ganzen Text zusammen.
+            correct: false
+            info: "Der Vorspann steht unter den Überschriften und ist länger."
+        explanation: "Dachzeile, Schlagzeile und Unterzeile gehören zusammen."
+      - type: definition
+        term: Zeitungskopf
+        explanation: "Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe."
+      - type: definition
+        term: Unterzeile
+        explanation: "Eine kleinere Zeile unter der Schlagzeile. Sie ergänzt eine Einzelheit."
+      - type: definition
+        term: Haupttext
+        explanation: Der lange Text nach dem Vorspann.
+      - type: definition
+        term: Anreißer
+        explanation: "Ein kurzer Hinweis auf der Titelseite auf einen Text weiter hinten."
+      - type: matching
+        id: teile
+        text: Benenne die Teile der Titelseite. Welches Wort gehört zu welcher Nummer?
+        material:
+          - type: labelled-figure
+            image: images/titelseite.svg
+            legend: false
+            source: eigene Zeichnung
+            licence: CC-BY-4.0
+            alt:
+              "Titelseite mit sieben nummerierten Stellen: 1 oben der Name, 2 kursive Zeile darüber, 3 große Überschrift, 4 Zeile
+              darunter, 5 fette Sätze, 6 Zeile unter dem Foto, 7 Kasten unten rechts."
+            labels:
+              - { x: 6, y: 6.7, text: Zeitungskopf }
+              - { x: 6, y: 18, text: Dachzeile }
+              - { x: 6, y: 23, text: Schlagzeile }
+              - { x: 6, y: 27.5, text: Unterzeile }
+              - { x: 6, y: 36, text: Vorspann }
+              - { x: 6, y: 68.5, text: Bildunterschrift }
+              - { x: 96, y: 79, text: Anreißer }
+        pairsFrom: material
+        explanation: "Vom Kopf bis zum Anreißer: Jedes Teil hat seine Aufgabe."
+      - type: definition
+        term: Meldung
+        explanation: "Eine kurze Nachricht über ein Ereignis."
+      - type: definition
+        term: Aufmacher
+        explanation: "Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile."
+      - type: ordering
+        id: reihenfolge
+        text: "So liest man den Aufmacher von oben nach unten. Ordne die Teile."
+        items: [Dachzeile, Schlagzeile, Unterzeile, Vorspann, Haupttext]
+        explanation:
+          "Die Dachzeile ordnet ein, die Schlagzeile zieht den Blick an, Unterzeile und Vorspann erklären mehr, dann
+          folgt der Text."
+      - type: text
+        text: "Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind davon betroffen?"
+      - type: single-choice
+        id: aufmacher
+        text: Welche Meldung sollte der Aufmacher der nächsten Ausgabe sein?
+        options:
+          - text: "Die Theater-AG probt seit gestern ein neues Stück in der Aula."
+            correct: false
+            info: "Neu, aber es betrifft nur wenige, und niemand muss etwas tun."
+          - text: "Die neue Schulbibliothek wurde schon vor drei Monaten eröffnet."
+            correct: false
+            info: "Sie betrifft viele, ist aber nicht mehr neu."
+          - text: "Ab Montag fällt wegen der Heizung der Nachmittagsunterricht aus."
+            correct: true
+            info: "Es ist neu, betrifft viele, und alle müssen jetzt handeln."
+        explanation: "Ein Aufmacher ist neu und betrifft viele."
+  - type: section
+    id: uebung
+    title: Die Aufmachung entscheidet
+    blocks:
+      - type: example
+        title: Vorsicht, typischer Fehler
+        blocks:
+          - type: text
+            text: Der **Aufmacher** ist der ganze wichtigste Text. Die **Schlagzeile** ist nur seine große Überschrift.
+      - type: single-choice
+        id: zwei-seiten
+        text: "Titelseite A macht groß auf mit „Heizung kaputt: Unterricht fällt aus“. Titelseite B macht groß auf mit
+          „Theater-AG probt“, die Heizung steht klein unten. Was bewirkt B?"
+        options:
+          - text: Wer nur kurz hinschaut, kann den Ausfall übersehen.
+            correct: true
+            info: Was klein unten steht, wirkt weniger wichtig.
+          - text: Die Nachricht zur Heizung wird dadurch zu einer Meinung.
+            correct: false
+            info: Der Platz ändert nicht, ob ein Satz informiert.
+          - text: Die Heizung wird zuerst gelesen, weil sie näher am Rand steht.
+            correct: false
+            info: Der Blick geht zuerst zur größten Schlagzeile.
+        explanation: Schon die Aufmachung lenkt den Blick.

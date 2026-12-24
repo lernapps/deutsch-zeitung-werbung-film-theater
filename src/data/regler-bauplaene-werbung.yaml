@@ -1,0 +1,108 @@
+# Bauplan wie in regler-bauplaene-zeitung. Erfundene Produkte. JSON ist gültiges YAML.
+[
+  {
+    "botschaft": "limo",
+    "satz": "Die Blubberbirne ist {adjektiv} Limonade mit Birnensaft{detail} und kostet {preis}.{mehr}{zusatz}",
+    "fakt": "Was ist es und was kostet es?",
+    "signale":
+      [
+        { "stelle": "preis", "ohne": "1,20 Euro", "mit": "nur 1,20 Euro", "name": "„nur“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "eine", "mit": "eine traumhafte", "name": "„traumhafte“", "gewicht": 1 },
+        { "stelle": "zusatz", "mit": " Hol sie dir!", "name": "die Aufforderung „Hol sie dir“", "gewicht": 2 },
+        { "stelle": "detail", "mit": " in der 0,5-Liter-Flasche", "name": "Einzelheit", "gewicht": 0 },
+        {
+          "stelle": "mehr",
+          "mit": " Sie enthält 30 Prozent Saft, und die Flasche hat einen Schraubverschluss.",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
+      ],
+  },
+  {
+    "botschaft": "stiefel",
+    "satz": "Der Pfützenhopser ist {adjektiv} Gummistiefel in Gelb{detail} und kostet {preis}.{mehr}{zusatz}",
+    "fakt": "Was ist es und was kostet es?",
+    "signale":
+      [
+        { "stelle": "preis", "ohne": "25 Euro", "mit": "unschlagbare 25 Euro", "name": "„unschlagbare“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "ein", "mit": "ein fantastischer", "name": "„fantastischer“", "gewicht": 1 },
+        { "stelle": "zusatz", "mit": " Das Beste für nasse Tage!", "name": "der Superlativ „das Beste“", "gewicht": 2 },
+        { "stelle": "detail", "mit": " in den Größen 28 bis 42", "name": "Einzelheit", "gewicht": 0 },
+        {
+          "stelle": "mehr",
+          "mit": " Er hat eine feste Sohle, Innenfutter und zwei Griffschlaufen.",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
+      ],
+  },
+  {
+    "botschaft": "stift",
+    "satz": "Der Tintenfrosch ist {adjektiv} Füller für die Schule{detail} und kostet {preis}.{mehr}{zusatz}",
+    "fakt": "Was ist es und was kostet es?",
+    "signale":
+      [
+        { "stelle": "preis", "ohne": "9 Euro", "mit": "sagenhafte 9 Euro", "name": "„sagenhafte“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "ein", "mit": "ein genialer", "name": "„genialer“", "gewicht": 1 },
+        {
+          "stelle": "zusatz",
+          "mit": " Sei dabei, sonst schreiben die anderen schöner!",
+          "name": "der Druck „sonst schreiben die anderen schöner“",
+          "gewicht": 2,
+        },
+        { "stelle": "detail", "mit": " mit drei Ersatzpatronen", "name": "Einzelheit", "gewicht": 0 },
+        {
+          "stelle": "mehr",
+          "mit": " Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl.",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
+      ],
+  },
+  {
+    "botschaft": "roller",
+    "satz": "Die Rollrakete ist {adjektiv} Roller mit zwei Bremsen{detail} und kostet {preis}.{mehr}{zusatz}",
+    "fakt": "Was ist es und was kostet es?",
+    "signale":
+      [
+        { "stelle": "preis", "ohne": "60 Euro", "mit": "nur noch 60 Euro", "name": "„nur noch“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "ein", "mit": "ein superschneller", "name": "„superschneller“", "gewicht": 1 },
+        {
+          "stelle": "zusatz",
+          "mit": " Fahr allen davon!",
+          "name": "die Aufforderung „Fahr allen davon“",
+          "gewicht": 2,
+        },
+        { "stelle": "detail", "mit": " und einem Ständer", "name": "Einzelheit", "gewicht": 0 },
+        {
+          "stelle": "mehr",
+          "mit": " Er hat eine Klingel, einen Gepäckhaken und einen höhenverstellbaren Lenker.",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
+      ],
+  },
+  {
+    "botschaft": "socken",
+    "satz": "Die Mondsocke ist {adjektiv} Socke{detail}, die im Dunkeln leuchtet, und kostet {preis}.{mehr}{zusatz}",
+    "fakt": "Was ist es und was kostet es?",
+    "signale":
+      [
+        { "stelle": "preis", "ohne": "4 Euro", "mit": "schlappe 4 Euro", "name": "„schlappe“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "eine", "mit": "eine zauberhafte", "name": "„zauberhafte“", "gewicht": 1 },
+        {
+          "stelle": "zusatz",
+          "mit": " Nie wieder die zweite suchen, nur heute!",
+          "name": "der Zeitdruck „nur heute“",
+          "gewicht": 2,
+        },
+        { "stelle": "detail", "mit": " aus Baumwolle in drei Größen", "name": "Einzelheit", "gewicht": 0 },
+        {
+          "stelle": "mehr",
+          "mit": " Sie hat eine verstärkte Ferse und ist bei 40 Grad waschbar.",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
+      ],
+  },
+]

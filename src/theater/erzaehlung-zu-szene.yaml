@@ -1,0 +1,139 @@
+title: Aus einer Erzählung wird eine Szene
+description: "Drama und Erzählung vergleichen und eine Erzählstelle zur Szene umschreiben."
+competencies: [drama-aufbau]
+scope: |
+  Eine Erzählung wird durch eine Erzählstimme berichtet. Im Drama sprechen und handeln die Figuren selbst; was sie denken,
+  muss gesagt oder gezeigt werden. Beim Umschreiben wird aus dem Erzählersatz eine Regieanweisung oder eine Rede.
+blocks:
+  - type: section
+    id: regel
+    title: Vom Erzählen zum Spielen
+    blocks:
+      - type: example
+        title: So wird umgeschrieben
+        blocks:
+          - type: text
+            text: |
+              **Erzählt:** Lina stand vor der Tür und hatte Angst. Sie klopfte trotzdem.
+
+              **Gespielt:**
+
+              *(LINA steht vor der Tür. Sie zögert, die Hand in der Luft.)*
+
+              **LINA:** *(leise)* Jetzt oder nie. *(Sie klopft.)*
+      - type: single-choice
+        id: angst
+        text: "In der Erzählung steht „Lina hatte Angst“. Wie kann ein Drama das zeigen, ohne eine Erzählstimme?"
+        options:
+          - text: Man schreibt „Lina hatte Angst“ als Figurenrede hinter ihren Namen.
+            correct: false
+            info: So redet niemand über sich. Das wäre ein Erzählersatz als Rede.
+          - text: Eine Regieanweisung nennt das Wort „Angst“, das Lina dann vorliest.
+            correct: false
+            info: Regieanweisungen werden nicht gesprochen.
+          - text: Lina sagt leise, was sie fürchtet, oder eine Regieanweisung zeigt ihr Zögern.
+            correct: true
+            info: Rede oder Handlung machen die Angst sichtbar.
+        explanation: "Was die Erzählstimme sagt, muss eine Figur sagen oder man muss es sehen."
+      - type: vue-component
+        id: umschreiben
+        component: Sortieren
+        props:
+          runden:
+            data: sortieren
+          auswahl: umschreiben
+          anzahl: 4
+          texte:
+            karte: Wähle zu jedem Teil.
+            falsch: "Falsche Zuordnungen: {n}. Schau auf „{karte}“: „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: Wähle bei jeder Karte etwas aus.
+            grenzfall: "Diese Karte war knifflig:"
+        examples:
+          accepted:
+            - answer:
+                m4: rede
+                m2: regie
+                m1: zeigen
+                m3: zeigen
+              seed: 1
+          rejected:
+            - answer:
+                m4: regie
+                m2: regie
+                m1: zeigen
+                m3: zeigen
+              seed: 1
+  - type: section
+    id: vergleich
+    title: Drama oder Erzählung?
+    blocks:
+      - type: vue-component
+        id: steckbrief-de
+        component: Steckbrief
+        props:
+          modus: merkmal-gattung
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: "drama,erzaehlung"
+          anzahl: 6
+          texte:
+            aufgabe: "Sortiere die Karten in die Steckbriefe ({a} und {b}). Tippe eine Karte und dann ein Feld an."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            unbeantwortet: "Lege zuerst jede Karte auf ein Feld."
+            weitere: "Insgesamt liegen {n} Karten noch falsch."
+        examples:
+          accepted:
+            - answer:
+                de-konflikt: beide
+                d-szene: drama
+                d-regie: drama
+                de-figuren: beide
+                e-stimme: erzaehlung
+                e-kapitel: erzaehlung
+              seed: 1
+          rejected:
+            - answer:
+                de-konflikt: drama
+                d-szene: drama
+                d-regie: drama
+                de-figuren: beide
+                e-stimme: erzaehlung
+                e-kapitel: erzaehlung
+              seed: 1
+  - type: section
+    id: selbst
+    title: Deine Szene
+    blocks:
+      - type: open-task
+        id: szene-schreiben
+        task: |
+          Schreib diese Erzählstelle zu einer kurzen Szene um: „Nora fand den verschwundenen Ball unter der Treppe. Sie
+          wusste, dass Ole ihn versteckt hatte, und war wütend. Als er kam, schwieg sie erst.“
+        points:
+          - text: Figurennamen stehen vor der Rede, Regieanweisungen sind als solche erkennbar.
+            source: /theater/dramentext/#regel
+          - text: Noras Wut wird durch Rede oder Handlung gezeigt, nicht erzählt.
+            source: /theater/erzaehlung-zu-szene/#regel
+          - text: Es gibt keine Erzählstimme.
+            source: /theater/erzaehlung-zu-szene/#regel
+        solution: |
+          *(NORA kniet unter der Treppe und zieht den Ball hervor.)*
+
+          **NORA:** Ole. Natürlich. *(Sie drückt den Ball fest.)*
+
+          *(OLE kommt, pfeifend. NORA sagt nichts und sieht ihn lange an.)*
+
+          **OLE:** Was ist denn?
+
+          **NORA:** Rate mal.
+      - type: text
+        text:
+          "Damit endet die Medienwoche: Ihr habt eine Zeitung geplant, Werbung zerlegt, die Kamera eingestellt, Buch und
+          Film verglichen und eine Szene geschrieben."

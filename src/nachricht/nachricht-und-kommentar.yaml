@@ -1,0 +1,183 @@
+title: Nachricht oder Kommentar?
+description: "Zwei Zeitungstexte zum selben Ereignis vergleichen und ihre Merkmale sortieren."
+competencies: [nachricht-und-kommentar]
+scope: |
+  Eine Nachricht berichtet sachlich, was geschehen ist. Sie beantwortet am Anfang die W-Fragen (wer, was, wann, wo) und
+  stellt das Wichtigste nach vorn; Einzelheiten folgen. Sie enthält keine Meinung der Schreibenden. Ein Kommentar ist
+  mit dem Namen der Person unterschrieben, sagt eine Meinung zu einem aktuellen Ereignis und begründet sie. Auch im Kommentar müssen die
+  Tatsachen stimmen. Werten heißt nicht lügen. In vielen Zeitungen stehen Kommentare gekennzeichnet, oft mit dem Wort
+  „Kommentar“ oder „Meinung“.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zweimal dieselbe Linie
+    blocks:
+      - type: text
+        text: "Im Pausenfunk stehen zwei Texte über dieselbe Sache."
+      - type: example
+        title: Text A
+        blocks:
+          - type: text
+            text: |
+              **Linie 7 soll ab März wegfallen**
+
+              Die Verkehrsbetriebe wollen ab März die Linie 7 zum Waldbad einstellen. Das haben sie am Montag mitgeteilt.
+              Pro Fahrt fahren im Schnitt vier Menschen mit.
+      - type: example
+        title: Text B
+        blocks:
+          - type: text
+            text: |
+              **Die Linie 7 muss bleiben**
+
+              *Von Jana Roth, Klasse 9a*
+
+              Die Verkehrsbetriebe wollen die Linie 7 einstellen. Das ist ein schwerer Fehler. Denn wer außerhalb wohnt,
+              kommt sonst nicht mehr zum Schwimmen.
+      - type: single-choice
+        id: welcher-kommentar
+        text: Welcher Text ist der Kommentar, und woran erkennst du das am sichersten?
+        options:
+          - text: "Text A, weil er mit einer Zahl eine Meinung beweisen will."
+            correct: false
+            info: "Die Zahl lässt sich nachprüfen, und Text A sagt nicht, was er davon hält."
+          - text: "Text B, weil nur Kommentare das Wort „Denn“ benutzen."
+            correct: false
+            info: "„Denn“ kann auch in anderen Texten stehen. Schau, wer urteilt."
+          - text: "Text B, weil jemand mit Namen urteilt und das begründet."
+            correct: true
+            info: "Name, Urteil („ein schwerer Fehler“) und Begründung („Denn …“): Das ist ein Kommentar."
+        explanation: "Ein Kommentar sagt eine Meinung und steht unter dem Namen der Person, die sie hat."
+  - type: section
+    id: regel
+    title: Woran du beide erkennst
+    blocks:
+      - type: definition
+        term: Nachricht
+        explanation:
+          "Ein Zeitungstext, der sachlich berichtet: Am Anfang stehen Wer, was, wann, wo (die W-Fragen, oft auch wie
+          und warum), das Wichtigste zuerst."
+      - type: definition
+        term: Kommentar
+        explanation:
+          "Ein Text mit dem Namen der Person, die ihn schreibt, der eine Meinung zu einem aktuellen Ereignis sagt und
+          begründet."
+      - type: single-choice
+        id: w-fragen-anfang
+        text: Welcher Satz steht am besten am Anfang einer Nachricht?
+        options:
+          - text: Die Feuerwehr hat am Samstag in Lindenfeld eine Katze aus einem Kanal gerettet.
+            correct: true
+            info: Wer, was, wann und wo stehen gleich im ersten Satz.
+          - text: Eine Katze hat viele Stunden in einem engen Kanal festgesessen, bevor Hilfe kam.
+            correct: false
+            info: Wer geholfen hat und wann das war, erfährst du nicht.
+          - text: Die Feuerwehr Lindenfeld besteht seit 90 Jahren und hat heute 40 Mitglieder.
+            correct: false
+            info: Das ist Hintergrund. Er kommt später, wenn überhaupt.
+        explanation: "Die Nachricht beginnt mit dem Wichtigsten und beantwortet die W-Fragen."
+      - type: ordering
+        id: wichtigstes-zuerst
+        text: "Ordne die Sätze wie in einer Nachricht: das Wichtigste zuerst, die Einzelheiten danach."
+        items:
+          - "Der Sportverein feierte am Samstag sein Fest mit 300 Gästen."
+          - "Höhepunkt war ein Staffellauf mit vier Jugendteams."
+          - "Eltern hatten 20 Bleche Kuchen gebacken."
+          - "Die Plakate hingen seit Anfang Juni aus."
+        explanation: "Zuerst Wer, was, wann, wo. Danach, was am meisten zählt, und zuletzt Nebensachen wie die Plakate."
+      - type: single-choice
+        id: luegt-kommentar
+        text: "Milan sagt: „Ein Kommentar lügt, denn er wertet.“ Was stimmt?"
+        options:
+          - text: Ja, denn wer wertet, lässt die Tatsachen weg, die nicht passen.
+            correct: false
+            info: Ein Kommentar braucht Tatsachen als Grund. Eine Meinung ist keine Lüge.
+          - text: Nein, er zeigt offen eine Meinung, und die Tatsachen darin müssen trotzdem stimmen.
+            correct: true
+            info: Der Kommentar urteilt und begründet. Erfundene Tatsachen wären auch dort falsch.
+          - text: Nein, denn ein Kommentar wertet nicht, er erklärt die Lage.
+            correct: false
+            info: Gerade die Meinung unterscheidet ihn von der Nachricht.
+        explanation: "Werten ist nicht lügen. Eine Meinung kann gut begründet sein."
+  - type: section
+    id: steckbrief
+    title: Merkmale sortieren
+    blocks:
+      - type: vue-component
+        id: steckbrief-k
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: kommentar
+          anzahl: 4
+          texte:
+            aufgabe: "Sortiere die Karten in den Steckbrief ({a}). Tippe eine Karte und dann ein Feld an."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
+            weitere: "Insgesamt liegen {n} Karten noch falsch."
+        examples:
+          accepted:
+            - answer:
+                k-name: stimmen
+                k-grund: begruendung
+                k-anlass: anlass
+                k-wert: urteil
+              seed: 1
+          rejected:
+            - answer:
+                k-name: begruendung
+                k-grund: begruendung
+                k-anlass: anlass
+                k-wert: urteil
+              seed: 1
+      - type: vue-component
+        id: steckbrief-nk
+        component: Steckbrief
+        props:
+          modus: merkmal-gattung
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: "nachricht,kommentar"
+          anzahl: 6
+          texte:
+            aufgabe:
+              "Sortiere die Karten in die zwei Steckbriefe ({a} und {b}). Ein Steckbrief sammelt die Merkmale einer
+              Textsorte. Tippe eine Karte und dann ein Feld an."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
+            weitere: "Insgesamt liegen {n} Karten noch falsch."
+        examples:
+          accepted:
+            - answer:
+                fakten: beide
+                sachlich: nachricht
+                anlass: beide
+                zeitung: beide
+                ordnung: nachricht
+                gruende: kommentar
+              seed: 1
+          rejected:
+            - answer:
+                fakten: nachricht
+                sachlich: nachricht
+                anlass: beide
+                zeitung: beide
+                ordnung: nachricht
+                gruende: kommentar
+              seed: 1

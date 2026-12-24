@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/texte-medien
+title: Zeitung, Reportage, Werbung, Film, Theater
+intro: |
+  Eure Klasse macht eine Medienwoche: Ihr schreibt die Schülerzeitung „Pausenfunk“, untersucht Werbung, dreht einen
+  kurzen Film und probt eine Theaterszene. Überall entscheidet jemand, was du siehst. Hier lernst du, diese
+  Entscheidungen zu erkennen: wo ein Text informiert und wo er wertet, wie Werbung beeinflusst, wohin die Kamera
+  schaut und wie ein Drama gebaut ist. Alle Zeitungen, Marken, Filme und Personen sind erfunden.
+languages: [de]
+chapters: [nachricht, zeitung, werbung, kamera, schnitt, buchfilm, theater]
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
+scope:
+  text: |
+    Die App zeigt an erfundenen Beispielen, wie Medien den Blick lenken. In Kapitel 1 geht es um Nachricht, Kommentar
+    und Reportage: Ein Text informiert, wenn er sagt, was geschehen ist, und wertet, wenn er zeigt, wie jemand das
+    findet. Signale sind wertende Adjektive, Wörter wie „endlich“, „leider“ oder „zum Glück“, Superlative, Übertreibungen
+    und Aufforderungen. Die Nachricht berichtet sachlich, der Kommentar sagt begründet die Meinung einer genannten Person,
+    die Reportage macht ein wirkliches Ereignis miterlebbar. In Kapitel 2 geht es um die Titelseite (Aufmacher,
+    Schlagzeile, Vorspann), die Ressorts und die Online-Zeitung. In Kapitel 3 geht es um Werbung: Teile einer Anzeige,
+    sprachliche Mittel, informieren oder beeinflussen, Zielgruppe und Drehbuch. In Kapitel 4 geht es um Kamera:
+    Einstellungsgrößen von Weit bis Detail und fünf Perspektiven. In Kapitel 5 geht es um Schnitt, Überblendung,
+    Parallelmontage und Zeitraffung und um Ton im Bild oder aus dem Off. In Kapitel 6 geht es darum, ein Buch mit
+    seiner Verfilmung zu vergleichen und Änderungen begründet zu bewerten. In Kapitel 7 geht es um Figurenrede,
+    Regieanweisung, Monolog und Dialog und darum, eine Erzählung in eine Szene zu verwandeln.
+  out:
+    - Einen Kommentar oder eine Reportage als längeren Text bewerten oder benoten
+    - Argumentationen untersuchen, Falschmeldungen prüfen, Manipulation durch Sprache

@@ -1,0 +1,323 @@
+# K-06 Karten. JSON ist gültiges YAML.
+[
+  {
+    "id": "w-fragen",
+    "text": "Schon der erste Satz sagt, wer was wann wo getan hat.",
+    "zeigt": [{ "gattung": "nachricht", "merkmal": "anfang", "grund": "Die W-Fragen stehen am Anfang." }],
+    "unterschied": "Die W-Fragen am Anfang sind typisch für die Nachricht.",
+    "art": "merkmal",
+  },
+  {
+    "id": "ordnung",
+    "text": "Das Wichtigste zuerst, Einzelheiten danach.",
+    "zeigt": [{ "gattung": "nachricht", "merkmal": "ordnung", "grund": "So ist eine Nachricht geordnet." }],
+    "unterschied": "Diese Ordnung hat die Nachricht. Kommentar und Reportage beginnen oft anders.",
+    "art": "merkmal",
+  },
+  {
+    "id": "sachlich",
+    "text": "Der Text berichtet knapp, was geschehen ist, ohne etwas auszumalen.",
+    "zeigt":
+      [{ "gattung": "nachricht", "merkmal": "urteil", "grund": "Eine Nachricht berichtet knapp und wertet nicht." }],
+    "unterschied": "Knapp und ohne Ausmalen berichtet die Nachricht.",
+    "art": "merkmal",
+  },
+  {
+    "id": "name",
+    "text": "Die Person, die ihre Meinung sagt, ist mit Namen genannt.",
+    "zeigt": [{ "gattung": "kommentar", "merkmal": "stimmen", "grund": "Ein Kommentar ist namentlich gezeichnet." }],
+    "unterschied": "Die eigene Meinung unter eigenem Namen hat der Kommentar.",
+    "art": "merkmal",
+  },
+  {
+    "id": "gruende",
+    "text": "Eine Meinung wird mit Gründen verteidigt.",
+    "zeigt": [{ "gattung": "kommentar", "merkmal": "begruendung", "grund": "Ein Kommentar begründet seine Meinung." }],
+    "unterschied": "Eine eigene Meinung begründen: Das tut der Kommentar.",
+    "art": "merkmal",
+  },
+  {
+    "id": "urteil",
+    "text": "Der Text sagt, was gut oder schlecht ist.",
+    "zeigt": [{ "gattung": "kommentar", "merkmal": "urteil", "grund": "Ein Kommentar wertet." }],
+    "unterschied": "Der Kommentar wertet, Nachricht und Reportage urteilen nicht.",
+    "art": "merkmal",
+  },
+  {
+    "id": "anlass",
+    "text": "Der Text bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.",
+    "zeigt":
+      [
+        { "gattung": "kommentar", "merkmal": "anlass", "grund": "Kommentare haben einen aktuellen Anlass." },
+        { "gattung": "nachricht", "merkmal": "anfang", "grund": "Auch die Nachricht berichtet Aktuelles." },
+        { "gattung": "reportage", "merkmal": "anfang", "grund": "Auch die Reportage berichtet Wirkliches." },
+      ],
+    "unterschied": "Alle drei haben ein wirkliches, aktuelles Ereignis als Anlass.",
+    "art": "merkmal",
+  },
+  {
+    "id": "zeitung",
+    "text": "Der Text steht in einer Zeitung.",
+    "zeigt":
+      [
+        { "gattung": "kommentar", "merkmal": "anlass", "grund": "Zeitungstext." },
+        { "gattung": "nachricht", "merkmal": "anfang", "grund": "Zeitungstext." },
+        { "gattung": "reportage", "merkmal": "anfang", "grund": "Zeitungstext." },
+      ],
+    "unterschied": "Alle drei sind Zeitungstexte.",
+    "art": "merkmal",
+  },
+  {
+    "id": "fakten",
+    "text": "Was als Tatsache dasteht, muss stimmen.",
+    "zeigt":
+      [
+        { "gattung": "kommentar", "merkmal": "anlass", "grund": "Auch ein Kommentar darf nichts Falsches behaupten." },
+        { "gattung": "nachricht", "merkmal": "urteil", "grund": "Tatsachen müssen stimmen." },
+        { "gattung": "reportage", "merkmal": "eindruecke", "grund": "Auch eine Reportage erfindet nichts." },
+      ],
+    "unterschied": "Nichts erfinden gilt für alle Zeitungstexte.",
+    "art": "merkmal",
+  },
+  {
+    "id": "szene",
+    "text": "Zu Beginn sieht man eine Szene wie im Film vor sich.",
+    "zeigt": [{ "gattung": "reportage", "merkmal": "anfang", "grund": "Die Reportage beginnt oft mit einer Szene." }],
+    "unterschied": "Mit einer Szene beginnt die Reportage, die Nachricht mit den W-Fragen.",
+    "art": "merkmal",
+  },
+  {
+    "id": "sinne",
+    "text": "Man erfährt, was vor Ort zu hören und zu riechen ist.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "eindruecke",
+          "grund": "Eindrücke vor Ort sind ein Merkmal der Reportage.",
+        },
+      ],
+    "unterschied": "Sinneseindrücke vor Ort gehören zur Reportage.",
+    "art": "merkmal",
+  },
+  {
+    "id": "woertlich",
+    "text": "Beteiligte sagen in wörtlicher Rede, wie es ihnen geht.",
+    "zeigt": [{ "gattung": "reportage", "merkmal": "stimmen", "grund": "Die Reportage lässt Beteiligte sprechen." }],
+    "unterschied": "Wörtliche Stimmen mit Gefühlen sind typisch für die Reportage.",
+    "art": "merkmal",
+  },
+  {
+    "id": "k-name",
+    "text": "Von Jana Roth",
+    "zeigt":
+      [
+        {
+          "gattung": "kommentar",
+          "merkmal": "stimmen",
+          "grund": "Die Person wird mit Namen genannt: Es ist ihre Meinung.",
+        },
+      ],
+  },
+  {
+    "id": "k-grund",
+    "text": "Denn wer außerhalb wohnt, kommt sonst nicht mehr zum Schwimmen.",
+    "zeigt": [{ "gattung": "kommentar", "merkmal": "begruendung", "grund": "„Denn“ leitet eine Begründung ein." }],
+  },
+  {
+    "id": "k-wert",
+    "text": "Die Streichung ist ein schwerer Fehler.",
+    "zeigt": [{ "gattung": "kommentar", "merkmal": "urteil", "grund": "„Ein schwerer Fehler“ ist ein Urteil." }],
+  },
+  {
+    "id": "k-anlass",
+    "text": "Die Verkehrsbetriebe wollen ab März die Linie 7 einstellen.",
+    "zeigt":
+      [
+        {
+          "gattung": "kommentar",
+          "merkmal": "anlass",
+          "grund": "Damit beginnt der Kommentar beim aktuellen Ereignis.",
+        },
+      ],
+  },
+  {
+    "id": "r-szene",
+    "text": "Es war kurz nach acht, und Ben kniete schon mit erdigen Händen im Beet.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "anfang",
+          "grund": "Der Satz zeigt Ort, Uhrzeit und eine Person: eine Szene zum Anfang.",
+        },
+      ],
+  },
+  {
+    "id": "r-sinne",
+    "text": "Die Erde roch feucht, irgendwo klapperte ein Eimer.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "eindruecke",
+          "grund": "„roch“ und „klapperte“ sind Eindrücke zum Riechen und Hören.",
+        },
+      ],
+  },
+  {
+    "id": "r-zitat",
+    "text": "‚So eine Riesenknolle habe ich noch nie gesehen!‘, rief Aylin.",
+    "zeigt":
+      [{ "gattung": "reportage", "merkmal": "stimmen", "grund": "Eine beteiligte Person spricht in wörtlicher Rede." }],
+  },
+  {
+    "id": "r-zeit",
+    "text": "Jetzt heben die Kinder die letzten Knollen aus der Erde.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "zeit",
+          "grund": "„heben“ steht im Präsens: Es wirkt, als passiere es gerade.",
+        },
+      ],
+  },
+  {
+    "id": "r-wechsel",
+    "text": "Das Beet gab es erst seit drei Jahren; früher war dort ein Parkplatz gewesen.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "wechsel",
+          "grund": "Hier geht es nicht mehr um den Moment, sondern um Hintergrundwissen.",
+        },
+      ],
+  },
+  {
+    "id": "d-name",
+    "text": "Vor jedem gesprochenen Satz steht der Name der Figur.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "rede", "grund": "So schreibt man die Figurenrede." }],
+    "unterschied": "Namen vor der Rede gehören zum Drama.",
+    "art": "merkmal",
+  },
+  {
+    "id": "d-regie",
+    "text": "In Klammern steht, was eine Figur tut, etwa ‚(leise)‘.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "hinweise", "grund": "Das ist eine Regieanweisung." }],
+    "unterschied": "Regieanweisungen gehören zum Drama.",
+    "art": "merkmal",
+  },
+  {
+    "id": "d-szene",
+    "text": "Der Text ist in Szenen und Aufzüge geteilt.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "aufbau", "grund": "So ist ein Drama gegliedert." }],
+    "unterschied": "Szenen und Aufzüge gehören zum Drama.",
+    "art": "merkmal",
+  },
+  {
+    "id": "d-buehne",
+    "text": "Er ist dafür gemacht, auf einer Bühne gespielt zu werden.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "ziel", "grund": "Ein Drama ist zum Spielen da." }],
+    "unterschied": "Gespielt zu werden ist das Ziel des Dramas.",
+    "art": "merkmal",
+  },
+  {
+    "id": "e-stimme",
+    "text": "Eine Erzählstimme berichtet, was geschieht.",
+    "zeigt": [{ "gattung": "erzaehlung", "merkmal": "rede", "grund": "Die Erzählstimme führt durch den Text." }],
+    "unterschied": "Eine Erzählstimme hat die Erzählung.",
+    "art": "merkmal",
+  },
+  {
+    "id": "e-innen",
+    "text": "Man erfährt ohne Weiteres, was eine Figur heimlich denkt.",
+    "zeigt": [{ "gattung": "erzaehlung", "merkmal": "innen", "grund": "Die Erzählstimme kann Gedanken sagen." }],
+    "unterschied": "Im Drama muss man Gedanken aussprechen oder zeigen.",
+    "art": "merkmal",
+  },
+  {
+    "id": "e-kapitel",
+    "text": "Der Text ist in Absätze und Kapitel gegliedert.",
+    "zeigt": [{ "gattung": "erzaehlung", "merkmal": "aufbau", "grund": "So ist eine Erzählung oft aufgebaut." }],
+    "unterschied": "Kapitel gehören eher zur Erzählung.",
+    "art": "merkmal",
+  },
+  {
+    "id": "de-figuren",
+    "text": "Darin handeln Figuren.",
+    "zeigt":
+      [
+        { "gattung": "drama", "merkmal": "rede", "grund": "Figuren handeln im Drama." },
+        { "gattung": "erzaehlung", "merkmal": "rede", "grund": "Figuren handeln in der Erzählung." },
+      ],
+    "unterschied": "Figuren gibt es in beiden.",
+    "art": "merkmal",
+  },
+  {
+    "id": "de-konflikt",
+    "text": "Es kann einen Konflikt geben, der sich zuspitzt.",
+    "zeigt":
+      [
+        { "gattung": "drama", "merkmal": "aufbau", "grund": "Auch Dramen haben Konflikte." },
+        { "gattung": "erzaehlung", "merkmal": "aufbau", "grund": "Auch Erzählungen haben Konflikte." },
+      ],
+    "unterschied": "Konflikt und Spannung gibt es in beiden.",
+    "art": "merkmal",
+  },
+  {
+    "id": "r2-szene",
+    "text": "Kurz vor der Pause stand Jonas als Erster am neuen Brunnen.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "anfang",
+          "grund": "Der Satz zeigt Zeit, Ort und eine Person: eine Szene zum Anfang.",
+        },
+      ],
+  },
+  {
+    "id": "r2-sinne",
+    "text": "Das Wasser zischte, und es roch nach nassem Stein.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "eindruecke",
+          "grund": "„zischte“ und „roch“ sind Eindrücke zum Hören und Riechen.",
+        },
+      ],
+  },
+  {
+    "id": "r2-zitat",
+    "text": "‚Ist das kalt!‘, rief Jonas und lachte.",
+    "zeigt":
+      [{ "gattung": "reportage", "merkmal": "stimmen", "grund": "Eine beteiligte Person spricht in wörtlicher Rede." }],
+  },
+  {
+    "id": "r2-zeit",
+    "text": "Nun drängen sich die Kinder um den Strahl.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "zeit",
+          "grund": "„drängen“ steht im Präsens: Es wirkt, als passiere es gerade.",
+        },
+      ],
+  },
+  {
+    "id": "r2-wechsel",
+    "text": "Der Förderverein hatte ein Jahr lang Geld dafür gesammelt.",
+    "zeigt":
+      [
+        {
+          "gattung": "reportage",
+          "merkmal": "wechsel",
+          "grund": "Hier geht es nicht mehr um den Moment, sondern um Hintergrundwissen.",
+        },
+      ],
+  },
+]

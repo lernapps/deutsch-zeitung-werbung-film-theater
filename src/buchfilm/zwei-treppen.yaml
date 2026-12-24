@@ -1,0 +1,154 @@
+title: Zwei Treppen
+description: "Die Handlung eines erfundenen Buchs ordnen und mit dem Film vergleichen."
+competencies: [buch-und-film-vergleichen]
+scope: |
+  Beim Vergleich von Buch und Film fragt man für jedes Ereignis: Ist es gleich, verändert, weggelassen oder
+  hinzugefügt? Ein Film erzählt mit Bildern und Ton. Was im Buch erzählt wird, kann im Film gezeigt werden. Das ist
+  dann dasselbe Ereignis, kein neues.
+blocks:
+  - type: section
+    id: buch
+    title: Die Treppe des Buchs
+    blocks:
+      # reading-text
+      - type: example
+        title: "Das Buch „Der Kompass“"
+        blocks:
+          - type: text
+            text:
+              "Jonna ist zwölf. Auf dem Dachboden findet sie den Kompass ihres Opas. Am Abend überlegt sie lange, ob sie ihrem
+              Bruder davon erzählen soll. Sie hat Angst, dass er lacht, und schweigt. Am nächsten Tag erzählt ihr die
+              Nachbarin, dass der Opa mit dem Kompass am See nach vermissten Sachen suchte. Darauf rudert Jonna allein
+              auf den ruhigen See. Sie findet eine Blechdose mit Briefen. Zu Hause zeigt sie die Briefe ihrem Bruder."
+      - type: text
+        text:
+          "In der Medienwoche hat die Klasse zwei erfundene Bücher verfilmt. Eine **Handlungstreppe** zeigt die Schritte der
+          Handlung nacheinander, Stufe für Stufe. Der **Höhepunkt** ist der Schritt, bei dem am meisten auf dem Spiel
+          steht und noch ungewiss ist, wie es ausgeht. Ordne die Schritte aus „Der Kompass“."
+      - type: vue-component
+        id: buch-treppe
+        component: Handlungstreppe
+        props:
+          modus: ordnen
+          geschichten: { data: buchfilm-handlungen }
+          hoehepunktMarkieren: true
+          texte:
+            aufgabe: "Ordne die Schritte aus „{titel}“ von unten nach oben. Markiere dann den Höhepunkt."
+            stufe: "Stufe {n} von {von} {name}"
+            ablegen: hier ablegen
+            vorrat: Schritte
+            hoch: hoch
+            runter: runter
+            hoehepunkt: Höhepunkt
+            fuss: Angaben
+            ort: Ort
+            zeit: Zeit
+            bitteWaehlen: bitte wählen
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            lehre: Lehre
+            gelegt: Schritt gelegt.
+            zurueck: Schritt zurückgelegt.
+            falschFolge: "„{schritt}“ liegt noch falsch. {grund}"
+            falschHoehepunkt: "„{schritt}“ ist nicht der Höhepunkt. {grund}"
+            falschFuss: "{was} stimmt noch nicht."
+            falschLehre: "{lehre}: {grund}"
+            unbeantwortet: "Lege alle Schritte und markiere den Höhepunkt."
+        examples:
+          accepted: [{ answer: { "folge": ["a", "b", "c", "d", "e"], "hoehepunkt": "d" }, seed: 1 }]
+          rejected: [{ answer: { "folge": ["b", "a", "c", "d", "e"], "hoehepunkt": "d" }, seed: 1 }]
+  - type: section
+    id: regel
+    title: Vier Arten von Unterschied
+    blocks:
+      - type: table
+        caption: So vergleichst du Ereignis für Ereignis
+        header: [Art, Was passiert]
+        rows:
+          - [gleich, "das Ereignis bleibt, auch wenn es anders erzählt wird"]
+          - [verändert, "das Ereignis bleibt, ein wichtiger Teil ist anders"]
+          - [weggelassen, "es fehlt im Film"]
+          - [hinzugefügt, "es steht nur im Film"]
+      - type: text
+        text: "Passiert dasselbe, aber ein Teil ist anders (wer dabei ist, wo oder wie es geschieht), dann heißt das
+          **verändert**. Die Filmszenen bilden die zweite Treppe."
+      - type: single-choice
+        id: gezeigt
+        text: "Im Buch steht: „Sie hatte Angst.“ Im Film sieht man ihre zitternden Hände. Was ist das?"
+        options:
+          - text: Ein hinzugefügtes Ereignis, denn die Hände stehen nicht im Buch.
+            correct: false
+            info: "Die Angst steht im Buch. Der Film zeigt sie nur."
+          - text: Ein weggelassenes Gefühl, weil niemand „Angst“ sagt.
+            correct: false
+            info: "Das Gefühl ist da, nur ohne das Wort."
+          - text: Dasselbe, gezeigt statt erzählt.
+            correct: true
+            info: "Der Film übersetzt Gefühle oft in sichtbare Zeichen."
+        explanation: "Ein Film zeigt Gedanken oft mit Gesicht, Gesten, Musik oder Stimme aus dem Off."
+  - type: section
+    id: uebung
+    title: Buch und Film Schritt für Schritt
+    blocks:
+      # reading-text
+      - type: example
+        title: "Das Buch „Das Baumhaus“"
+        blocks:
+          - type: text
+            text:
+              "Emil und seine Freundin Lia bauen ein Baumhaus. Ein Sturm reißt das Dach ab. Emil ist so wütend, dass er denkt:
+              Nie wieder! Dann bringt Lia neue Bretter und bietet ihm Hilfe an. Zusammen bauen sie das Dach wieder auf."
+      - type: vue-component
+        id: vergleich
+        component: Treppenvergleich
+        props:
+          vergleiche: { data: buchfilm-vergleich }
+          texte: { data: meldungen-vergleich }
+        examples:
+          accepted:
+            [
+              {
+                answer: { "b1": "f1:gleich", "b2": "f2:gleich", "b3": "f3:gleich", "b4": "f4:veraendert", "b5": "weg" },
+                seed: 1,
+              },
+            ]
+          rejected:
+            [
+              {
+                answer: { "b1": "weg", "b2": "f2:gleich", "b3": "f3:gleich", "b4": "f4:veraendert", "b5": "weg" },
+                seed: 1,
+              },
+            ]
+      - type: single-choice
+        id: reiher
+        text: Im Film fliegt ein Reiher über den See, bevor Jonna ins Boot steigt. Im Buch steht davon nichts. Was ist das?
+        options:
+          - text: verändert, denn der See sieht dadurch anders aus als im Buch
+            correct: false
+            info: "Verändert heißt: Ein Ereignis aus dem Buch ist anders. Den Reiher gibt es dort gar nicht."
+          - text: gezeigt statt erzählt, denn der Reiher steht für Jonnas Gefühl
+            correct: false
+            info: Dafür müsste das Buch dieses Gefühl an der Stelle erzählen.
+          - text: hinzugefügt, denn im Buch gibt es dazu keinen Schritt
+            correct: true
+            info: Zu dieser Szene gibt es im Buch keinen Partner.
+        explanation: Erst suchst du den Partner im Buch. Gibt es keinen, ist die Szene hinzugefügt.
+  - type: section
+    id: selbst
+    title: Deine Änderung
+    blocks:
+      - type: open-task
+        id: eine-aenderung
+        task:
+          "Wähle aus einem Buch, das du kennst, eine Szene. Beschreibe, wie ein Film sie verändern könnte, und sag, was
+          dadurch anders wirkt."
+        points:
+          - text: Ich habe die Szene des Buchs und die Filmfassung beschrieben.
+            source: /buchfilm/zwei-treppen/#uebung
+          - text: Ich nenne die Art des Unterschieds (gleich, verändert, weggelassen, hinzugefügt).
+            source: /buchfilm/zwei-treppen/#regel
+          - text: Ich begründe, was dadurch anders wirkt.
+            source: /buchfilm/aenderungen-bewerten/#regel
+        solution: |
+          Im Buch liest die Figur den Brief in der Nacht. Im Film liest sie ihn am Morgen auf dem Schulweg (verändert).
+          Das kann die Spannung nehmen, weil niemand schläft und nichts heimlich geschieht.

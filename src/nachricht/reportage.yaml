@@ -1,0 +1,208 @@
+title: Reportage
+description: "Eine Reportage an ihren Merkmalen erkennen und drei Texte zum selben Ereignis auf den Regler legen."
+competencies: [reportage]
+scope: |
+  Eine Reportage berichtet über ein wirkliches Ereignis so, dass man es miterlebt: Sie beginnt oft mit einer Szene,
+  schildert Eindrücke vor Ort, lässt Beteiligte wörtlich sprechen, steht oft im Präsens und wechselt zwischen nahen
+  Szenen und Hintergrundwissen. Sie informiert, urteilt aber nicht wie ein Kommentar und erfindet nichts.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Ereignis, zwei Texte
+    blocks:
+      - type: text
+        text: "Die Klasse 8b hat im Schulgarten Kartoffeln geerntet. Der Pausenfunk hat zwei Texte dazu."
+      - type: example
+        title: Text A
+        blocks:
+          - type: text
+            text:
+              "Die Klasse 8b hat am Freitag im Schulgarten 40 Kilogramm Kartoffeln geerntet. Sie hatte die Knollen im April
+              gesetzt."
+      - type: example
+        title: Text B
+        blocks:
+          - type: text
+            text: |
+              Es ist kurz nach acht, und Ben kniet schon mit erdigen Händen im Beet. Die Erde riecht feucht, irgendwo
+              klappert ein Eimer. „So eine Riesenknolle habe ich noch nie gesehen!“, ruft Aylin. Die Sonne steigt, die
+              Körbe füllen sich. Seit drei Jahren pflegt die Klasse das Beet, das früher ein Parkplatz war.
+      - type: single-choice
+        id: unterschied
+        text: Beide Texte berichten vom selben Ereignis. Was macht Text B vor allem anders?
+        options:
+          - text: Er urteilt, ob die Ernte gut oder schlecht ist.
+            correct: false
+            info: "Niemand in Text B sagt, was gut oder schlecht wäre. Such, was du sehen, riechen und hören kannst."
+          - text: Er lässt dich miterleben, was vor Ort passiert.
+            correct: true
+            info: "Szene, Geruch, Geräusch und wörtliche Rede holen dich ins Beet."
+          - text: Er erfindet Einzelheiten, damit es spannend wird.
+            correct: false
+            info: "Eine Reportage darf nichts erfinden. Was darin steht, war so."
+        explanation: "Text B ist eine Reportage: Sie informiert und lässt miterleben."
+  - type: section
+    id: regel
+    title: Die Reportage
+    blocks:
+      - type: definition
+        term: Reportage
+        explanation:
+          "Ein Zeitungstext, der ein wirkliches Ereignis miterlebbar macht: Szene, Eindrücke vor Ort, Stimmen der
+          Beteiligten, oft Präsens, Wechsel zwischen Szenen aus der Nähe und Hintergrundwissen."
+      - type: single-choice
+        id: lebendig-gleich-meinung
+        text:
+          "„Die Sonne steigt, die Körbe füllen sich.“ Lena sagt: „So lebendig geschrieben, das ist ein Kommentar.“ Was
+          stimmt?"
+        options:
+          - text: Nein, der Satz beschreibt, was zu sehen ist, und urteilt nicht.
+            correct: true
+            info: Der Satz zeigt ein Bild, aber keine Meinung darüber.
+          - text: Ja, denn wer so lebendig schreibt, findet die Ernte offenbar schön.
+            correct: false
+            info: Ob jemand die Ernte schön findet, steht nicht im Satz.
+          - text: Ja, denn der Satz steht im Präsens, und so schreibt man Kommentare.
+            correct: false
+            info: Präsens ist in Reportagen häufig. Es sagt nichts über eine Meinung.
+        explanation: "Die Reportage ist anschaulich, aber kein Kommentar: Sie urteilt nicht."
+  - type: section
+    id: steckbrief
+    title: Merkmale finden
+    blocks:
+      - type: vue-component
+        id: steckbrief-r
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: reportage
+          anzahl: 5
+          texte:
+            aufgabe: "Sortiere die Karten in den Steckbrief ({a}). Tippe eine Karte und dann ein Feld an."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
+            weitere: "Insgesamt liegen {n} Karten noch falsch."
+        examples:
+          accepted:
+            - answer:
+                r2-szene: anfang
+                r2-wechsel: wechsel
+                r-sinne: eindruecke
+                r2-zitat: stimmen
+                r2-zeit: zeit
+              seed: 1
+          rejected:
+            - answer:
+                r2-szene: eindruecke
+                r2-wechsel: wechsel
+                r-sinne: eindruecke
+                r2-zitat: stimmen
+                r2-zeit: zeit
+              seed: 1
+      - type: vue-component
+        id: steckbrief-nr
+        component: Steckbrief
+        props:
+          modus: merkmal-gattung
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: "nachricht,reportage"
+          anzahl: 6
+          texte:
+            aufgabe:
+              "Sortiere die Karten in die zwei Steckbriefe ({a} und {b}). Ein Steckbrief sammelt die Merkmale einer
+              Textsorte. Tippe eine Karte und dann ein Feld an."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
+            weitere: "Insgesamt liegen {n} Karten noch falsch."
+        examples:
+          accepted:
+            - answer:
+                woertlich: reportage
+                sachlich: nachricht
+                szene: reportage
+                zeitung: beide
+                ordnung: nachricht
+                sinne: reportage
+              seed: 1
+          rejected:
+            - answer:
+                woertlich: nachricht
+                sachlich: nachricht
+                szene: reportage
+                zeitung: beide
+                ordnung: nachricht
+                sinne: reportage
+              seed: 1
+  - type: section
+    id: regler
+    title: Vier Texte, ein Regler
+    blocks:
+      - type: text
+        text:
+          "Vier Texte zum selben Ereignis. Frag bei jedem: Berichtet er nur, lässt er miterleben oder sagt er eine Meinung?
+          Manche tun zwei Dinge auf einmal."
+      - type: vue-component
+        id: regler-drei
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: informieren-werten-texte
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-fassungen-texte }
+          texte: { data: meldungen }
+          anzahl: 4
+        examples:
+          accepted:
+            - answer:
+                werte:
+                  - 4
+                  - 1
+                  - 3
+                  - 5
+              seed: 1
+          rejected:
+            - answer:
+                werte:
+                  - 2
+                  - 5
+                  - 3
+                  - 1
+              seed: 1
+  - type: section
+    id: selbst
+    title: Dein Reportage-Anfang
+    blocks:
+      - type: open-task
+        id: reportage-anfang
+        task: |
+          Die Klasse hat beim Sportfest eine Staffel gewonnen. Schreib den Anfang einer Reportage (drei bis vier Sätze):
+          eine Szene, ein Sinneseindruck, ein Satz in wörtlicher Rede. Werte nicht.
+        points:
+          - text: Ich beginne mit einer Szene, die man sich vorstellen kann.
+            source: /nachricht/reportage/#regel
+          - text: Ich nenne mindestens eine Sache, die man hört, riecht oder spürt.
+            source: /nachricht/reportage/#regel
+          - text: Eine beteiligte Person spricht in wörtlicher Rede.
+            source: /nachricht/reportage/#regel
+          - text: Ich urteile nicht, ich schildere nur.
+            source: /nachricht/reportage/#regel
+        solution: |
+          „Der Staffelstab ist noch warm, als Emre ihn Lina in die Hand drückt. Auf der Bahn knirscht der Sand, am Rand
+          schreit jemand: ‚Lauf, Lina, lauf!‘ Sie beißt die Zähne zusammen und rennt. Die Uhr zeigt 1:58.“

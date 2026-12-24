@@ -1,0 +1,90 @@
+# Buch und Film im Vergleich. Alles erfunden. art: gleich (dasselbe Ereignis, auch wenn gezeigt statt erzählt) oder veraendert.
+- id: kompass
+  titel: Der Kompass
+  buch:
+    - {
+        id: b1,
+        text: "Jonna findet auf dem Dachboden den Kompass ihres Opas.",
+        film: f1,
+        art: gleich,
+        grund: "Beide Male findet sie den Kompass auf dem Dachboden.",
+      }
+    - {
+        id: b2,
+        text: "Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und hat Angst, dass er lacht.",
+        film: f2,
+        art: gleich,
+        grund: "Der Film zeigt ihr Zögern mit Gesicht und Stille. Gezeigt statt erzählt ist kein neues Ereignis.",
+      }
+    - {
+        id: b3,
+        text: "Die Nachbarin erzählt ihr, dass der Opa damit am See vermisste Sachen suchte.",
+        film: weg,
+        grund: "Im Film kommt keine Nachbarin vor.",
+      }
+    - {
+        id: b4,
+        text: "Jonna rudert allein auf den ruhigen See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose.",
+        film: f3,
+        art: veraendert,
+        grund: "Im Film tobt ein Gewitter. Der See ist nicht mehr ruhig.",
+      }
+    - {
+        id: b5,
+        text: "Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose.",
+        film: f4,
+        art: veraendert,
+        grund: "Im Film liest sie die Briefe allein am Steg. Der Bruder fehlt.",
+      }
+  film:
+    - { id: f1, text: "Auf dem Dachboden hebt Jonna einen Kompass aus einer Kiste." }
+    - {
+        id: f2,
+        text: "Jonna sitzt abends allein, öffnet den Mund, als wolle sie ihren Bruder rufen, und schließt ihn wieder. Stille, Großaufnahme.",
+      }
+    - { id: f3, text: "Jonna rudert bei Gewitter, das Boot schaukelt, sie zieht eine Blechdose aus dem Wasser." }
+    - { id: f4, text: "Jonna liest die Briefe allein am Steg." }
+    - { id: f5, text: "Ein Reiher fliegt über den See, bevor Jonna ins Boot steigt." }
+- id: baumhaus
+  titel: Das Baumhaus
+  buch:
+    - {
+        id: b1,
+        text: "Emil und seine Freundin Lia bauen ein Baumhaus.",
+        film: f1,
+        art: gleich,
+        grund: "Beide Male bauen die zwei zusammen.",
+      }
+    - {
+        id: b2,
+        text: "Ein Sturm reißt das Dach ab.",
+        film: f2,
+        art: gleich,
+        grund: "Beide Male reißt der Wind das Dach ab.",
+      }
+    - {
+        id: b3,
+        text: "Emil ist so wütend, dass er denkt: Nie wieder!",
+        film: f3,
+        art: gleich,
+        grund: "Der Film zeigt die Wut, ohne einen Satz zu sagen: dasselbe Ereignis, nur gezeigt.",
+      }
+    - {
+        id: b4,
+        text: "Lia bringt neue Bretter und bietet ihm Hilfe an.",
+        film: f4,
+        art: veraendert,
+        grund: "Im Film bringt Lias Bruder die Bretter, nicht Lia.",
+      }
+    - {
+        id: b5,
+        text: "Sie bauen das Dach wieder auf.",
+        film: weg,
+        grund: "Der Film endet, bevor das Dach wieder steht.",
+      }
+  film:
+    - { id: f1, text: "Emil und Lia nageln zusammen Bretter in einen Baum." }
+    - { id: f2, text: "Der Wind heult, Bretter fliegen, das Dach liegt im Gras." }
+    - { id: f3, text: "Emil wirft den Hammer ins Gras und geht, ohne ein Wort." }
+    - { id: f4, text: "Lias kleiner Bruder schleppt neue Bretter an." }
+    - { id: f5, text: "Ein Hund klaut den Hammer, alle lachen." }

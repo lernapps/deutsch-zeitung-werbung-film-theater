@@ -1,0 +1,193 @@
+title: Der Dramentext
+description: "Figurenname, Figurenrede, Regieanweisung, Monolog und Dialog in einem Dramentext erkennen."
+competencies: [drama-aufbau]
+scope: |
+  Ein Drama besteht aus Figurenrede (dem gesprochenen Text) und Regieanweisungen (was man tut, sieht oder hört). Die
+  Regieanweisungen gehören zum Nebentext, also zu allem, was nicht gesprochen wird. Ein Dialog ist ein Gespräch zwischen Figuren, ein Monolog spricht eine
+  Figur allein. Dramen sind in Szenen und oft in Aufzüge (Akte) gegliedert. Der Auszug stammt aus Friedrich Schillers
+  „Wilhelm Tell“.
+blocks:
+  - type: section
+    id: einstieg
+    title: Eine Szene aus der Aula
+    blocks:
+      - type: example
+        title: Probe in der Theater-AG
+        blocks:
+          - type: text
+            text: |
+              **2. Szene.** Die Aula am Abend. Nur ein Scheinwerfer brennt.
+
+              **MIA:** *(leise)* Hast du den Schlüssel gesehen?
+
+              **JONAS:** Welchen Schlüssel?
+
+              **MIA:** *(sieht sich um)* Den zur alten Requisitenkammer.
+      - type: single-choice
+        id: wird-nicht-gesprochen
+        text: "Was davon spricht die Schauspielerin auf der Bühne nicht?"
+        options:
+          - text: "„Hast du den Schlüssel gesehen?“"
+            correct: false
+            info: "Das ist Figurenrede, sie wird gesprochen."
+          - text: "„(leise)“"
+            correct: true
+            info: "Das ist eine Regieanweisung: Sie sagt, wie gesprochen wird, und wird nicht vorgelesen."
+          - text: "„Den zur alten Requisitenkammer.“"
+            correct: false
+            info: "Auch das ist Figurenrede."
+        explanation: "Regieanweisungen lenken das Spiel, gesprochen wird nur die Figurenrede."
+  - type: section
+    id: regel
+    title: Die Bauteile
+    blocks:
+      - type: definition
+        term: Figurenrede
+        explanation: "Alles, was eine Figur auf der Bühne sagt."
+      - type: definition
+        term: Regieanweisung
+        explanation:
+          "Ein Hinweis im Text, was man tut, sieht oder hört; er wird nicht gesprochen. Er gehört zum Nebentext, also
+          zu allem, was nicht gesprochen wird."
+      - type: definition
+        term: Figurenname
+        explanation: "Er steht vor der Rede und zeigt, wer spricht. Er wird nicht mitgesprochen."
+      - type: definition
+        term: Szenenangabe
+        explanation: "Eine Regieanweisung am Anfang einer Szene: Sie sagt, wo und wann gespielt wird."
+      - type: matching
+        id: begriffe
+        text: "Welche Stelle ist was? Ordne zu."
+        pairs:
+          - { left: "Figurenname", right: "JONAS" }
+          - { left: "Figurenrede", right: "„Ich warte hier.“" }
+          - { left: "Regieanweisung", right: "(schaut auf die Uhr)" }
+          - { left: "Szenenangabe", right: "3. Szene. Ein Bahnsteig." }
+        explanation:
+          "Die Szenenangabe ist eine besondere Regieanweisung am Anfang einer Szene: Sie sagt, wo und wann gespielt
+          wird."
+      - type: vue-component
+        id: teile-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: drama
+          anzahl: 6
+          texte:
+            karte: "Wähle zu jedem Teil, was er im Dramentext ist."
+            falsch: "Falsche Zuordnungen: {n}. Schau auf „{karte}“: „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: "Wähle bei jeder Karte etwas aus."
+            grenzfall: "Diese Karte war knifflig:"
+        examples:
+          accepted:
+            - answer:
+                gr1: regie
+                fr3: figurenrede
+                fr1: figurenrede
+                gr2: figurenrede
+                ra2: regie
+                fn2: figurenname
+              seed: 1
+          rejected:
+            - answer:
+                gr1: figurenrede
+                fr3: figurenrede
+                fr1: figurenrede
+                gr2: figurenrede
+                ra2: regie
+                fn2: figurenname
+              seed: 1
+      - type: definition
+        term: Szene
+        explanation:
+          "Ein Abschnitt eines Dramas, meist mit denselben Figuren am selben Ort. Kommt jemand dazu, beginnt oft ein
+          neuer Abschnitt."
+      - type: definition
+        term: Akt
+        explanation: "Ein großer Teil eines Dramas aus mehreren Szenen. Man sagt auch Aufzug."
+      - type: definition
+        term: Monolog
+        explanation: "Eine Figur spricht allein, oft über Gedanken oder einen Plan."
+      - type: definition
+        term: Dialog
+        explanation: "Figuren sprechen miteinander."
+      - type: single-choice
+        id: welcher-monolog
+        text: Drei Ausschnitte. Welcher ist ein Monolog?
+        options:
+          - text: "MIA: Wo warst du? JONAS: Im Keller, ganz allein."
+            correct: false
+            info: "Hier antwortet jemand: Das ist ein Dialog."
+          - text: "MIA (allein, sieht auf den Schlüssel): Wenn ich aufschließe, weiß ich es. Will ich das?"
+            correct: true
+            info: Niemand antwortet, Mia spricht ihre Gedanken aus.
+          - text: (JONAS kommt herein. MIA versteckt schnell den Schlüssel.)
+            correct: false
+            info: "Hier spricht niemand: Das ist eine Regieanweisung."
+        explanation: Im Monolog spricht eine Figur allein.
+      - type: single-choice
+        id: neue-szene
+        text: Mitten im 2. Akt geht die Tür auf, und Frau Brandt kommt dazu. Was beginnt an dieser Stelle oft?
+        options:
+          - text: ein neuer Akt
+            correct: false
+            info: Ein Akt ist ein großer Teil aus mehreren Szenen.
+          - text: ein neuer Monolog
+            correct: false
+            info: Jetzt sind mehr Figuren da, nicht nur eine.
+          - text: eine neue Szene
+            correct: true
+            info: Kommt jemand dazu oder geht, beginnt oft ein neuer Abschnitt (auch Auftritt genannt).
+        explanation: Akte sind große Teile, Szenen die Abschnitte darin.
+  - type: section
+    id: tell
+    title: Ein Monolog von Schiller
+    blocks:
+      - type: text
+        text:
+          "Friedrich Schiller hat 1804 das Drama „Wilhelm Tell“ geschrieben. Tell musste auf Befehl des Landvogts Gessler
+          einen Apfel vom Kopf seines Sohnes schießen. Jetzt wartet Tell allein an einem engen Weg auf Gessler."
+      - type: quote
+        text: |
+          *Tell tritt auf mit der Armbrust.*
+
+          Durch diese hohle Gasse muss er kommen,\
+          Es führt kein andrer Weg nach Küssnacht – Hier\
+          Vollend ich's – Die Gelegenheit ist günstig.\
+          Dort der Holunderstrauch verbirgt mich ihm,\
+          Von dort herab kann ihn mein Pfeil erlangen,\
+          Des Weges Enge wehret den Verfolgern.
+        origin:
+          author: Friedrich Schiller
+          work: Wilhelm Tell, 4. Aufzug, 3. Szene
+          year: 1804
+        source: https://projekt-gutenberg.org/authors/friedrich-schiller/books/friedrich-schiller-wilhelm-tell/chapter/15
+        licence: gemeinfrei
+      - type: single-choice
+        id: monolog
+        text: Warum ist das ein Monolog?
+        options:
+          - text: Weil Tell mit dem Landvogt redet.
+            correct: false
+            info: "Gessler ist noch nicht da."
+          - text: Weil Tell allein ist und seine Gedanken ausspricht.
+            correct: true
+            info: "Niemand antwortet. So erfahren die Zuschauer, was er plant."
+          - text: Weil eine Erzählstimme berichtet, was Tell denkt.
+            correct: false
+            info: "In einem Drama erzählt keine Stimme. Tell spricht selbst."
+        explanation: "Im Monolog spricht eine Figur allein. So zeigt das Drama Gedanken."
+      - type: single-choice
+        id: tritt-auf
+        text: "Was ist „Tell tritt auf mit der Armbrust“?"
+        options:
+          - text: eine Regieanweisung
+            correct: true
+            info: "Sie sagt, was man auf der Bühne sieht."
+          - text: Figurenrede von Tell
+            correct: false
+            info: "Tell sagt diesen Satz nicht."
+          - text: die Überschrift des Dramas
+            correct: false
+            info: "Die Überschrift heißt „Wilhelm Tell“."
+        explanation: "Regieanweisungen stehen oft in einer anderen Schrift."

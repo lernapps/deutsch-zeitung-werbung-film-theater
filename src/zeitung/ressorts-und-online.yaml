@@ -1,0 +1,135 @@
+title: Ressorts und Online
+description: "Schlagzeilen in Ressorts sortieren und die Online-Zeitung mit der gedruckten vergleichen."
+competencies: [zeitung-aufbau]
+scope: |
+  Zeitungen ordnen ihre Texte in Ressorts (Abteilungen) wie Politik, Wirtschaft, Sport, Kultur und Lokales. Eine
+  Meldung kann zu zwei Ressorts passen. Online-Zeitungen werden laufend aktualisiert, haben Menüs statt Seiten, Links
+  zu anderen Texten und oft Kommentarfelder. Gedruckte Zeitungen erscheinen an festen Tagen und ändern sich nach dem
+  Druck nicht.
+blocks:
+  - type: section
+    id: ressorts
+    title: In welches Ressort?
+    blocks:
+      - type: text
+        text:
+          "Eine Zeitung hat **Ressorts**, Abteilungen mit eigenen Seiten. Zu welchem Ressort eine Meldung passt, findest du
+          mit einer Frage. Manche Meldungen passen zu zwei Ressorts."
+      - type: definition
+        term: Ressort
+        explanation: "Eine Abteilung der Zeitung für ein Themengebiet."
+      - type: table
+        caption: Ressort und Frage
+        header:
+          - Ressort
+          - Frage
+        rows:
+          - - Politik
+            - Entscheiden Parlament, Regierung oder Stadtrat etwas?
+          - - Wirtschaft
+            - Geht es um Geld, Preise, Firmen oder Arbeit?
+          - - Sport
+            - Geht es um Spiel oder Wettkampf?
+          - - Kultur
+            - Geht es um Bühne, Musik, Bücher oder Kunst?
+          - - Lokales
+            - Betrifft es vor allem unseren Ort?
+          - - Panorama
+            - Ist es Buntes aus aller Welt zum Staunen?
+      - type: vue-component
+        id: schlagzeilen
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: ressorts
+          frei: ja
+          anzahl: 6
+          texte:
+            karte: "Wähle zu jeder Schlagzeile ein Ressort."
+            falsch: "Falsche Zuordnungen: {n}. Schau auf „{karte}“: „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: "Wähle bei jeder Schlagzeile ein Ressort."
+            grenzfall: "Bei diesen passt mehr als ein Ressort oder es ist knifflig:"
+        examples:
+          accepted:
+            - answer:
+                ku2: kultur
+                ku1: kultur
+                g1: lokales
+                g3: kultur
+                wi2: wirtschaft
+                pn2: panorama
+              seed: 1
+          rejected:
+            - answer:
+                ku2: wirtschaft
+                ku1: kultur
+                g1: lokales
+                g3: kultur
+                wi2: wirtschaft
+                pn2: panorama
+              seed: 1
+  - type: section
+    id: online
+    title: Gedruckt und online
+    blocks:
+      - type: table
+        caption: Wie unterscheiden sich gedruckte und Online-Zeitung?
+        header: [Vergleich, gedruckt, online]
+        rows:
+          - [Erscheinen, an festen Tagen, "jederzeit, oft mehrmals am Tag"]
+          - [Ändern, nach dem Druck nicht mehr, Texte werden aktualisiert]
+          - [Ordnung, Seiten und Ressorts, "Menü, Startseite und Suche"]
+          - [Zusätze, Fotos, "Links, Videos, Kommentare"]
+      - type: single-choice
+        id: fehler-online
+        text: "In einem Online-Artikel steht plötzlich eine neue Zahl. Unten: „aktualisiert um 14 Uhr“. Was bedeutet das?"
+        options:
+          - text: "Die gedruckte Ausgabe ist heute ein zweites Mal erschienen."
+            correct: false
+            info: "Gedrucktes ändert sich nicht mehr, und davon steht da nichts."
+          - text: "Jemand hat den Text heimlich und ohne Hinweis geändert."
+            correct: false
+            info: "Der Hinweis „aktualisiert“ macht die Änderung gerade sichtbar."
+          - text: "Die Redaktion hat den Text geändert und zeigt das offen an."
+            correct: true
+            info: "Online kann man ändern. Der Hinweis macht es sichtbar."
+        explanation: "Online-Texte können nachträglich geändert werden. Seriöse Redaktionen weisen darauf hin."
+      - type: single-choice
+        id: breaking
+        text:
+          "Um 10 Uhr meldet die Online-Zeitung „drei Verletzte“. Am nächsten Morgen steht in der gedruckten Zeitung „ein
+          Verletzter“. Was erklärt das am besten?"
+        options:
+          - text: Die Online-Zeitung berichtete über den Vortag, die gedruckte über heute.
+            correct: false
+            info: Beide berichten hier vom selben Ereignis.
+          - text: Später war mehr bekannt, und gedruckt wurde der neuere Stand.
+            correct: true
+            info: Online erscheint sofort, auch wenn noch nicht alles geklärt ist. Die gedruckte Zeitung kam später.
+          - text: Die gedruckte Zeitung hat den frühen Online-Text übernommen.
+            correct: false
+            info: Dann stünden dort auch drei Verletzte.
+        explanation: "Online ist schneller, gedruckt ist später und abgeschlossen."
+  - type: section
+    id: selbst
+    title: Deine Titelseite
+    blocks:
+      - type: open-task
+        id: titelseite-planen
+        task: |
+          Plane die Titelseite für den Pausenfunk. Drei Meldungen liegen vor: die neue Schulbibliothek öffnet, die 8b
+          hat ein Fußballturnier gewonnen, ein Kaugummi klebt unter einem Tisch. Wähle den Aufmacher, schreib Schlagzeile,
+          Dachzeile und Vorspann dazu und nenne zwei Ressorts für die anderen Seiten.
+        points:
+          - text: Mein Aufmacher ist neu und betrifft viele, und ich kann sagen, warum.
+            source: /zeitung/titelseite/#regel
+          - text: Die Schlagzeile ist kurz, die Dachzeile ordnet sie ein.
+            source: /zeitung/titelseite/#regel
+          - text: Der Vorspann sagt in zwei Sätzen das Wichtigste (wer, was, wann, wo).
+            source: /zeitung/titelseite/#regel
+          - text: Ich habe zwei passende Ressorts genannt.
+            source: /zeitung/ressorts-und-online/#ressorts
+        solution: |
+          Aufmacher ist die Bibliothek, denn alle können sie nutzen. Dachzeile: „Neue Schulbibliothek“. Schlagzeile:
+          „Lesen erlaubt“. Vorspann: „Seit Montag ist die neue Bibliothek im Erdgeschoss geöffnet. Alle Klassen dürfen
+          dort in der großen Pause lesen.“ Ressorts: Sport (Turnier), Lokales.

@@ -1,0 +1,126 @@
+title: Schnitt und Montage
+description: "Wie Bilder verbunden werden: Schnitt, Überblendung, Parallelmontage, Zeitraffung."
+competencies: [schnitt-montage-ton]
+scope: |
+  Ein Schnitt setzt ein Bild direkt an das nächste. Eine Überblendung lässt ein Bild weich in das nächste übergehen.
+  Eine Parallelmontage zeigt im Wechsel zwei Handlungen, die zur gleichen Zeit geschehen oder zusammengehören. Eine
+  Zeitraffung zeigt einen langen Zeitraum in wenigen Bildern. Wirkungen sind möglich, keine Regeln.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwischen zwei Bildern
+    blocks:
+      - type: text
+        text:
+          "Ein Film besteht aus vielen Einstellungen. Der **Schnitt** entscheidet, was du direkt nach was siehst. Das
+          Verbinden der Bilder zu einer Folge heißt **Montage**."
+      - type: definition
+        term: Schnitt
+        explanation: "Das Ende einer Einstellung und der direkte Beginn der nächsten, ohne Übergang."
+      - type: definition
+        term: Überblendung
+        explanation: "Ein Bild geht weich in das nächste über; kurz sieht man beide."
+      - type: single-choice
+        id: ueberblendung-schnitt
+        text: "Zwei Bilder liegen kurz übereinander, dann ist nur noch das zweite da. Was ist das?"
+        options:
+          - text: ein Schnitt
+            correct: false
+            info: "Beim Schnitt wechselt das Bild auf einmal."
+          - text: eine Parallelmontage
+            correct: false
+            info: "Parallelmontage zeigt zwei Handlungen abwechselnd, nicht übereinander."
+          - text: eine Überblendung
+            correct: true
+            info: "Die Bilder gehen ineinander über."
+        explanation: "Bei der Überblendung sind für einen Moment zwei Bilder sichtbar."
+      - type: definition
+        term: Schuss und Gegenschuss
+        explanation: Im Gespräch zeigt die Kamera abwechselnd die eine und die andere Person.
+      - type: definition
+        term: Parallelmontage
+        explanation: "Zwei Handlungen werden im Wechsel gezeigt, oft um Spannung zu erzeugen."
+      - type: definition
+        term: Zeitraffung
+        explanation: "Ein langer Zeitraum wird in wenigen Bildern gezeigt."
+      - type: single-choice
+        id: parallel
+        text: "Man sieht abwechselnd einen Jungen, der rennt, und eine Tür, die sich langsam schließt. Welches Mittel ist das?"
+        options:
+          - text: "Parallelmontage: Er rennt, damit er es noch durch die Tür schafft."
+            correct: true
+            info: Zwei Handlungen wechseln ab und gehören zusammen.
+          - text: "Schuss und Gegenschuss: Der Junge und die Tür reden miteinander."
+            correct: false
+            info: Schuss und Gegenschuss zeigt ein Gespräch zwischen Personen.
+          - text: "Zeitraffung: Aus einem langen Tag sind zwei kurze Bilder geworden."
+            correct: false
+            info: Hier vergeht kaum Zeit, es passiert beides zugleich.
+        explanation: "Bei der Parallelmontage wechseln zwei Handlungen ab, oft mit Spannung."
+  - type: section
+    id: zuordnen
+    title: Mittel erkennen
+    blocks:
+      - type: vue-component
+        id: mittel
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: montage
+          frei: ja
+          anzahl: 6
+          texte:
+            karte: "Wähle zu jeder Karte."
+            falsch: "Falsche Zuordnungen: {n}. Schau auf „{karte}“: „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: "Wähle bei jeder Karte etwas aus."
+            grenzfall: "Diese Karte war knifflig:"
+        examples:
+          accepted:
+            - answer:
+                ub2: ueberblendung
+                ub1: ueberblendung
+                sg2: gegenschuss
+                sg1: gegenschuss
+                sn2: schnitt
+                pa2: parallelmontage
+              seed: 1
+          rejected:
+            - answer:
+                ub2: gegenschuss
+                ub1: ueberblendung
+                sg2: gegenschuss
+                sg1: gegenschuss
+                sn2: schnitt
+                pa2: parallelmontage
+              seed: 1
+  - type: section
+    id: folge
+    title: Eine Bildfolge
+    blocks:
+      - type: ordering
+        id: schreck
+        text:
+          "Eine Figur findet im Flur einen Brief und erschrickt. Ordne die Einstellungen so, dass man erst sieht, wo sie
+          ist, und am Ende das Gefühl."
+        items:
+          - "Totale: leerer Flur, sie kommt."
+          - "Halbnah: Sie hebt einen Brief auf."
+          - "Detail: erste Wörter im Brief."
+          - "Groß: Ihre Augen werden weit."
+        explanation: "Erst der Ort, dann die Handlung, dann die wichtige Sache, dann die Reaktion. So führt die Montage den Blick."
+      - type: single-choice
+        id: was-ginge-verloren
+        text:
+          Der Film zeigt abwechselnd Aylin, die zur Bühne rennt, und den Vorhang, der aufgeht. Was ginge verloren, wenn man
+          erst das ganze Rennen und dann den Vorhang zeigte?
+        options:
+          - text: Die Spannung, ob sie es noch rechtzeitig schafft.
+            correct: true
+            info: Erst der Wechsel lässt beides gleichzeitig wirken.
+          - text: Die Antwort auf die Frage, wohin sie überhaupt rennt.
+            correct: false
+            info: Den Vorhang sieht man auch dann, nur später.
+          - text: Die Farbe und die Schärfe der einzelnen Bilder.
+            correct: false
+            info: Die Bilder selbst bleiben gleich, nur die Folge ändert sich.
+        explanation: Die Montage entscheidet, was man gleichzeitig mitdenkt.

@@ -1,0 +1,121 @@
+title: Ton im Film
+description: "Ton im Bild und aus dem Off, Musik und Stille, mit einem Storyboard."
+competencies: [schnitt-montage-ton]
+scope: |
+  Im Film hört man Sprache, Geräusche und Musik. Ton im Bild hat eine sichtbare Quelle; Ton aus dem Off kommt von
+  außerhalb des Bildes. Musik kann eine Stimmung nahelegen. Stille kann Spannung erzeugen. Ein Storyboard zeigt mit
+  gezeichneten Feldern, welche Einstellungen folgen.
+blocks:
+  - type: section
+    id: quellen
+    title: Woher kommt der Ton?
+    blocks:
+      - type: text
+        text: "Im Drehbuch eurer Medienwoche steht nicht nur, was man sieht, sondern auch, was man hört."
+      - type: definition
+        term: Ton im Bild
+        explanation: "Die Quelle des Tons ist zu sehen, zum Beispiel ein klingelndes Handy auf dem Tisch."
+      - type: definition
+        term: Off
+        explanation: "Außerhalb des Bildes: Man hört etwas, dessen Quelle man nicht sieht."
+      - type: vue-component
+        id: tonquelle
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: ton
+          frei: ja
+          anzahl: 5
+          texte:
+            karte: "Wähle zu jeder Karte."
+            falsch: "Falsche Zuordnungen: {n}. Schau auf „{karte}“: „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: "Wähle bei jeder Karte etwas aus."
+            grenzfall: "Diese Karte war knifflig:"
+        examples:
+          accepted:
+            - answer:
+                off2: off
+                g2: bild
+                on2: bild
+                on3: bild
+                off3: off
+              seed: 1
+          rejected:
+            - answer:
+                off2: bild
+                g2: bild
+                on2: bild
+                on3: bild
+                off3: off
+              seed: 1
+  - type: section
+    id: stille
+    title: Stille
+    blocks:
+      - type: single-choice
+        id: stille-wirkung
+        text:
+          "Gerade lief laute Musik. Plötzlich ist es still, und die Figur öffnet langsam eine Tür. Was kann die Stille
+          bewirken?"
+        options:
+          - text: Sie kann fröhlich wirken, weil man die laute Musik los ist.
+            correct: false
+            info: Ein langsames Öffnen in plötzlicher Stille wirkt selten heiter.
+          - text: Sie kann zeigen, dass die Figur sich an ein Fest erinnert.
+            correct: false
+            info: Für eine Erinnerung an ein Fest gibt die Stille keinen Hinweis.
+          - text: Sie kann Spannung erzeugen, weil man auf ein Geräusch wartet.
+            correct: true
+            info: Die Stille lenkt die Aufmerksamkeit auf das, was gleich kommt.
+        explanation: "Auch Stille gehört zum Ton und kann Spannung machen."
+  - type: section
+    id: musik
+    title: Dasselbe Bild, andere Musik
+    blocks:
+      - type: text
+        text: "Eine Figur geht allein über den leeren Hof. Einmal hörst du leise, langsame Musik, einmal fröhliche, schnelle."
+      - type: single-choice
+        id: zweimal-musik
+        text: "Zuerst läuft leise, langsame Musik. Welche Deutung legt das am ehesten nahe?"
+        options:
+          - text: Die Figur kann voller Vorfreude wirken.
+            correct: false
+            info: Vorfreude legt eher lebhafte, schnelle Musik nahe.
+          - text: Die Figur kann einsam oder traurig wirken.
+            correct: true
+            info: Leise und langsam kann Ruhe oder Traurigkeit nahelegen.
+          - text: Die Figur kann gehetzt wirken.
+            correct: false
+            info: Gehetzt wirkt eher schnelle, treibende Musik.
+        explanation: "Ton und Bild zusammen legen eine Deutung nahe."
+  - type: section
+    id: storyboard
+    title: Ein Storyboard
+    blocks:
+      - type: definition
+        term: Storyboard
+        explanation: Eine Folge gezeichneter Felder, die zeigt, was die Kamera nacheinander aufnehmen soll.
+      - type: figure
+        image: images/storyboard.svg
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+        alt:
+          "Storyboard mit vier Feldern: 1 Halbtotale, eine Figur vor einer Tür. 2 Groß, ein erschrockenes Gesicht. 3 Detail,
+          ein Briefumschlag. 4 Totale, die kleine Figur vor einem Haus."
+        caption: "Vier Einstellungen eines kurzen Films."
+      - type: open-task
+        id: eigenes-storyboard
+        task: |
+          Plane ein Storyboard mit vier Feldern zu: „Jemand kommt zu spät zum Auftritt.“ Zeichne oder beschreibe jedes
+          Feld, nenne die Einstellungsgröße, sag, was man hört (im Bild oder aus dem Off), und wie die Felder verbunden
+          sind (Schnitt oder Überblendung).
+        points:
+          - text: Jedes Feld hat eine Einstellungsgröße.
+            source: /kamera/einstellungsgroessen/#regel
+          - text: Zu jedem Feld steht ein Ton mit „im Bild“ oder „aus dem Off“.
+            source: /schnitt/ton/#quellen
+          - text: Ich habe mindestens eine Verbindung begründet.
+            source: /schnitt/schnitt-und-montage/#einstieg
+        solution: |
+          1. Totale, Straße, Schritte (im Bild). Schnitt. 2. Halbnah, sie rennt, Musik aus dem Off. Überblendung. 3.
+          Detail, die Uhr: Ticken (im Bild). Schnitt. 4. Groß, erleichtertes Gesicht, Applaus aus dem Off.

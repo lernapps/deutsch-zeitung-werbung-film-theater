@@ -1,0 +1,167 @@
+# Bauplan-Format (auch für andere Polpaare, siehe Regler.ts): satz mit Stellen {…}; je Signal stelle, ohne, mit, name, gewicht.
+# Stufe = 1 + Summe der Gewichte der eingesetzten Signale, höchstens 5. fakt: die Frage, die der Satz ohne Meinung beantwortet.
+# Alles ist erfunden. Höchstens eine von sieben Aussagen ist absurd.
+[
+  {
+    "botschaft": "radweg",
+    "satz": "Der Stadtrat hat am Dienstag{adverb} {adjektiv} Radweg an der Gartenstraße{detail} beschlossen.{falle}{zusatz}",
+    "fakt": "Wer hat was wann beschlossen?",
+    "signale":
+      [
+        { "stelle": "adverb", "mit": " endlich", "name": "„endlich“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "einen", "mit": "einen tollen", "name": "„tollen“", "gewicht": 1 },
+        {
+          "stelle": "zusatz",
+          "mit": " Das ist die beste Idee des Jahres!",
+          "name": "der Superlativ „beste“",
+          "gewicht": 2,
+        },
+        {
+          "stelle": "detail",
+          "mit": " nach zwei Stunden Beratung mit 12 zu 5 Stimmen",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
+        {
+          "stelle": "falle",
+          "mit": " Die Bürgermeisterin nannte ihn „überfällig“.",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
+      ],
+  },
+  {
+    "botschaft": "brunnen",
+    "satz": "Die Schule hat im Mai{adverb} {adjektiv} Trinkbrunnen auf dem Hof{detail} aufgestellt.{falle}{zusatz}",
+    "fakt": "Wer hat was wann aufgestellt?",
+    "signale":
+      [
+        { "stelle": "adverb", "mit": " zum Glück", "name": "„zum Glück“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "einen", "mit": "einen großartigen", "name": "„großartigen“", "gewicht": 1 },
+        {
+          "stelle": "zusatz",
+          "mit": " Probiert ihn unbedingt selbst aus!",
+          "name": "die Aufforderung „Probiert … aus“",
+          "gewicht": 2,
+        },
+        { "stelle": "detail", "mit": " mit Geld vom Förderverein", "name": "Einzelheit", "gewicht": 0 },
+        { "stelle": "falle", "mit": " Er ist der erste Brunnen auf dem Schulhof.", "name": "Einzelheit", "gewicht": 0 },
+      ],
+  },
+  {
+    "botschaft": "bus",
+    "satz": "Die Verkehrsbetriebe streichen ab März{adverb} {adjektiv} Buslinie zum Waldbad{detail}.{falle}{zusatz}",
+    "fakt": "Wer streicht was ab wann?",
+    "signale":
+      [
+        { "stelle": "adverb", "mit": " leider", "name": "„leider“", "gewicht": 1 },
+        {
+          "stelle": "adjektiv",
+          "ohne": "eine",
+          "mit": "eine dringend nötige",
+          "name": "„dringend nötige“",
+          "gewicht": 1,
+        },
+        {
+          "stelle": "zusatz",
+          "mit": " Schlimmer könnte es kaum kommen.",
+          "name": "die Übertreibung „Schlimmer könnte es kaum kommen“",
+          "gewicht": 2,
+        },
+        {
+          "stelle": "detail",
+          "mit": ", weil pro Fahrt im Schnitt vier Menschen mitfahren",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
+        { "stelle": "falle", "mit": " Ein Anwohner sagte, das sei „ein Jammer“.", "name": "Einzelheit", "gewicht": 0 },
+      ],
+  },
+  {
+    "botschaft": "buecherei",
+    "satz": "Die Bücherei am Markt bekommt ab April{adverb} {adjektiv} Leseraum{detail}.{falle}{zusatz}",
+    "fakt": "Wer bekommt was ab wann?",
+    "signale":
+      [
+        { "stelle": "adverb", "mit": " endlich", "name": "„endlich“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "einen", "mit": "einen traumhaften", "name": "„traumhaften“", "gewicht": 1 },
+        { "stelle": "zusatz", "mit": " Geht alle hin!", "name": "die Aufforderung „Geht alle hin“", "gewicht": 2 },
+        {
+          "stelle": "detail",
+          "mit": " mit zwölf Plätzen, zwei Sofas und einem Tisch",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
+        { "stelle": "falle", "mit": " Er wird der größte Raum im Haus.", "name": "Einzelheit", "gewicht": 0 },
+      ],
+  },
+  {
+    "botschaft": "fest",
+    "satz": "Der Sportverein hat am Samstag{adverb} {adjektiv} Fest mit 300 Gästen{detail} gefeiert.{falle}{zusatz}",
+    "fakt": "Wer hat was wann mit wie vielen Gästen gefeiert?",
+    "signale":
+      [
+        { "stelle": "adverb", "mit": " zum Glück", "name": "„zum Glück“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "ein", "mit": "ein wunderbares", "name": "„wunderbares“", "gewicht": 1 },
+        {
+          "stelle": "zusatz",
+          "mit": " So schön war es noch nie!",
+          "name": "die Übertreibung „So schön war es noch nie“",
+          "gewicht": 2,
+        },
+        { "stelle": "detail", "mit": " auf dem Platz hinter der alten Turnhalle", "name": "Einzelheit", "gewicht": 0 },
+        {
+          "stelle": "falle",
+          "mit": " So viele Gäste waren es zuletzt vor fünf Jahren.",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
+      ],
+  },
+  {
+    "botschaft": "spielplatz",
+    "satz": "Die Gemeinde hat im Herbst{adverb} {adjektiv} Klettergerüst am Spielplatz{detail} abgebaut.{falle}{zusatz}",
+    "fakt": "Wer hat was wann abgebaut?",
+    "signale":
+      [
+        { "stelle": "adverb", "mit": " leider", "name": "„leider“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "ein", "mit": "ein großartiges", "name": "„großartiges“", "gewicht": 1 },
+        {
+          "stelle": "zusatz",
+          "mit": " Das darf so nicht bleiben!",
+          "name": "die Forderung „Das darf so nicht bleiben“",
+          "gewicht": 2,
+        },
+        { "stelle": "detail", "mit": " nach einer Prüfung wegen morscher Balken", "name": "Einzelheit", "gewicht": 0 },
+        { "stelle": "falle", "mit": " Eine Mutter nannte das „sehr ärgerlich“.", "name": "Einzelheit", "gewicht": 0 },
+      ],
+  },
+  {
+    "botschaft": "enten",
+    "satz": "Der Stadtrat hat gestern{detail}{adverb} {adjektiv} Plan beschlossen, nach dem Enten im Rathaus wohnen dürfen.{falle}{zusatz}",
+    "fakt": "Wer hat was wann beschlossen?",
+    "signale":
+      [
+        { "stelle": "adverb", "mit": " endlich", "name": "„endlich“", "gewicht": 1 },
+        { "stelle": "adjektiv", "ohne": "einen", "mit": "einen klugen", "name": "„klugen“", "gewicht": 1 },
+        {
+          "stelle": "zusatz",
+          "mit": " Das ist das Schönste seit hundert Jahren!",
+          "name": "der Superlativ „das Schönste“",
+          "gewicht": 2,
+        },
+        {
+          "stelle": "detail",
+          "mit": " nach zwei Stunden Debatte mit 9 zu 8 Stimmen",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
+        {
+          "stelle": "falle",
+          "mit": " Der Antrag kam von der jüngsten Stadträtin.",
+          "name": "Einzelheit",
+          "gewicht": 0,
+        },
+      ],
+  },
+]
