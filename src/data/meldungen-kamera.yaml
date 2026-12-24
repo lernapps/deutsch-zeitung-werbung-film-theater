@@ -4,7 +4,7 @@
 - id: frage-bild-perspektive
   text: "Aus welcher Perspektive ist das gezeichnet?"
 - id: frage-wahl
-  text: "Welches Bild zeigt die Einstellung „{name}“?"
+  text: "Welches Bild zeigt „{name}“?"
 - id: bild
   text: "Bild {nr}: {merkmal}"
 - id: ausschnitt

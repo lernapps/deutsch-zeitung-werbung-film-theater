@@ -16,7 +16,7 @@
   },
   {
     "id": "sachlich",
-    "text": "Er berichtet knapp, was geschehen ist, ohne etwas auszumalen.",
+    "text": "Sie berichtet knapp, was geschehen ist, ohne etwas auszumalen.",
     "zeigt":
       [{ "gattung": "nachricht", "merkmal": "urteil", "grund": "Eine Nachricht berichtet knapp und wertet nicht." }],
     "unterschied": "Knapp und ohne Ausmalen berichtet die Nachricht.",
@@ -143,29 +143,29 @@
   },
   {
     "id": "r-szene",
-    "text": "Es ist kurz nach acht, und Ben kniet schon mit erdigen Händen im Beet.",
+    "text": "Es war kurz nach acht, und Ben kniete schon mit erdigen Händen im Beet.",
     "zeigt": [{ "gattung": "reportage", "merkmal": "anfang", "grund": "Die Szene lässt dich Ben vor dir sehen." }],
   },
   {
     "id": "r-sinne",
-    "text": "Die Erde riecht feucht, irgendwo klappert ein Eimer.",
+    "text": "Die Erde roch feucht, irgendwo klapperte ein Eimer.",
     "zeigt":
       [{ "gattung": "reportage", "merkmal": "eindruecke", "grund": "„riecht“ und „klappert“ sind Sinneseindrücke." }],
   },
   {
     "id": "r-zitat",
-    "text": "Aylin ruft: ‚So eine Riesenknolle habe ich noch nie gesehen!‘",
+    "text": "‚So eine Riesenknolle habe ich noch nie gesehen!‘, rief Aylin.",
     "zeigt":
       [{ "gattung": "reportage", "merkmal": "stimmen", "grund": "Aylin ist beteiligt und kommt wörtlich zu Wort." }],
   },
   {
     "id": "r-zeit",
-    "text": "Die Sonne steigt, die Körbe füllen sich.",
+    "text": "Jetzt heben die Kinder die letzten Knollen aus der Erde.",
     "zeigt": [{ "gattung": "reportage", "merkmal": "zeit", "grund": "„steigt“ und „füllen“ stehen im Präsens." }],
   },
   {
     "id": "r-wechsel",
-    "text": "Seit drei Jahren pflegt die Klasse das Beet, das früher ein Parkplatz war.",
+    "text": "Das Beet gab es erst seit drei Jahren; früher war dort ein Parkplatz gewesen.",
     "zeigt":
       [{ "gattung": "reportage", "merkmal": "wechsel", "grund": "Nach den nahen Szenen folgt Hintergrundwissen." }],
   },
@@ -178,7 +178,7 @@
   },
   {
     "id": "d-regie",
-    "text": "In Klammern steht, was eine Figur tut, etwa „(leise)“.",
+    "text": "In Klammern steht, was eine Figur tut, etwa ‚(leise)‘.",
     "zeigt": [{ "gattung": "drama", "merkmal": "hinweise", "grund": "Das ist eine Regieanweisung." }],
     "unterschied": "Regieanweisungen gehören zum Drama.",
     "art": "merkmal",

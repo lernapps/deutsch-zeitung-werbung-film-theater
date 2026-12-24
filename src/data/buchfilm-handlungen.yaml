@@ -9,8 +9,8 @@
       }
     - {
         id: b,
-        text: "Sie überlegt, ob sie ihrem Bruder davon erzählen soll, und schweigt.",
-        grund: "Sie kann erst schweigen, wenn sie den Kompass hat.",
+        text: "Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und schweigt aus Angst.",
+        grund: "Das steht im Buch am selben Abend; erst am nächsten Tag kommt die Nachbarin.",
       }
     - {
         id: c,
@@ -19,7 +19,7 @@
       }
     - {
         id: d,
-        text: "Jonna rudert allein auf den See und findet eine Blechdose.",
+        text: "Jonna rudert allein auf den See und findet eine Blechdose mit Briefen.",
         grund: "Sie rudert erst, nachdem sie von der Suche am See gehört hat.",
       }
     - {

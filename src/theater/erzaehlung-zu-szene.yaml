@@ -26,8 +26,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir „{karte}“ noch einmal an: {grund}"
-            falschGattung: "„{karte}“ liegt nicht richtig. {unterschied}"
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
             unbeantwortet: "Lege zuerst jede Karte auf ein Feld."
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
@@ -126,3 +126,5 @@ blocks:
           **OLE:** Was ist denn?
 
           **NORA:** Rate mal.
+      - type: text
+        text: "Damit endet die Medienwoche: Ihr habt eine Zeitung geplant, Werbung zerlegt, die Kamera eingestellt, Buch und Film verglichen und eine Szene geschrieben."

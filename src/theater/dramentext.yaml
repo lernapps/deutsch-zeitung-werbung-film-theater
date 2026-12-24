@@ -3,7 +3,7 @@ description: "Figurenname, Figurenrede, Regieanweisung, Monolog und Dialog in ei
 competencies: [drama-aufbau]
 scope: |
   Ein Drama besteht aus Figurenrede (dem gesprochenen Text) und Regieanweisungen (was man tut, sieht oder hört). Die
-  Regieanweisungen nennt man auch Nebentext. Ein Dialog ist ein Gespräch zwischen Figuren, ein Monolog spricht eine
+  Regieanweisungen gehören zum Nebentext, also zu allem, was nicht gesprochen wird. Ein Dialog ist ein Gespräch zwischen Figuren, ein Monolog spricht eine
   Figur allein. Dramen sind in Szenen und oft in Aufzüge (Akte) gegliedert. Der Auszug stammt aus Friedrich Schillers
   „Wilhelm Tell“.
 blocks:
@@ -18,7 +18,7 @@ blocks:
             text: |
               **2. Szene.** Die Aula am Abend. Nur ein Scheinwerfer brennt.
 
-              **MIA** *(leise)*: Hast du den Schlüssel gesehen?
+              **MIA:** *(leise)* Hast du den Schlüssel gesehen?
 
               **JONAS:** Welchen Schlüssel?
 
@@ -46,13 +46,12 @@ blocks:
         explanation: "Alles, was eine Figur auf der Bühne sagt."
       - type: definition
         term: Regieanweisung
-        explanation: "Ein Hinweis im Text, was man tut, sieht oder hört; er wird nicht gesprochen. Man sagt auch Nebentext."
+        explanation:
+          "Ein Hinweis im Text, was man tut, sieht oder hört; er wird nicht gesprochen. Er gehört zum Nebentext, also
+          zu allem, was nicht gesprochen wird."
       - type: definition
-        term: Monolog
-        explanation: "Eine Figur spricht allein, oft über Gedanken oder einen Plan."
-      - type: definition
-        term: Dialog
-        explanation: "Figuren sprechen miteinander."
+        term: Figurenname
+        explanation: "Er steht vor der Rede und zeigt, wer spricht. Er wird nicht mitgesprochen."
       - type: vue-component
         id: teile-sortieren
         component: Sortieren
@@ -96,6 +95,31 @@ blocks:
                 seed: 1,
               },
             ]
+      - type: definition
+        term: Szene
+        explanation:
+          "Ein Abschnitt eines Dramas, meist mit denselben Figuren am selben Ort. Kommt jemand dazu, beginnt oft ein
+          neuer Abschnitt."
+      - type: definition
+        term: Akt
+        explanation: "Ein großer Teil eines Dramas aus mehreren Szenen. Man sagt auch Aufzug."
+      - type: matching
+        id: begriffe
+        text: "Welche Stelle ist was? Ordne zu."
+        pairs:
+          - { left: "Figurenname", right: "JONAS" }
+          - { left: "Figurenrede", right: "„Ich warte hier.“" }
+          - { left: "Regieanweisung", right: "(schaut auf die Uhr)" }
+          - { left: "Szenenangabe", right: "3. Szene. Ein Bahnsteig." }
+        explanation:
+          "Die Szenenangabe ist eine besondere Regieanweisung am Anfang einer Szene: Sie sagt, wo und wann gespielt
+          wird."
+      - type: definition
+        term: Monolog
+        explanation: "Eine Figur spricht allein, oft über Gedanken oder einen Plan."
+      - type: definition
+        term: Dialog
+        explanation: "Figuren sprechen miteinander."
   - type: section
     id: tell
     title: Ein Monolog von Schiller
@@ -148,14 +172,3 @@ blocks:
             correct: false
             info: "Die Überschrift heißt „Wilhelm Tell“."
         explanation: "Regieanweisungen stehen oft in einer anderen Schrift."
-      - type: matching
-        id: begriffe
-        text: "Welche Stelle ist was? Ordne zu."
-        pairs:
-          - { left: "Figurenname", right: "JONAS" }
-          - { left: "Figurenrede", right: "„Ich warte hier.“" }
-          - { left: "Regieanweisung", right: "(schaut auf die Uhr)" }
-          - { left: "Szenenangabe", right: "3. Szene. Ein Bahnsteig." }
-        explanation:
-          "Die Szenenangabe ist eine besondere Regieanweisung am Anfang einer Szene: Sie sagt, wo und wann gespielt
-          wird."

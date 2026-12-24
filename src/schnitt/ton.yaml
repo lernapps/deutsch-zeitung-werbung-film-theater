@@ -10,12 +10,14 @@ blocks:
     id: quellen
     title: Woher kommt der Ton?
     blocks:
+      - type: text
+        text: "Im Drehbuch eurer Medienwoche steht nicht nur, was man sieht, sondern auch, was man hört."
+      - type: definition
+        term: Ton im Bild
+        explanation: "Die Quelle des Tons ist zu sehen, zum Beispiel ein klingelndes Handy auf dem Tisch."
       - type: definition
         term: Off
         explanation: "Außerhalb des Bildes: Man hört etwas, dessen Quelle man nicht sieht."
-      - type: definition
-        term: Storyboard
-        explanation: "Eine Folge gezeichneter Felder, die zeigt, was die Kamera nacheinander aufnehmen soll."
       - type: vue-component
         id: tonquelle
         component: Sortieren
@@ -41,13 +43,13 @@ blocks:
           "Gerade lief laute Musik. Plötzlich ist es still, und die Figur öffnet langsam eine Tür. Was kann die Stille
           bewirken?"
         options:
-          - text: Sie zeigt, dass der Ton kaputt ist.
+          - text: "Sie nimmt jede Spannung, weil nun nichts mehr passieren kann."
             correct: false
-            info: "In einem Film ist Stille meist gewollt."
-          - text: Sie sagt, dass die Figur taub ist.
+            info: "Gerade das Warten in der Stille kann spannend sein."
+          - text: "Sie zeigt sicher, dass die Figur in Wahrheit nichts hören kann."
             correct: false
             info: "Davon sagt das Bild nichts."
-          - text: Sie kann Spannung erzeugen, weil man auf das nächste Geräusch wartet.
+          - text: "Sie kann Spannung erzeugen, weil man auf ein Geräusch wartet."
             correct: true
             info: "Die Stille lenkt die Aufmerksamkeit auf das, was gleich kommt."
         explanation: "Auch Stille gehört zum Ton und kann Spannung machen."
@@ -75,6 +77,9 @@ blocks:
     id: storyboard
     title: Ein Storyboard
     blocks:
+      - type: definition
+        term: Storyboard
+        explanation: "Eine Folge gezeichneter Felder, die zeigt, was die Kamera nacheinander aufnehmen soll."
       - type: figure
         image: images/storyboard.svg
         source: eigene Zeichnung

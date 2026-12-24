@@ -10,7 +10,7 @@
     botschaft: kartoffeln,
     stufe: 3,
     text: "Ben kniet im feuchten Beet und zieht eine faustgroße Knolle aus der Erde. ‚Schau mal!‘, ruft er.",
-    zuLinks: "Er lässt dich nur miterleben, ohne zu urteilen",
+    zuLinks: "Er lässt dich miterleben, urteilt aber nicht: Darum steht er nicht ganz bei der reinen Nachricht",
     zuRechts: "Er zeigt mit Eindrücken und Ausruf, wie es sich anfühlt",
   }
 - {
@@ -31,7 +31,7 @@
     botschaft: lesenacht,
     stufe: 3,
     text: "Zwischen den Regalen liegen Schlafsäcke, eine Taschenlampe flackert. ‚Nur noch ein Kapitel‘, flüstert Mia.",
-    zuLinks: "Er lässt dich nur miterleben, ohne zu urteilen",
+    zuLinks: "Er lässt dich miterleben, urteilt aber nicht: Darum steht er nicht ganz bei der reinen Nachricht",
     zuRechts: "Er zeigt mit Eindrücken und wörtlicher Rede, wie es sich anfühlt",
   }
 - {
@@ -52,7 +52,7 @@
     botschaft: brunnen,
     stufe: 3,
     text: "Ein dünner Wasserstrahl springt hoch, Kinder drängen sich um den Brunnen. ‚Ist das kalt!‘, lacht Jonas.",
-    zuLinks: "Er lässt dich nur miterleben, ohne zu urteilen",
+    zuLinks: "Er lässt dich miterleben, urteilt aber nicht: Darum steht er nicht ganz bei der reinen Nachricht",
     zuRechts: "Er zeigt mit Eindrücken und Ausruf, wie es sich anfühlt",
   }
 - {

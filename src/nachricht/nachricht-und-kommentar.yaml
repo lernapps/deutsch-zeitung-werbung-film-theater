@@ -4,7 +4,7 @@ competencies: [nachricht-und-kommentar]
 scope: |
   Eine Nachricht berichtet sachlich, was geschehen ist. Sie beantwortet am Anfang die W-Fragen (wer, was, wann, wo) und
   stellt das Wichtigste nach vorn; Einzelheiten folgen. Sie enthält keine Meinung der Schreibenden. Ein Kommentar ist
-  namentlich gezeichnet, sagt eine Meinung zu einem aktuellen Ereignis und begründet sie. Auch im Kommentar müssen die
+  mit dem Namen der Person unterschrieben, sagt eine Meinung zu einem aktuellen Ereignis und begründet sie. Auch im Kommentar müssen die
   Tatsachen stimmen. Werten heißt nicht lügen. In vielen Zeitungen stehen Kommentare gekennzeichnet, oft mit dem Wort
   „Kommentar“ oder „Meinung“.
 blocks:
@@ -30,7 +30,7 @@ blocks:
             text: |
               **Die Linie 7 muss bleiben**
 
-              *Von Jana Roth*
+              *Von Jana Roth, Klasse 9a*
 
               Die Verkehrsbetriebe wollen die Linie 7 einstellen. Das ist ein schwerer Fehler. Denn wer außerhalb wohnt,
               kommt sonst nicht mehr zum Schwimmen.
@@ -38,15 +38,15 @@ blocks:
         id: welcher-kommentar
         text: Welcher Text ist der Kommentar, und woran erkennst du das am sichersten?
         options:
-          - text: Text A, weil er von den Verkehrsbetrieben handelt.
+          - text: "Text A, weil er mit einer Zahl eine Meinung beweisen will."
             correct: false
-            info: "Beide Texte handeln von den Verkehrsbetrieben. Schau, wo jemand urteilt."
-          - text: Text B, weil er länger ist als Text A.
+            info: "Die Zahl lässt sich nachprüfen, und Text A sagt nicht, was er davon hält."
+          - text: "Text B, weil nur Kommentare das Wort „Denn“ benutzen."
             correct: false
-            info: "Die Länge sagt nichts. Auch eine Nachricht kann lang sein."
-          - text: Text B, weil eine Person mit Namen urteilt und das begründet.
+            info: "„Denn“ kann auch in anderen Texten stehen. Schau, wer urteilt."
+          - text: "Text B, weil jemand mit Namen urteilt und das begründet."
             correct: true
-            info: "Name, Urteil („ein schwerer Fehler“) und Begründung („Denn …“): das ist ein Kommentar."
+            info: "Name, Urteil („ein schwerer Fehler“) und Begründung („Denn …“): Das ist ein Kommentar."
         explanation: "Ein Kommentar sagt eine Meinung und steht unter dem Namen der Person, die sie hat."
   - type: section
     id: regel
@@ -54,11 +54,12 @@ blocks:
     blocks:
       - type: definition
         term: Nachricht
-        explanation: "Ein Zeitungstext, der sachlich berichtet: Am Anfang stehen Wer, was, wann, wo (die W-Fragen), das
+        explanation:
+          "Ein Zeitungstext, der sachlich berichtet: Am Anfang stehen Wer, was, wann, wo (die W-Fragen, oft auch wie und warum), das
           Wichtigste zuerst."
       - type: definition
         term: Kommentar
-        explanation: "Ein namentlich gezeichneter Text, der eine Meinung zu einem aktuellen Ereignis sagt und begründet."
+        explanation: "Ein Text mit dem Namen der Person, die ihn schreibt, der eine Meinung zu einem aktuellen Ereignis sagt und begründet."
       - type: single-choice
         id: w-fragen-anfang
         text: Welcher Satz steht am besten am Anfang einer Nachricht?
@@ -66,7 +67,7 @@ blocks:
           - text: Am Dienstag hat der Stadtrat in der Sitzung den neuen Radweg beschlossen.
             correct: true
             info: "Wer (der Stadtrat), was (Radweg beschlossen), wann (am Dienstag), wo (in der Sitzung)."
-          - text: Viele Eltern waren am Ende sehr überrascht.
+          - text: Viele Eltern waren am Ende doch sehr überrascht, wie alles ausgegangen ist.
             correct: false
             info: "Wer, was, wann? Das erfährst du nicht."
           - text: Der Radweg war ein langes Thema mit vielen Gesprächen.
@@ -110,15 +111,15 @@ blocks:
           gattung: "nachricht,kommentar"
           anzahl: 6
           texte:
-            aufgabe: "Sortiere die Karten in den Steckbrief ({a}). Tippe eine Karte und dann ein Feld an."
+            aufgabe: "Sortiere die Karten in die zwei Steckbriefe ({a} und {b}). Ein Steckbrief sammelt die Merkmale einer Textsorte. Tippe eine Karte und dann ein Feld an."
             beide: beide
             ablegen: hier ablegen
             vorrat: Karten
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir „{karte}“ noch einmal an: {grund}"
-            falschGattung: "„{karte}“ liegt nicht richtig. {unterschied}"
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
@@ -169,8 +170,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir „{karte}“ noch einmal an: {grund}"
-            falschGattung: "„{karte}“ liegt nicht richtig. {unterschied}"
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:

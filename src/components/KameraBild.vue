@@ -68,7 +68,7 @@ const viewBox = computed(() => ausschnitt.value ?? "0 0 400 300");
     </g>
     <g v-else-if="id === 'aufsicht'">
       <rect width="400" height="300" fill="#9cc37a" />
-      <rect width="400" height="55" fill="#bfe0f5" />
+      <rect width="400" height="35" fill="#bfe0f5" />
       <path d="M175 270h18l5-60h4l5 60h18l-8-90h-34z" fill="#32465e" />
       <path d="M140 130Q200 95 260 130L228 195H172Z" fill="#b0413e" />
       <path d="M142 134L118 190M258 134L282 190" stroke="#b0413e" stroke-width="18" stroke-linecap="round" />
@@ -80,7 +80,7 @@ const viewBox = computed(() => ausschnitt.value ?? "0 0 400 300");
     </g>
     <g v-else-if="id === 'normal'">
       <rect width="400" height="300" fill="#bfe0f5" />
-      <rect y="150" width="400" height="150" fill="#9cc37a" />
+      <rect y="82" width="400" height="218" fill="#9cc37a" />
       <path d="M180 270l5-90h30l5 90h-16l-4-60-4 60z" fill="#32465e" />
       <path d="M165 115Q200 100 235 115L224 188H176Z" fill="#b0413e" />
       <path d="M168 118L150 180M232 118L250 180" stroke="#b0413e" stroke-width="14" stroke-linecap="round" />

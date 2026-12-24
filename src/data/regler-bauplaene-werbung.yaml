@@ -30,7 +30,7 @@
     "fakt": "Was ist es und was kostet es?",
     "signale":
       [
-        { "stelle": "adverb", "mit": " jetzt", "name": "„jetzt“", "gewicht": 1 },
+        { "stelle": "adverb", "mit": " wirklich", "name": "„wirklich“", "gewicht": 1 },
         { "stelle": "adjektiv", "ohne": "ein", "mit": "ein genialer", "name": "„genialer“", "gewicht": 1 },
         {
           "stelle": "zusatz",
@@ -47,7 +47,7 @@
     "fakt": "Was ist es und was kostet es?",
     "signale":
       [
-        { "stelle": "adverb", "mit": " sogar", "name": "„sogar“", "gewicht": 1 },
+        { "stelle": "adverb", "mit": " wirklich", "name": "„wirklich“", "gewicht": 1 },
         { "stelle": "adjektiv", "ohne": "ein", "mit": "ein superschneller", "name": "„superschneller“", "gewicht": 1 },
         {
           "stelle": "zusatz",
@@ -64,7 +64,7 @@
     "fakt": "Was ist es und was kostet es?",
     "signale":
       [
-        { "stelle": "adverb", "mit": " jetzt", "name": "„jetzt“", "gewicht": 1 },
+        { "stelle": "adverb", "mit": " wirklich", "name": "„wirklich“", "gewicht": 1 },
         { "stelle": "adjektiv", "ohne": "eine", "mit": "eine zauberhafte", "name": "„zauberhafte“", "gewicht": 1 },
         {
           "stelle": "zusatz",

@@ -31,7 +31,7 @@ blocks:
         caption: Fünf Perspektiven
         header: [Perspektive, "Blick, kann wirken"]
         rows:
-          - [Vogelperspektive, "senkrecht von oben: verloren, klein"]
+          - [Vogelperspektive, "senkrecht oder sehr steil von oben: verloren, klein"]
           - [Aufsicht, "schräg von oben: unterlegen"]
           - [Normalsicht, "auf Augenhöhe: nüchtern, gleich auf gleich"]
           - [Untersicht, "schräg von unten: groß, mächtig"]
@@ -43,7 +43,7 @@ blocks:
           - text: Die Kamera schaut von unten; sie kann dadurch groß wirken.
             correct: true
             info: "Die Höhe sieht man. Die Wirkung hängt auch von Handlung, Ton und Schnitt ab."
-          - text: Sie ist im Film der Bösewicht.
+          - text: Die Figur ist sicher die Böse, denn man muss zu ihr hinaufschauen.
             correct: false
             info: "Untersicht allein sagt nicht, wer gut oder böse ist."
           - text: Sie wirkt immer mächtig.
@@ -89,6 +89,20 @@ blocks:
           - { left: Untersicht, right: "Die Figur kann mächtig wirken." }
           - { left: Aufsicht, right: "Die Figur kann unterlegen wirken." }
         explanation: "Diese Wirkungen sind möglich, keine Regeln. Handlung, Ton und Schnitt wirken mit."
+      - type: single-choice
+        id: ausgeschimpft
+        text: "Ein Kind wird ausgeschimpft. Die Zuschauer sollen spüren, wie klein es sich fühlt. Welche Kamera passt am besten?"
+        options:
+          - text: "Aufsicht: von oben auf das Kind, etwa aus der Höhe der schimpfenden Person."
+            correct: true
+            info: "Von oben kann das Kind klein und unterlegen wirken."
+          - text: "Untersicht: von unten auf das Kind, aus der Höhe seiner Schuhe."
+            correct: false
+            info: "Von unten wirkt das Kind eher groß. Das ist das Gegenteil."
+          - text: "Totale in Normalsicht: der ganze Schulhof, die Kamera auf Augenhöhe mit dem Kind."
+            correct: false
+            info: "Auf Augenhöhe begegnet man ihm gleich auf gleich. Klein fühlen zeigt das kaum."
+        explanation: "Erst überlegst du, was wirken soll, dann wählst du Höhe und Größe."
   - type: section
     id: selbst
     title: Kamera mit Absicht

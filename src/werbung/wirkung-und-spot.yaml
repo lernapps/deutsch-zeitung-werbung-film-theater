@@ -26,7 +26,7 @@ blocks:
         text: "Ein Spot für die Rollrakete. Ordne, was er nacheinander erreichen will (AIDA)."
         items:
           - "Trommelschlag, ein Kind saust vorbei."
-          - "Nah: die zwei Bremsen."
+          - "Aus der Nähe: die zwei Bremsen."
           - "Freunde lachen: „Will ich auch!“"
           - "Schrift: „Jetzt im Laden.“"
         explanation:
@@ -41,7 +41,7 @@ blocks:
           - text: Kinder, die es cool finden, und Eltern, die bezahlen und auf Sicherheit achten.
             correct: true
             info: "Bild für die Kinder, Satz zur Sicherheit für die Eltern."
-          - text: Nur Kinder, weil man Kinder sieht.
+          - text: Nur die Kinder, denn im ganzen Spot sieht man vor allem Kinder beim Fahren.
             correct: false
             info: "Kinder sind im Bild, aber der letzte Satz richtet sich an jemanden, der auf Sicherheit achtet."
           - text: Erwachsene, die selbst Roller fahren.
@@ -55,7 +55,7 @@ blocks:
       - type: text
         text:
           "Der zweite Regler: links informiert ein Satz (was es ist, was es kostet), rechts will er beeinflussen. Gezählt
-          wird wie vorher: ein wertendes Wort eine Stufe, ein Zusatzsatz zwei. Eine Stufe daneben zählt, wenn die
+          wird wie vorher: ein wertendes Wort eine Stufe (auch ein Verstärker wie „wirklich“), ein Zusatzsatz zwei. Eine Stufe daneben zählt, wenn die
           Reihenfolge stimmt."
       - type: vue-component
         id: regler-werbung
@@ -108,7 +108,7 @@ blocks:
         header: [Szene und Bild, Ton]
         rows:
           - ["1: Regen, ein gelber Stiefel springt in eine Pfütze.", "Lautes Platschen."]
-          - ["2: Nah: eine trockene Socke.", "Kind: „Immer noch trocken!“"]
+          - ["2: Aus der Nähe: eine trockene Socke.", "Kind: „Immer noch trocken!“"]
           - ["3: Der Stiefel im Laden, Preis 25 Euro.", "Sprecherin: „Jetzt im Laden.“"]
       - type: open-task
         id: spot
@@ -123,5 +123,5 @@ blocks:
           - text: Ich kann sagen, welche Zielgruppe ich ansprechen will und woran man das merkt.
             source: /werbung/wirkung-und-spot/#aida
         solution: |
-          Zielgruppe: Wandernde Familien. 1: Ein Rucksack fällt in den Bach, Platschen. 2: Er treibt oben, ein Kind ruft
+          Zielgruppe: wandernde Familien. 1: Ein Rucksack fällt in den Bach, Platschen. 2: Er treibt oben, ein Kind ruft
           „Der schwimmt!“. 3: Nahaufnahme trockene Brote. 4: Flasche und Rucksack im Regal, „Wupp. Ab nach draußen.“

@@ -11,49 +11,27 @@ blocks:
     id: einstieg
     title: Was holt deinen Blick?
     blocks:
-      - type: labelled-figure
+      - type: figure
         image: images/anzeige-limo.svg
         source: eigene Zeichnung
         licence: CC-BY-4.0
         alt:
-          "Erfundene Werbeanzeige für die Limonade Blubberbirne. 1 Produktname. 2 Slogan „Ein Sommer in der Flasche“. 3
-          lachende Birne als Blickfang. 4 Produktbild der Flasche. 5 Angaben zu Saft, Menge und Preis. 6 Knopf mit „Hol
-          sie dir!“."
-        labels:
-          - { x: 4, y: 8.4, text: Produktname }
-          - { x: 4, y: 17, text: Slogan }
-          - { x: 14, y: 45, text: Blickfang }
-          - { x: 90, y: 45, text: Produktbild }
-          - { x: 4, y: 76, text: Angaben zum Produkt }
-          - { x: 15, y: 84, text: Aufforderung }
+          "Erfundene Anzeige für die Limonade Blubberbirne mit Name, Spruch, lachender Birne, Flasche, Angaben und einem
+          roten Knopf."
+        caption: "Blubberbirne ist eine erfundene Limonade. Aus welchen Teilen besteht die Anzeige?"
   - type: section
     id: regel
     title: Teile und Mittel
     blocks:
       - type: definition
-        term: Slogan
-        explanation: "Ein kurzer, einprägsamer Spruch, der zum Produkt gehört."
+        term: Produktname
+        explanation: "So heißt das, was verkauft wird."
       - type: definition
-        term: Blickfang
-        explanation:
-          "Was den Blick zuerst festhält, zum Beispiel eine große Figur oder eine kräftige Farbe. Man sagt auch
-          Eyecatcher."
+        term: Produktbild
+        explanation: "Das Bild, das die Ware selbst zeigt."
       - type: definition
-        term: Superlativ
-        explanation: "Die höchste Steigerungsform: die beste, das frischeste."
-      - type: definition
-        term: Alliteration
-        explanation: "Mehrere Wörter beginnen mit demselben Laut: bunt, bissig, beliebt."
-      - type: table
-        caption: Sprachliche Mittel in der Werbung
-        header: [Mittel, Beispiel]
-        rows:
-          - [Superlativ, "die **leckerste** Limo"]
-          - [Vergleich, "frisch **wie** ein Bach"]
-          - [Metapher, ein Sommer in der Flasche]
-          - [Aufforderung, "**Hol** sie dir!"]
-          - [Alliteration, "**b**unt, **b**issig, **b**eliebt"]
-          - [Reim, "Trink die Birne, kühl die Stirne"]
+        term: Angaben zum Produkt
+        explanation: "Was man nachprüfen kann: Inhalt, Menge, Preis."
       - type: single-choice
         id: angabe-oder-wirkung
         text: "In der Anzeige steht „Mit 30 % Birnensaft, 0,5 Liter, 1,20 Euro“. Was tun diese Angaben?"
@@ -68,10 +46,17 @@ blocks:
             correct: true
             info: "Saftanteil, Menge und Preis kann man messen oder nachschauen."
         explanation: "Eine Anzeige mischt Angaben und Werbewirkung. Beides kannst du trennen."
-  - type: section
-    id: uebung
-    title: Jetzt du
-    blocks:
+      - type: definition
+        term: Aufforderung
+        explanation: "Ein Satz, der dich zum Handeln drängt, etwa „Greif zu!“."
+      - type: definition
+        term: Slogan
+        explanation: "Ein kurzer, einprägsamer Spruch, der zum Produkt gehört."
+      - type: definition
+        term: Blickfang
+        explanation:
+          "Was den Blick zuerst festhält, zum Beispiel eine große Figur oder eine kräftige Farbe. Man sagt auch
+          Eyecatcher."
       - type: matching
         id: teile-anzeige
         text: Benenne die Teile der Anzeige.
@@ -93,6 +78,26 @@ blocks:
               - { x: 15, y: 84, text: Aufforderung }
         pairsFrom: material
         explanation: "Name, Slogan, Blickfang, Bild, Angaben und Aufforderung: So baut sich eine Anzeige auf."
+      - type: definition
+        term: Superlativ
+        explanation: "Die höchste Steigerungsform: die beste, das frischeste."
+      - type: definition
+        term: Alliteration
+        explanation: "Mehrere Wörter beginnen mit demselben Laut: bunt, bissig, beliebt."
+      - type: table
+        caption: Sprachliche Mittel in der Werbung
+        header: [Mittel, Beispiel]
+        rows:
+          - [Superlativ, "die **leckerste** Limo"]
+          - [Vergleich, "frisch **wie** ein Bach"]
+          - [Metapher, ein Sommer in der Flasche]
+          - [Aufforderung, "**Hol** sie dir!"]
+          - [Alliteration, "**b**unt, **b**issig, **b**eliebt"]
+          - [Reim, "Trink die Birne, kühl die Stirne"]
+  - type: section
+    id: uebung
+    title: Jetzt du
+    blocks:
       - type: vue-component
         id: mittel
         component: Sortieren

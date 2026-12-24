@@ -49,7 +49,7 @@ blocks:
           - text: Weil zwei Handlungen im Wechsel gezeigt werden, die zusammengehören.
             correct: true
             info: "Der Wechsel zeigt: Das eine hängt mit dem anderen zusammen, und es kann knapp werden."
-          - text: Weil die Bilder weich ineinander übergehen.
+          - text: Weil die beiden Bilder weich ineinander übergehen und sich kurz überdecken.
             correct: false
             info: "Das wäre eine Überblendung."
           - text: Weil eine lange Zeit in kurzer Zeit gezeigt wird.

@@ -49,7 +49,7 @@ blocks:
         term: Reportage
         explanation:
           "Ein Zeitungstext, der ein wirkliches Ereignis miterlebbar macht: Szene, Eindrücke vor Ort, Stimmen der
-          Beteiligten, oft Präsens, Wechsel zwischen nah und Hintergrund."
+          Beteiligten, oft Präsens, Wechsel zwischen Szenen aus der Nähe und Hintergrundwissen."
       - type: single-choice
         id: lebendig-gleich-meinung
         text:
@@ -59,7 +59,7 @@ blocks:
           - text: Nein, der Satz beschreibt, was zu sehen ist, und urteilt nicht.
             correct: true
             info: "Der Satz zeigt ein Bild, aber keine Meinung darüber."
-          - text: Ja, weil lebendige Sprache immer eine Meinung zeigt.
+          - text: Ja, weil lebendige Sprache immer zeigt, wie die Schreibenden etwas finden.
             correct: false
             info: "Lebendig schreiben heißt noch nicht urteilen."
           - text: Ja, weil ein Text im Präsens immer ein Kommentar ist.
@@ -87,8 +87,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir „{karte}“ noch einmal an: {grund}"
-            falschGattung: "„{karte}“ liegt nicht richtig. {unterschied}"
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
@@ -130,15 +130,15 @@ blocks:
           gattung: "nachricht,reportage"
           anzahl: 6
           texte:
-            aufgabe: "Sortiere die Karten in den Steckbrief ({a}). Tippe eine Karte und dann ein Feld an."
+            aufgabe: "Sortiere die Karten in die zwei Steckbriefe ({a} und {b}). Ein Steckbrief sammelt die Merkmale einer Textsorte. Tippe eine Karte und dann ein Feld an."
             beide: beide
             ablegen: hier ablegen
             vorrat: Karten
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir „{karte}“ noch einmal an: {grund}"
-            falschGattung: "„{karte}“ liegt nicht richtig. {unterschied}"
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
@@ -177,9 +177,7 @@ blocks:
     title: Drei Texte, ein Regler
     blocks:
       - type: text
-        text:
-          "Drei Texte zum selben Ereignis. Die Nachricht steht bei „informieren“, der Kommentar bei „werten“. Die Reportage
-          liegt dazwischen."
+        text: "Drei Texte zum selben Ereignis. Die Nachricht steht bei „informieren“, der Kommentar bei „werten“. Die Reportage liegt in der Mitte: Sie urteilt nicht wie ein Kommentar, lässt dich aber miterleben und mitfühlen. Hier zählst du darum keine Signalwörter, sondern fragst: Berichtet der Text nur, lässt er miterleben oder sagt er eine Meinung?"
       - type: vue-component
         id: regler-drei
         component: Regler

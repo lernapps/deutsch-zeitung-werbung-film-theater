@@ -77,7 +77,7 @@ blocks:
     title: Signale finden
     blocks:
       - type: text
-        text: "Lena hat für den Pausenfunk einen Entwurf geschrieben. Die Redaktion will wissen, wo ihre Meinung steht."
+        text: "Lena aus der Redaktion hat für den Pausenfunk einen Entwurf geschrieben. Die Redaktion will wissen, wo ihre Meinung steht."
       - type: vue-component
         id: meinung-markieren
         component: MarkingExercise
@@ -100,7 +100,7 @@ blocks:
                 - Schöner kann ein Schulhof gar nicht sein
                 - Probiert das Wasser unbedingt aus
                 - So einen Brunnen braucht jede Schule
-            - task: Nun umgekehrt. Markiere jeden ganzen Satz, der nur informiert.
+            - task: Jetzt markiere jeden ganzen Satz, der nur informiert.
               category: Information
               passages:
                 - Am Montag hat die Schule einen Trinkbrunnen auf dem Hof eingeweiht

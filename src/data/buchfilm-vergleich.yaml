@@ -40,7 +40,7 @@
     - { id: f1, text: "Auf dem Dachboden hebt Jonna einen Kompass aus einer Kiste." }
     - {
         id: f2,
-        text: "Jonna öffnet den Mund, sieht zum Bruder, schließt ihn wieder und steckt den Kompass weg. Stille, Großaufnahme.",
+        text: "Jonna sieht ängstlich zum Bruder, öffnet den Mund, schließt ihn wieder und steckt den Kompass weg. Stille, Großaufnahme.",
       }
     - { id: f3, text: "Jonna rudert bei Gewitter, das Boot schaukelt, sie zieht eine Blechdose aus dem Wasser." }
     - { id: f4, text: "Jonna liest die Briefe allein am Steg." }

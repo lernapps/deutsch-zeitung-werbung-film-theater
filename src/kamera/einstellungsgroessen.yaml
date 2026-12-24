@@ -38,6 +38,8 @@ blocks:
           - [Nah, Kopf und Brust]
           - [Groß, das ganze Gesicht]
           - [Detail, "ein kleiner Teil, zum Beispiel die Augen"]
+      - type: text
+        text: "Amerikanisch und Halbnah liegen dicht beieinander. Wo ein Bild genau dazwischen liegt, zählt in dieser App beides."
       - type: single-choice
         id: nah-gross-detail
         text: "Im Bild füllt ein einziges Auge mit Wimpern den ganzen Rahmen. Wie heißt die Einstellung?"
@@ -92,7 +94,7 @@ blocks:
             source: /kamera/einstellungsgroessen/#regel
           - text: Ich habe zu jeder gesagt, was man sieht.
             source: /kamera/einstellungsgroessen/#regel
-          - text: Ich kann begründen, warum ich die nächste oder die fernste Größe genau dort nehme.
+          - text: Ich kann begründen, warum die nahe und die weite Einstellung an ihrer Stelle stehen.
             source: /kamera/einstellungsgroessen/#regel
         solution: |
           1. Totale: der lange Flur, die Figur klein, sie bückt sich. 2. Halbnah: sie hält den Brief. 3. Groß: ihr

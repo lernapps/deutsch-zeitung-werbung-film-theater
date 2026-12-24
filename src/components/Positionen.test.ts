@@ -5,7 +5,7 @@ import { parse } from "yaml";
 
 const seiten = import.meta.glob("../*/*.yaml", { query: "?raw", import: "default", eager: true });
 
-function fragen(knoten: unknown): { options: { correct: boolean }[] }[] {
+function fragen(knoten: unknown): { options: { correct: boolean; text: string }[] }[] {
   if (!knoten || typeof knoten !== "object") return [];
   const block = knoten as { type?: string };
   if (block.type === "single-choice") return [block as never];
@@ -17,10 +17,16 @@ it("verteilt die richtige Antwort über alle Stellen", () => {
     .filter(([pfad]) => !pfad.startsWith("../data/"))
     .flatMap(([, text]) => fragen(parse(text as string)));
   const zahl = [0, 0, 0];
+  let laengste = 0;
   for (const frage of alle) {
     expect(frage.options).toHaveLength(3);
-    zahl[frage.options.findIndex((o) => o.correct)]! += 1;
+    const stelle = frage.options.findIndex((o) => o.correct);
+    zahl[stelle]! += 1;
+    const laengen = frage.options.map((o) => o.text.length);
+    if (laengen.every((l, i) => i === stelle || l < laengen[stelle]!)) laengste += 1;
   }
   expect(alle.length).toBeGreaterThan(20);
+  // Die richtige Antwort verrät sich auch nicht durch ihre Länge.
+  expect(laengste / alle.length).toBeLessThan(0.45);
   for (const n of zahl) expect(n / alle.length).toBeLessThan(0.45);
 });

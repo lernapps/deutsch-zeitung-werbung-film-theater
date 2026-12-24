@@ -14,7 +14,7 @@ blocks:
       - type: text
         text:
           "Eine Zeitung hat **Ressorts**, Abteilungen mit eigenen Seiten: Politik, Wirtschaft, Sport, Kultur, Lokales.
-          Lokales heißt: was vor allem den Ort betrifft."
+          Zuerst zählt das Thema. Lokales nimmt, was vor allem den Ort betrifft und zu keinem anderen Thema passt."
       - type: definition
         term: Ressort
         explanation: "Eine Abteilung der Zeitung für ein Themengebiet."
@@ -77,30 +77,30 @@ blocks:
         id: fehler-online
         text: "In einem Online-Artikel steht plötzlich eine neue Zahl. Unten: „aktualisiert um 14 Uhr“. Was bedeutet das?"
         options:
-          - text: Die gedruckte Ausgabe wurde heute neu gedruckt.
+          - text: "Die gedruckte Ausgabe ist heute ein zweites Mal erschienen."
             correct: false
-            info: "Gedrucktes ändert sich nicht mehr."
-          - text: Jemand hat den Text heimlich umgeschrieben, ohne dass man es merkt.
+            info: "Gedrucktes ändert sich nicht mehr, und davon steht da nichts."
+          - text: "Jemand hat den Text heimlich und ohne jeden Hinweis geändert."
             correct: false
             info: "Der Hinweis „aktualisiert“ macht die Änderung gerade sichtbar."
-          - text: Die Zeitung hat den Text nachträglich geändert und sagt es.
+          - text: "Die Redaktion hat den Text geändert und zeigt das offen an."
             correct: true
-            info: "Online kann man ändern. Ein Hinweis macht es sichtbar."
+            info: "Online kann man ändern. Der Hinweis macht es sichtbar."
         explanation: "Online-Texte können nachträglich geändert werden. Seriöse Redaktionen weisen darauf hin."
       - type: single-choice
         id: breaking
-        text: "Um 10 Uhr passiert etwas Wichtiges in der Stadt. Wer kann es noch heute Vormittag berichten?"
+        text: "Um 10 Uhr meldet die Online-Zeitung „drei Verletzte“. Am nächsten Morgen steht in der gedruckten Zeitung „ein Verletzter“. Was erklärt das am besten?"
         options:
-          - text: Die gedruckte Zeitung, die morgens erschienen ist.
+          - text: "Online-Zeitungen erfinden Zahlen, gedruckte irren sich nie."
             correct: false
-            info: "Sie war schon gedruckt, als es passierte."
-          - text: Die Online-Zeitung.
+            info: "Beide können sich irren. Der Unterschied ist der Zeitpunkt."
+          - text: "Später war mehr bekannt, und gedruckt wurde der neuere Stand."
             correct: true
-            info: "Sie kann jederzeit etwas Neues veröffentlichen."
-          - text: Keine von beiden, erst am nächsten Tag.
+            info: "Online erscheint sofort, auch wenn noch nicht alles geklärt ist. Die gedruckte Zeitung kam später."
+          - text: "Die gedruckte Zeitung hat den alten Online-Text übernommen."
             correct: false
-            info: "Online geht es sofort."
-        explanation: "Online ist schneller, gedruckt ist abgeschlossen."
+            info: "Dann stünden dort auch drei Verletzte."
+        explanation: "Online ist schneller, gedruckt ist später und abgeschlossen."
   - type: section
     id: selbst
     title: Deine Titelseite

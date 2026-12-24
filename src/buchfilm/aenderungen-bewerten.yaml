@@ -16,31 +16,45 @@ blocks:
         id: urteil
         text: "Welches Urteil über die Änderung „Jonna liest die Briefe allein statt mit ihrem Bruder“ ist begründet?"
         options:
-          - text: Jonna wirkt dadurch selbstständiger, aber die Versöhnung mit dem Bruder fällt weg.
+          - text: "Jonna wirkt selbstständiger, doch die Nähe zum Bruder geht verloren."
             correct: true
             info: "Änderung und Wirkung stehen beide da, auch ein Verlust."
-          - text: Der Film ist doof, weil er nicht wie das Buch ist.
+          - text: "Der Film ist schlechter, weil er an dieser Stelle vom Buch abweicht."
             correct: false
             info: "Das sagt nur, dass er anders ist, nicht was das bewirkt."
-          - text: Der Film ist besser, weil er neuer ist.
+          - text: "Die Änderung ist gut, weil ein Steg am See immer schön aussieht."
             correct: false
-            info: "Neu ist kein Grund für gut."
+            info: "Ein schönes Bild sagt nichts darüber, was sich an Jonna oder der Handlung ändert."
         explanation: "Ein begründetes Urteil verbindet die Änderung mit ihrer Wirkung."
       - type: matching
         id: gedanken-zeigen
-        text: "Wie kann ein Film zeigen, was eine Figur denkt? Ordne zu."
+        text: "Wie kann ein Film zeigen, was in einer Figur vorgeht? Ordne zu."
         pairs:
-          - { left: "„Sie hat Angst.“", right: "Zitternde Hände in Detailaufnahme" }
-          - { left: "„Er denkt an den Sommer.“", right: "Überblendung zu hellen Bildern vom Strand" }
-          - { left: "„Sie überlegt, ob sie es sagt.“", right: "Großaufnahme, sie öffnet den Mund und schweigt" }
-          - { left: "„Er erinnert sich an die Stimme.“", right: "Stimme aus dem Off" }
+          - { left: "„Sie schämt sich.“", right: "Sie zieht die Kapuze tief ins Gesicht und schaut zu Boden." }
+          - { left: "„Er vermisst jemanden.“", right: "Er hält lange ein altes Foto, dazu leise Musik." }
+          - {
+              left: "„Sie überlegt, ob sie es sagt.“",
+              right: "Großaufnahme: Sie öffnet den Mund und schließt ihn wieder.",
+            }
+          - {
+              left: "„Ihm fällt ein, was die Oma sagte.“",
+              right: "Er bleibt stehen, die Stimme der Oma kommt aus dem Off.",
+            }
         explanation: "Der Film braucht Bilder und Töne für das, was das Buch in Worte fasst."
   - type: section
     id: figur
     title: Eine Figur, zwei Karten
     blocks:
       - type: text
-        text: "Vergleiche Jonna im Buch mit Jonna im Film. Sortiere zuerst beide Karten, dann sieh, was sich ändert."
+        text: "Vergleiche Jonna im Buch mit Jonna im Film. Lies beide, sortiere dann beide Karten."
+      - type: example
+        title: "Jonna im Buch und im Film"
+        blocks:
+          - type: text
+            text: |
+              **Im Buch:** Jonnas Haare sind zu einem dicken Zopf geflochten. Sie ist vorsichtig und überlegt lange. Sie möchte wissen, was ihr Opa am See gesucht hat. Ihrem Bruder vertraut sie nur halb.
+
+              **Im Film:** Jonna trägt eine gelbe Regenjacke. Sie ist mutig und rudert trotz Gewitter. Sie will die Briefe allein lesen. Ihren Bruder lässt sie zu Hause.
       - type: vue-component
         id: karte-buch
         component: Figurenkarte
@@ -101,6 +115,20 @@ blocks:
             [{ seed: 1, answer: { "k3": "wuensche", "k2": "eigenschaften", "k1": "aussehen", "k4": "beziehungen" } }]
           rejected:
             [{ seed: 1, answer: { "k3": "aussehen", "k2": "eigenschaften", "k1": "aussehen", "k4": "beziehungen" } }]
+      - type: single-choice
+        id: wesen
+        text: "Welcher Unterschied zwischen den zwei Karten verändert Jonnas Wesen am stärksten?"
+        options:
+          - text: "Im Buch trägt sie einen Zopf, im Film eine gelbe Regenjacke."
+            correct: false
+            info: "Das betrifft nur das Aussehen."
+          - text: "Im Buch zögert sie lange, im Film wagt sie viel."
+            correct: true
+            info: "Aus der vorsichtigen wird eine mutige Jonna: Das ändert, wie sie ist."
+          - text: "Im Buch geht es um den Opa, im Film um die Briefe vom See."
+            correct: false
+            info: "Die Briefe gehören zum Opa. Die Wünsche widersprechen sich nicht."
+        explanation: "Eigenschaften prägen eine Figur stärker als Aussehen."
   - type: section
     id: selbst
     title: Dein Urteil

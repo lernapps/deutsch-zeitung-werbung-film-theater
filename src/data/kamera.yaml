@@ -52,7 +52,7 @@
     id: detail,
     art: groesse,
     name: Detail,
-    merkmal: "nur einen kleinen Teil, hier die Augen",
+    merkmal: "nur ein kleines Stück, hier die Augen",
     wirkung: "Sie kann Spannung erzeugen oder auf etwas Wichtiges zeigen.",
   }
 - {

@@ -13,51 +13,28 @@ blocks:
     blocks:
       - type: text
         text: "Der Pausenfunk braucht eine Titelseite. Sie entscheidet, was die Leser zuerst sehen."
-      - type: labelled-figure
+      - type: figure
         image: images/titelseite.svg
         source: eigene Zeichnung
         licence: CC-BY-4.0
-        alt:
-          "Titelseite der erfundenen Schülerzeitung Pausenfunk. 1 Zeitungskopf mit dem Namen. 2 Dachzeile „Neuer Trinkbrunnen
-          auf dem Hof“. 3 Schlagzeile „Wasser für alle“. 4 Unterzeile „Förderverein zahlt 900 Euro dazu“. 5 Vorspann,
-          fett, drei Zeilen. 6 Bildunterschrift unter dem Foto. 7 Anreißer zum Sport."
-        labels:
-          - { x: 6, y: 6.7, text: Zeitungskopf }
-          - { x: 6, y: 18, text: Dachzeile }
-          - { x: 6, y: 23, text: Schlagzeile }
-          - { x: 6, y: 27.5, text: Unterzeile }
-          - { x: 6, y: 36, text: Vorspann }
-          - { x: 6, y: 68.5, text: Bildunterschrift }
-          - { x: 96, y: 79, text: Anreißer }
+        alt: "Titelseite der erfundenen Schülerzeitung Pausenfunk mit großer Überschrift, Foto, Texten und einem Kasten."
+        caption: "So könnte die Titelseite aussehen. Wie heißen ihre Teile?"
   - type: section
     id: regel
     title: Aufmacher und Vorspann
     blocks:
       - type: definition
-        term: Aufmacher
-        explanation: "Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile."
+        term: Zeitungskopf
+        explanation: "Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe."
       - type: definition
-        term: Vorspann
-        explanation: "Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen."
+        term: Schlagzeile
+        explanation: "Die große Überschrift, die den Blick anzieht."
       - type: definition
-        term: Anreißer
-        explanation: "Ein kurzer Hinweis auf der Titelseite auf einen Text weiter hinten."
-      - type: text
-        text: "Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind davon betroffen?"
-      - type: single-choice
-        id: aufmacher
-        text: Welche Meldung sollte der Aufmacher der nächsten Ausgabe sein?
-        options:
-          - text: Ein Lehrer hat sich eine neue Kaffeetasse gekauft.
-            correct: false
-            info: "Das betrifft fast niemanden an der Schule."
-          - text: Vor drei Jahren wurde der Fahrradkeller gestrichen.
-            correct: false
-            info: "Das ist alt. Eine Titelseite zeigt, was jetzt wichtig ist."
-          - text: Ab Montag fällt der Nachmittagsunterricht wegen der Heizung aus.
-            correct: true
-            info: "Es ist neu und betrifft viele, und sie müssen jetzt handeln."
-        explanation: "Ein Aufmacher ist neu und betrifft viele."
+        term: Dachzeile
+        explanation: "Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht."
+      - type: definition
+        term: Unterzeile
+        explanation: "Eine kleinere Zeile unter der Schlagzeile. Sie ergänzt eine Einzelheit."
       - type: single-choice
         id: zeilen
         text: "Über der Schlagzeile „Wasser für alle“ steht „Neuer Trinkbrunnen auf dem Hof“. Wozu dient diese Zeile?"
@@ -72,10 +49,15 @@ blocks:
             correct: false
             info: "Der Vorspann steht unter den Überschriften und ist länger."
         explanation: "Dachzeile, Schlagzeile und Unterzeile gehören zusammen."
-  - type: section
-    id: uebung
-    title: Teile benennen
-    blocks:
+      - type: definition
+        term: Bildunterschrift
+        explanation: "Der Satz unter einem Foto, der sagt, was darauf zu sehen ist."
+      - type: definition
+        term: Vorspann
+        explanation: "Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen."
+      - type: definition
+        term: Anreißer
+        explanation: "Ein kurzer Hinweis auf der Titelseite auf einen Text weiter hinten."
       - type: matching
         id: teile
         text: Benenne die Teile der Titelseite. Welches Wort gehört zu welcher Nummer?
@@ -98,6 +80,32 @@ blocks:
               - { x: 96, y: 79, text: Anreißer }
         pairsFrom: material
         explanation: "Vom Kopf bis zum Anreißer: Jedes Teil hat seine Aufgabe."
+      - type: definition
+        term: Meldung
+        explanation: "Eine kurze Nachricht über ein Ereignis."
+      - type: definition
+        term: Aufmacher
+        explanation: "Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile."
+      - type: text
+        text: "Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind davon betroffen?"
+      - type: single-choice
+        id: aufmacher
+        text: Welche Meldung sollte der Aufmacher der nächsten Ausgabe sein?
+        options:
+          - text: "Die Theater-AG probt seit gestern ein neues Stück in der Aula."
+            correct: false
+            info: "Neu, aber es betrifft nur wenige, und niemand muss etwas tun."
+          - text: "Die neue Schulbibliothek wurde schon vor drei Monaten eröffnet."
+            correct: false
+            info: "Sie betrifft viele, ist aber nicht mehr neu."
+          - text: "Ab Montag fällt wegen der Heizung der Nachmittagsunterricht aus."
+            correct: true
+            info: "Es ist neu, betrifft viele, und alle müssen jetzt handeln."
+        explanation: "Ein Aufmacher ist neu und betrifft viele."
+  - type: section
+    id: uebung
+    title: Teile benennen
+    blocks:
       - type: ordering
         id: reihenfolge
         text: "So liest man den Aufmacher von oben nach unten. Ordne die Teile."
