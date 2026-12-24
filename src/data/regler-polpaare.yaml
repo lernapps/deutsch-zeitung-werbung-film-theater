@@ -1,0 +1,11 @@
+# K-13, Polpaare dieser App.
+- id: "informieren-werten"
+  links: "informieren"
+  rechts: "werten"
+  linksSatz: "Der Text sagt, was geschehen ist. Jeder Zeuge würde es so sagen."
+  rechtsSatz: "Der Text sagt, wie jemand das findet."
+- id: "informieren-beeinflussen"
+  links: "informieren"
+  rechts: "beeinflussen"
+  linksSatz: "Du erfährst, was es ist und was es kostet."
+  rechtsSatz: "Du sollst etwas fühlen, wollen oder kaufen."

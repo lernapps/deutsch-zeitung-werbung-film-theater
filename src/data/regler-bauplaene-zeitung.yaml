@@ -1,0 +1,64 @@
+# Sachaussagen mit Stellen für Wertungssignale. Alles ist erfunden. Höchstens eine von sieben ist absurd.
+- botschaft: radweg
+  satz: "Der Stadtrat hat am Dienstag{adverb} {artikel} Radweg an der Gartenstraße beschlossen."
+  artikel: einen
+  adjektiv: einen klugen
+  adjektivWort: klugen
+  adverb: endlich
+  zusatz: "Das ist die beste Idee des Jahres!"
+  zusatzName: "der Superlativ „beste“"
+  fakt: "Wer hat was wann beschlossen?"
+- botschaft: brunnen
+  satz: "Die Schule hat im Mai{adverb} {artikel} Trinkbrunnen auf dem Hof aufgestellt."
+  artikel: einen
+  adjektiv: einen großartigen
+  adjektivWort: großartigen
+  adverb: zum Glück
+  zusatz: "Probiert ihn unbedingt selbst aus!"
+  zusatzName: "die Aufforderung „Probiert … aus“"
+  fakt: "Wer hat was wann aufgestellt?"
+- botschaft: bus
+  satz: "Die Verkehrsbetriebe streichen ab März{adverb} {artikel} Buslinie zum Waldbad."
+  artikel: eine
+  adjektiv: eine dringend nötige
+  adjektivWort: dringend nötige
+  adverb: leider
+  zusatz: "Schlimmer könnte es kaum kommen."
+  zusatzName: "die Übertreibung „Schlimmer könnte es kaum kommen“"
+  fakt: "Wer streicht was ab wann?"
+- botschaft: buecherei
+  satz: "Die Bücherei am Markt bekommt ab April{adverb} {artikel} Leseraum."
+  artikel: einen
+  adjektiv: einen traumhaften
+  adjektivWort: traumhaften
+  adverb: endlich
+  zusatz: "Geht alle hin!"
+  zusatzName: "die Aufforderung „Geht alle hin“"
+  fakt: "Wer bekommt was ab wann?"
+- botschaft: fest
+  satz: "Der Sportverein hat am Samstag{adverb} {artikel} Fest mit 300 Gästen gefeiert."
+  artikel: ein
+  adjektiv: ein wunderbares
+  adjektivWort: wunderbares
+  adverb: zum Glück
+  zusatz: "So schön war es noch nie!"
+  zusatzName: "die Übertreibung „So schön war es noch nie“"
+  fakt: "Wer hat was wann mit wie vielen Gästen gefeiert?"
+- botschaft: spielplatz
+  satz: "Die Gemeinde hat im Herbst{adverb} {artikel} Klettergerüst am Spielplatz abgebaut."
+  artikel: ein
+  adjektiv: ein beliebtes
+  adjektivWort: beliebtes
+  adverb: leider
+  zusatz: "Das darf so nicht bleiben!"
+  zusatzName: "die Aufforderung „Das darf so nicht bleiben“"
+  fakt: "Wer hat was wann abgebaut?"
+- botschaft: enten
+  satz: "Der Stadtrat hat gestern{adverb} {artikel} Plan beschlossen, dass Enten im Rathaus wohnen dürfen."
+  artikel: einen
+  adjektiv: einen klugen
+  adjektivWort: klugen
+  adverb: endlich
+  zusatz: "Das ist das Schönste seit hundert Jahren!"
+  zusatzName: "der Superlativ „das Schönste“"
+  fakt: "Wer hat was wann beschlossen?"

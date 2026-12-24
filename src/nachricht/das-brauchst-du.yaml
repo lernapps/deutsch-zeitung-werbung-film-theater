@@ -1,0 +1,15 @@
+title: Das brauchst du hier
+recap: deutsch/textfunktionen
+scope: |
+  Ein Text kann erzählen, beschreiben, informieren, anleiten oder überzeugen. In diesem Kapitel zählen vor allem
+  informieren und überzeugen.
+blocks:
+  - type: text
+    text: |
+      **Textfunktionen:** Ich kann erkennen, ob ein Text erzählt, beschreibt, informiert, anleitet oder überzeugen will.
+
+      Frag dich bei jedem Text: Was soll er bei dir erreichen?
+
+      - Ein Text **informiert**, wenn du danach etwas weißt. Beispiel: „Der Bus fährt ab Montag alle 10 Minuten.“
+      - Ein Text will **überzeugen**, wenn du danach etwas meinen oder tun sollst. Beispiel: „Fahrt mit dem Bus, das
+        ist besser für alle.“
