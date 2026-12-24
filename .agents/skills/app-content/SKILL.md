@@ -5,59 +5,74 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Auftrag: lernapps/apps#1500 (Epic #488). Regeln des Epics und Konzepte K-01 bis K-17: Branch `konzepte/deutsch` von
+lernapps/app-templates, Ordner `docs/konzepte/`.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Deutsch als Muttersprache, Richtstufe 7-8 (nur intern; in Texten und Titeln **keine** Klassenstufe). Orientierung: die
+Lernlandkarte Deutsch (Strang `deutsch/texte-medien`) und die KMK-Bildungsstandards (Fachbegriffe 4.4).
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+| Kapitel (Ordner) | Baustein | „Ich kann …“ | Seiten |
+|---|---|---|---|
+| nachricht | nachricht-und-kommentar | … Nachricht und Kommentar unterscheiden und erkennen, wo ein Text informiert und wo er wertet. | informieren-oder-werten, nachricht-und-kommentar |
+| nachricht | reportage | … eine Reportage an ihren Merkmalen erkennen und von einer Nachricht unterscheiden. | reportage |
+| zeitung | zeitung-aufbau | … den Aufbau einer gedruckten und einer Online-Zeitung beschreiben: Ressorts, Schlagzeile, Aufmachung. | titelseite, ressorts-und-online |
+| werbung | werbung-untersuchen | … Werbeanzeigen und Werbespots auf ihre Mittel und ihre Wirkung untersuchen. | anzeige, wirkung-und-spot |
+| kamera | einstellungsgroessen-und-perspektive | … Einstellungsgrößen und Kameraperspektiven bestimmen und ihre Wirkung beschreiben. | einstellungsgroessen, perspektive |
+| schnitt | schnitt-montage-ton | … beschreiben, wie Schnitt, Montage, Musik und Geräusche in einem Film wirken. | schnitt-und-montage, ton |
+| buchfilm | buch-und-film-vergleichen | … ein Buch mit seiner Verfilmung vergleichen und Unterschiede begründet bewerten. | zwei-treppen, aenderungen-bewerten |
+| theater | drama-aufbau | … in einem Drama Akt, Szene, Dialog, Monolog und Regieanweisung unterscheiden. | dramentext, erzaehlung-zu-szene |
+
+Wiederholungsseiten (`das-brauchst-du`): nachricht (textfunktionen), werbung (vergleich-und-metapher), schnitt
+(hoerspiel), buchfilm (jugendbuch-lesen), theater (spielszene-untersuchen, epik-lyrik-dramatik).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Je Seite Abschnitte: `einstieg` (kurze Aufgabe aus der Medienwoche), Erklärung (`regel`: Prinzip, Beispiel,
+  Gegenbeispiel, typischer Fehler), `uebung` (leicht zu schwer), Ende mit `open-task` am Kapitelschluss.
+- Geschichte: Die Klasse macht eine Medienwoche (Schülerzeitung „Pausenfunk“, Werbetag, Kurzfilm, Theaterszene).
+  Alle Orte, Personen, Zeitungen, Marken, Produkte und Filme sind erfunden.
+- Jede Seite hat eine feste Auswahlfrage oder `generated` als Pflichtübung; eine Komponente zählt nicht.
+- Absurde Sätze nur in generierten Übungen (etwa einer von sieben), nie in Erklärungen.
+- Jede Seite hat `scope` (wegen `open-task`); `src/app.yaml` hat `scope` mit `out`.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- Anrede: „du“. Einfache Sprache, Fachwörter beim ersten Auftreten erklären und als `definition` ins Glossar.
+- Begriffe wie in den Quellen unten; Kinderwörter gleich lassen: Regler, Steckbrief, Kamera, Handlungstreppe,
+  Figurenkarte, Zuordnen.
+- Zitat- und Satzzeichen nach dem Amtlichen Regelwerk (deutsche Anführungszeichen „…“).
+- Zwei Regler: „informieren – werten“ (Zeitung) und „informieren – beeinflussen“ (Werbung).
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- **Einschätzen:** `vue-component` `Regler` (Daten `src/data/regler-*.yaml`). Prüft Stufe ±1 und Reihenfolge.
+- **Zuordnen:** `Steckbrief` (Merkmale, Textstellen) und `Sortieren` (Karten in Fächer).
+- **Markieren:** `MarkingExercise` (K-16 der Plattform).
+- **Ablesen:** `FilmKamera` (Einstellungsgröße, Perspektive).
+- **Ordnen/Vergleichen:** `Handlungstreppe`, `Treppenvergleich`, `Figurenkarte`.
+- **Pflichtfrage:** `single-choice` mit drei Optionen, richtige Position wechselt, Ablenker aus demselben Text.
+- **Offen:** `open-task` mit 3–5 Kontrollpunkten und Musterlösung am Kapitelende.
+- `reason`-Vorlagen mit Platzhaltern in `src/data/`, sie nennen Signal oder Probe, nie die Lösung.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Selbst gezeichnete SVG in `src/images/` (Titelseite, Anzeigen, Storyboards, Kameraszenen), Lizenz CC0-1.0,
+Quelle „eigene Zeichnung“; Alt-Text beschreibt, ohne die Lösung zu verraten. Keine fremden Logos oder Fotos.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Fachbegriffe werden an öffentlichen Quellen geprüft (bpb, Vision Kino, Landesmedienzentren, Lehrpläne). Die Liste je
+Begriff folgt nach der Recherche und steht dann hier. Zitiert werden nur gemeinfreie Theatertexte.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Baustein in der Karte wählen. 2. Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `app.yaml` eintragen.
+3. Daten in `src/data/`, `scope` je Seite, `open-task` am Ende. 4. `npx vp build`, `npx --no -- lernapps check`.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.
