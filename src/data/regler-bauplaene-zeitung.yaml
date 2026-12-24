@@ -21,7 +21,7 @@
         name: "die Aufforderung „Probiert … aus“",
         gewicht: 2,
       }
-    - { stelle: detail, mit: " zusammen mit dem Förderverein für 900 Euro", name: "Einzelheit", gewicht: 0 }
+    - { stelle: detail, mit: " mit Geld vom Förderverein", name: "Einzelheit", gewicht: 0 }
 - botschaft: bus
   satz: "Die Verkehrsbetriebe streichen ab März{adverb} {adjektiv} Buslinie zum Waldbad{detail}.{zusatz}"
   fakt: "Wer streicht was ab wann?"
@@ -34,7 +34,7 @@
         name: "die Übertreibung „Schlimmer könnte es kaum kommen“",
         gewicht: 2,
       }
-    - { stelle: detail, mit: " wegen zu weniger Fahrgäste und hoher Kosten", name: "Einzelheit", gewicht: 0 }
+    - { stelle: detail, mit: ", weil pro Fahrt im Schnitt vier Menschen mitfahren", name: "Einzelheit", gewicht: 0 }
 - botschaft: buecherei
   satz: "Die Bücherei am Markt bekommt ab April{adverb} {adjektiv} Leseraum{detail}.{zusatz}"
   fakt: "Wer bekommt was ab wann?"
@@ -61,7 +61,7 @@
   fakt: "Wer hat was wann abgebaut?"
   signale:
     - { stelle: adverb, mit: " leider", name: "„leider“", gewicht: 1 }
-    - { stelle: adjektiv, ohne: "ein", mit: "ein herrliches", name: "„herrliches“", gewicht: 1 }
+    - { stelle: adjektiv, ohne: "ein", mit: "ein großartiges", name: "„großartiges“", gewicht: 1 }
     - {
         stelle: zusatz,
         mit: " Das darf so nicht bleiben!",
@@ -70,7 +70,7 @@
       }
     - { stelle: detail, mit: " nach einer Prüfung wegen morscher Balken", name: "Einzelheit", gewicht: 0 }
 - botschaft: enten
-  satz: "Der Stadtrat hat gestern{detail}{adverb} {adjektiv} Plan beschlossen, dass Enten im Rathaus wohnen dürfen.{zusatz}"
+  satz: "Der Stadtrat hat gestern{detail}{adverb} {adjektiv} Plan beschlossen, nach dem Enten im Rathaus wohnen dürfen.{zusatz}"
   fakt: "Wer hat was wann beschlossen?"
   signale:
     - { stelle: adverb, mit: " endlich", name: "„endlich“", gewicht: 1 }
@@ -81,4 +81,4 @@
         name: "der Superlativ „das Schönste“",
         gewicht: 2,
       }
-    - { stelle: detail, mit: " nach langer Debatte mit 9 zu 8 Stimmen", name: "Einzelheit", gewicht: 0 }
+    - { stelle: detail, mit: " nach zwei Stunden Debatte mit 9 zu 8 Stimmen", name: "Einzelheit", gewicht: 0 }
