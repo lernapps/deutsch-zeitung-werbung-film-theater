@@ -8,7 +8,8 @@ die Reportage macht ein wirkliches Ereignis miterlebbar. In Kapitel 2 geht es um
 Schlagzeile, Vorspann), die Ressorts und die Online-Zeitung. In Kapitel 3 geht es um Werbung: Teile einer Anzeige,
 sprachliche Mittel, informieren oder beeinflussen, Zielgruppe und Drehbuch. In Kapitel 4 geht es um Kamera:
 Einstellungsgrößen von Weit bis Detail und fünf Perspektiven. In Kapitel 5 geht es um Schnitt, Überblendung,
-Parallelmontage und Zeitraffung und um Ton im Bild oder aus dem Off.
+Parallelmontage und Zeitraffung und um Ton im Bild oder aus dem Off. In Kapitel 6 geht es darum, ein Buch mit
+seiner Verfilmung zu vergleichen und Änderungen begründet zu bewerten.
 
 ## Nachricht, Kommentar, Reportage
 
@@ -106,6 +107,23 @@ Zeitraffung zeigt einen langen Zeitraum in wenigen Bildern. Wirkungen sind mögl
 Im Film hört man Sprache, Geräusche und Musik. Ton im Bild hat eine sichtbare Quelle; Ton aus dem Off kommt von
 außerhalb des Bildes. Musik kann eine Stimmung nahelegen. Stille kann Spannung erzeugen. Ein Storyboard zeigt mit
 gezeichneten Feldern, welche Einstellungen folgen.
+
+## Buch und Film vergleichen
+
+### Das brauchst du hier
+
+Bei einem Jugendbuch helfen Handlung, Figuren, Ort und Zeit, um es zu verstehen und darüber zu sprechen.
+
+### Zwei Treppen
+
+Beim Vergleich von Buch und Film fragt man für jedes Ereignis: Ist es gleich, verändert, weggelassen oder
+hinzugefügt? Ein Film erzählt mit Bildern und Ton. Was im Buch erzählt wird, kann im Film gezeigt werden. Das ist
+dann dasselbe Ereignis, kein neues.
+
+### Änderungen bewerten
+
+Eine Änderung in der Verfilmung ist nicht automatisch gut oder schlecht. Ein Urteil nennt, was verändert ist, und
+begründet mit der Wirkung auf Handlung, Figur oder Spannung.
 
 ## Gehört nicht dazu
 

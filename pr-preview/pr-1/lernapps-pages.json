@@ -94,6 +94,25 @@
       "competencies": [
         "schnitt-montage-ton"
       ]
+    },
+    {
+      "path": "buchfilm/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/jugendbuch-lesen"
+    },
+    {
+      "path": "buchfilm/zwei-treppen/",
+      "title": "Zwei Treppen",
+      "competencies": [
+        "buch-und-film-vergleichen"
+      ]
+    },
+    {
+      "path": "buchfilm/aenderungen-bewerten/",
+      "title": "Änderungen bewerten",
+      "competencies": [
+        "buch-und-film-vergleichen"
+      ]
     }
   ]
 }
