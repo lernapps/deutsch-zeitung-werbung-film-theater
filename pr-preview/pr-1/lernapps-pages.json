@@ -14,6 +14,20 @@
       "competencies": [
         "nachricht-und-kommentar"
       ]
+    },
+    {
+      "path": "nachricht/nachricht-und-kommentar/",
+      "title": "Nachricht oder Kommentar?",
+      "competencies": [
+        "nachricht-und-kommentar"
+      ]
+    },
+    {
+      "path": "nachricht/reportage/",
+      "title": "Reportage",
+      "competencies": [
+        "reportage"
+      ]
     }
   ]
 }
