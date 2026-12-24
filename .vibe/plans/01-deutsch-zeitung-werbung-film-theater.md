@@ -274,7 +274,7 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
 - [x] Kapitel 4 Kamera: FilmKamera bauen; einstellungsgroessen, perspektive.
 - [x] Kapitel 5 Schnitt und Ton: Wiederholung, schnitt-und-montage, ton mit Storyboards.
 - [x] Kapitel 6 Buch und Film: Handlungstreppe und Figurenkarte kopieren, Treppenvergleich bauen; Wiederholung, zwei-treppen, aenderungen-bewerten.
-- [ ] Kapitel 7 Theater: Wiederholung, dramentext, erzaehlung-zu-szene.
+- [x] Kapitel 7 Theater: Wiederholung, dramentext, erzaehlung-zu-szene.
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

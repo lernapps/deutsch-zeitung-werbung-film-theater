@@ -24,3 +24,31 @@
     - { id: stimmen, frage: Wer kommt zu Wort?, merksatz: "Beteiligte, oft wörtlich." }
     - { id: zeit, frage: In welcher Zeitform?, merksatz: "Oft im Präsens." }
     - { id: wechsel, frage: Was wechselt sich ab?, merksatz: "Nahe Szenen und Hintergrundwissen." }
+- id: drama
+  name: Drama
+  zeichen: "■"
+  merkmale:
+    - {
+        id: rede,
+        frage: "Wie erfährt man, was geschieht?",
+        merksatz: "Figuren sprechen, ihre Rede steht hinter dem Namen.",
+      }
+    - {
+        id: hinweise,
+        frage: "Was steht außer der Rede da?",
+        merksatz: "Regieanweisungen: was man tut, sieht oder hört.",
+      }
+    - { id: aufbau, frage: "Wie ist der Text gegliedert?", merksatz: "In Szenen und oft in Akte (Aufzüge)." }
+    - { id: ziel, frage: "Wofür ist er gemacht?", merksatz: "Zum Spielen auf einer Bühne." }
+- id: erzaehlung
+  name: Erzählung
+  zeichen: "◆"
+  merkmale:
+    - {
+        id: rede,
+        frage: "Wie erfährt man, was geschieht?",
+        merksatz: "Eine Erzählstimme berichtet, Figuren reden auch.",
+      }
+    - { id: innen, frage: "Woher weiß man, was Figuren denken?", merksatz: "Die Erzählstimme kann es einfach sagen." }
+    - { id: aufbau, frage: "Wie ist der Text gegliedert?", merksatz: "Oft in Absätze und Kapitel." }
+    - { id: ziel, frage: "Wofür ist er gemacht?", merksatz: "Zum Lesen oder Vorlesen." }

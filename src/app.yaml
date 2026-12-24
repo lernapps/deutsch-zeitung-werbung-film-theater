@@ -8,7 +8,7 @@ intro: |
   Entscheidungen zu erkennen: wo ein Text informiert und wo er wertet, wie Werbung beeinflusst, wohin die Kamera
   schaut und wie ein Drama gebaut ist. Alle Zeitungen, Marken, Filme und Personen sind erfunden.
 languages: [de]
-chapters: [nachricht, zeitung, werbung, kamera, schnitt, buchfilm]
+chapters: [nachricht, zeitung, werbung, kamera, schnitt, buchfilm, theater]
 sources:
   - title: Lernlandkarte Deutsch (lernapps.net)
     url: https://lernapps.net/apps/map/deutsch/
@@ -23,7 +23,8 @@ scope:
     sprachliche Mittel, informieren oder beeinflussen, Zielgruppe und Drehbuch. In Kapitel 4 geht es um Kamera:
     Einstellungsgrößen von Weit bis Detail und fünf Perspektiven. In Kapitel 5 geht es um Schnitt, Überblendung,
     Parallelmontage und Zeitraffung und um Ton im Bild oder aus dem Off. In Kapitel 6 geht es darum, ein Buch mit
-    seiner Verfilmung zu vergleichen und Änderungen begründet zu bewerten.
+    seiner Verfilmung zu vergleichen und Änderungen begründet zu bewerten. In Kapitel 7 geht es um Figurenrede,
+    Regieanweisung, Monolog und Dialog und darum, eine Erzählung in eine Szene zu verwandeln.
   out:
     - Einen Kommentar oder eine Reportage als längeren Text bewerten oder benoten
     - Argumentationen untersuchen, Falschmeldungen prüfen, Manipulation durch Sprache

@@ -1,4 +1,4 @@
-# Sortier-Runden: Ressorts, Werbesprache, Schnitt und Ton. Alles erfunden. JSON ist gültiges YAML.
+# Sortier-Runden: Ressorts, Werbesprache, Schnitt, Ton, Drama. Alles erfunden. JSON ist gültiges YAML.
 [
   {
     "id": "ressorts",
@@ -349,6 +349,84 @@
           "hinweis": "Sieht man, was das Geräusch macht?",
           "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
           "grenzfall": "Das Gewitter ist nicht im Bild, aber es gehört zur Welt der Geschichte. Man sagt dazu auch: Ton aus dem Off.",
+        },
+      ],
+  },
+  {
+    "id": "drama",
+    "auftrag": "Was ist das im Dramentext?",
+    "faecher":
+      [
+        { "id": "figurenname", "name": "Figurenname" },
+        { "id": "figurenrede", "name": "Figurenrede" },
+        { "id": "regie", "name": "Regieanweisung" },
+      ],
+    "karten":
+      [
+        {
+          "id": "fn1",
+          "text": "{n}",
+          "fach": "figurenname",
+          "hinweis": "Sagt das jemand, oder steht dort, wer spricht?",
+          "woerter": [{ "name": "n", "werte": "MIA|JONAS|FRAU BRANDT|OPA" }],
+        },
+        {
+          "id": "fn2",
+          "text": "{n}, {m}",
+          "fach": "figurenname",
+          "hinweis": "Wird hier etwas gesprochen?",
+          "woerter":
+            [
+              { "name": "n", "werte": "EMIL|LINA" },
+              { "name": "m", "werte": "Klassensprecher|Hausmeister|die Nachbarin" },
+            ],
+        },
+        {
+          "id": "fr1",
+          "text": "„Hast du den Schlüssel {wo} gesehen?“",
+          "fach": "figurenrede",
+          "hinweis": "Würde man diesen Satz auf der Bühne hören?",
+          "woerter": [{ "name": "wo", "werte": "im Keller|in der Aula|am Fenster" }],
+        },
+        {
+          "id": "fr2",
+          "text": "„Ich komme nicht mit. Das ist mein letztes Wort.“",
+          "fach": "figurenrede",
+          "hinweis": "Spricht hier jemand?",
+        },
+        {
+          "id": "fr3",
+          "text": "„Geh {ziel}, aber beeil dich!“",
+          "fach": "figurenrede",
+          "hinweis": "Ist das ein Satz, den eine Figur sagt?",
+          "woerter": [{ "name": "ziel", "werte": "schon|nach Hause|zur Probe" }],
+        },
+        { "id": "ra1", "text": "(flüstert)", "fach": "regie", "hinweis": "Wird dieses Wort mitgesprochen?" },
+        {
+          "id": "ra2",
+          "text": "({wer} setzt sich auf den Stuhl und schaut zur Tür.)",
+          "fach": "regie",
+          "hinweis": "Spricht hier jemand, oder wird gesagt, was zu tun ist?",
+          "woerter": [{ "name": "wer", "werte": "Mia|Jonas|Emil" }],
+        },
+        {
+          "id": "ra3",
+          "text": "Die Aula am Abend. Nur die Notbeleuchtung brennt.",
+          "fach": "regie",
+          "hinweis": "Sagt das eine Figur, oder beschreibt es die Bühne?",
+        },
+        {
+          "id": "ra4",
+          "text": "(Das Licht geht langsam aus.)",
+          "fach": "regie",
+          "hinweis": "Wird das gesprochen oder auf der Bühne gemacht?",
+        },
+        {
+          "id": "gr1",
+          "text": "Ein Telefon klingelt dreimal.",
+          "fach": "regie",
+          "hinweis": "Sagt das eine Figur?",
+          "grenzfall": "Es klingt wie ein gesprochener Satz, aber niemand sagt ihn: Es ist ein Hinweis, was man hört.",
         },
       ],
   },

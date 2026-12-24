@@ -169,4 +169,75 @@
     "zeigt":
       [{ "gattung": "reportage", "merkmal": "wechsel", "grund": "Nach den nahen Szenen folgt Hintergrundwissen." }],
   },
+  {
+    "id": "d-name",
+    "text": "Vor jedem gesprochenen Satz steht der Name der Figur.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "rede", "grund": "So schreibt man die Figurenrede." }],
+    "unterschied": "Namen vor der Rede gehören zum Drama.",
+    "art": "merkmal",
+  },
+  {
+    "id": "d-regie",
+    "text": "In Klammern steht, was eine Figur tut, etwa „(leise)“.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "hinweise", "grund": "Das ist eine Regieanweisung." }],
+    "unterschied": "Regieanweisungen gehören zum Drama.",
+    "art": "merkmal",
+  },
+  {
+    "id": "d-szene",
+    "text": "Der Text ist in Szenen und Aufzüge geteilt.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "aufbau", "grund": "So ist ein Drama gegliedert." }],
+    "unterschied": "Szenen und Aufzüge gehören zum Drama.",
+    "art": "merkmal",
+  },
+  {
+    "id": "d-buehne",
+    "text": "Er ist dafür gemacht, auf einer Bühne gespielt zu werden.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "ziel", "grund": "Ein Drama ist zum Spielen da." }],
+    "unterschied": "Gespielt zu werden ist das Ziel des Dramas.",
+    "art": "merkmal",
+  },
+  {
+    "id": "e-stimme",
+    "text": "Eine Erzählstimme berichtet, was geschieht.",
+    "zeigt": [{ "gattung": "erzaehlung", "merkmal": "rede", "grund": "Die Erzählstimme führt durch den Text." }],
+    "unterschied": "Eine Erzählstimme hat die Erzählung.",
+    "art": "merkmal",
+  },
+  {
+    "id": "e-innen",
+    "text": "Man erfährt ohne Weiteres, was eine Figur heimlich denkt.",
+    "zeigt": [{ "gattung": "erzaehlung", "merkmal": "innen", "grund": "Die Erzählstimme kann Gedanken sagen." }],
+    "unterschied": "Im Drama muss man Gedanken aussprechen oder zeigen.",
+    "art": "merkmal",
+  },
+  {
+    "id": "e-kapitel",
+    "text": "Der Text ist in Absätze und Kapitel gegliedert.",
+    "zeigt": [{ "gattung": "erzaehlung", "merkmal": "aufbau", "grund": "So ist eine Erzählung oft aufgebaut." }],
+    "unterschied": "Kapitel gehören eher zur Erzählung.",
+    "art": "merkmal",
+  },
+  {
+    "id": "de-figuren",
+    "text": "Darin handeln Figuren.",
+    "zeigt":
+      [
+        { "gattung": "drama", "merkmal": "rede", "grund": "Figuren handeln im Drama." },
+        { "gattung": "erzaehlung", "merkmal": "rede", "grund": "Figuren handeln in der Erzählung." },
+      ],
+    "unterschied": "Figuren gibt es in beiden.",
+    "art": "merkmal",
+  },
+  {
+    "id": "de-konflikt",
+    "text": "Es kann einen Konflikt geben, der sich zuspitzt.",
+    "zeigt":
+      [
+        { "gattung": "drama", "merkmal": "aufbau", "grund": "Auch Dramen haben Konflikte." },
+        { "gattung": "erzaehlung", "merkmal": "aufbau", "grund": "Auch Erzählungen haben Konflikte." },
+      ],
+    "unterschied": "Konflikt und Spannung gibt es in beiden.",
+    "art": "merkmal",
+  },
 ]
