@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: deutsch-zeitung-werbung-film-theater, first version
@@ -268,7 +268,7 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Ja, die anderen Seiten folgen diesem Muster. (Orchestrator) Sortieren nach Länge unter 15 % bringen.
-- [ ] Kapitel 1 fertig: Steckbrief kopieren; Wiederholung, nachricht-und-kommentar, reportage.
+- [x] Kapitel 1 fertig: Steckbrief kopieren; Wiederholung, nachricht-und-kommentar, reportage.
 - [ ] Kapitel 2 Zeitung: Sortieren kopieren und um Bauplan erweitern; titelseite mit gezeichneter Titelseite, ressorts-und-online.
 - [ ] Kapitel 3 Werbung: Wiederholung, anzeige, wirkung-und-spot mit gezeichneten Anzeigen.
 - [ ] Kapitel 4 Kamera: FilmKamera bauen; einstellungsgroessen, perspektive.

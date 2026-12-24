@@ -1,0 +1,26 @@
+# K-06 Gattungs-Steckbriefe dieser App. Merkmal-ids sind über die Blätter gleich.
+- id: nachricht
+  name: Nachricht
+  zeichen: "◆"
+  merkmale:
+    - { id: anfang, frage: Was steht am Anfang?, merksatz: "Die Antworten auf Wer, was, wann, wo." }
+    - { id: ordnung, frage: Wie ist sie geordnet?, merksatz: "Das Wichtigste zuerst, Einzelheiten danach." }
+    - { id: urteil, frage: Wertet sie?, merksatz: "Nein, sie berichtet ohne die Meinung der Schreibenden." }
+    - { id: stimmen, frage: Wessen Meinung kommt vor?, merksatz: "Nur berichtet: Wer etwas gesagt hat." }
+- id: kommentar
+  name: Kommentar
+  zeichen: "▲"
+  merkmale:
+    - { id: stimmen, frage: Wessen Meinung steht darin?, merksatz: "Die einer namentlich genannten Person." }
+    - { id: begruendung, frage: Wie wird die Meinung gestützt?, merksatz: "Mit Begründungen." }
+    - { id: urteil, frage: Wertet er?, merksatz: "Ja, er sagt, was gut oder schlecht ist." }
+    - { id: anlass, frage: Worum geht es?, merksatz: "Um ein aktuelles Ereignis oder Thema." }
+- id: reportage
+  name: Reportage
+  zeichen: "●"
+  merkmale:
+    - { id: anfang, frage: Wie beginnt sie?, merksatz: "Oft mit einer Szene, die man sich vorstellen kann." }
+    - { id: eindruecke, frage: Was erlebt man mit?, merksatz: "Was vor Ort zu sehen, zu hören und zu riechen ist." }
+    - { id: stimmen, frage: Wer kommt zu Wort?, merksatz: "Beteiligte, oft wörtlich." }
+    - { id: zeit, frage: In welcher Zeitform?, merksatz: "Oft im Präsens." }
+    - { id: wechsel, frage: Was wechselt sich ab?, merksatz: "Nahe Szenen und Hintergrundwissen." }

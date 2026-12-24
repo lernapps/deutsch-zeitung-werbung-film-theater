@@ -41,3 +41,5 @@
   text: "Verschiebe die Sätze, bis die Reihenfolge stimmt."
 - id: gesucht-anders
   text: "Gesucht ist eine andere Stufe."
+- id: stufe-benannt
+  text: "Stufe {nr} von {von}, die Mitte, wo die {mitte} liegt"
