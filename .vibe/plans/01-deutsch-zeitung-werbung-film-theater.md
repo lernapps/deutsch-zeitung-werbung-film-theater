@@ -316,8 +316,9 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+      Creator: Alles darf nach den letzten Überarbeitungen nach Fable Review Live gehen (vom Orchestrator weitergegeben)
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
 - [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
@@ -343,13 +344,15 @@ Erfundene Namen; absurde Sätze nur in generierten Übungen.
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
-Commit bis zum Checkpoint „publish“. Bestätigt: Recherche, Plan, Musterseite. Noch nicht veröffentlicht.
+Commit; bestätigt: Recherche, Plan, Musterseite, Veröffentlichen. PR #1 ist in `main` (ea7e8c9). Den Lauf „Pages“ und den
+Katalogeintrag übernimmt der Orchestrator; dass die App unter ihrer Adresse erscheint, ist hier nicht geprüft.
 
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
-Eine Antwort an Stelle des Creators (Orchestrator): Musterseite bestätigt, Ordnen nach Länge unter 15 % bringen.
+Zwei, beide über den Orchestrator: Musterseite bestätigt (Ordnen nach Länge unter 15 % bringen); Veröffentlichen
+bestätigt („Reportage in der Mitte“ mit Erklärung ist in Ordnung).
 
 ### Where I had to guess
 
