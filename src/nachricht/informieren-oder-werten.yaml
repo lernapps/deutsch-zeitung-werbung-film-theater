@@ -54,9 +54,14 @@ blocks:
       - type: text
         text: |
           Toms Wörter „endlich“ und „toll“ sagen nichts über den Radweg, was man nachsehen könnte. Sie sagen etwas über
-          Tom. Ob ein Satz so etwas tut, prüfst du mit der **Zeugenprobe**: Stell dir viele Zeugen vor, die alles gesehen
-          haben. Würde jeder den Satz genauso sagen? Dann informiert er. Sagt ihn nur, wer es so sieht, dann wertet er.
-
+          Tom. Ob ein Satz so etwas tut, prüfst du mit einer Probe.
+      - type: definition
+        term: Zeugenprobe
+        explanation:
+          "Stell dir viele Zeugen vor, die alles gesehen haben. Würde jeder den Satz genauso sagen? Dann informiert er.
+          Sagt ihn nur, wer es so sieht, dann wertet er."
+      - type: text
+        text: |
           Verraten wird eine Wertung oft durch ein wertendes Adjektiv (ein **kluger** Plan), durch Wörter wie
           **endlich**, **leider** oder **zum Glück**, durch eine Übertreibung (die **beste** Idee des Jahres; so eine höchste Steigerung heißt Superlativ), durch eine
           Aufforderung (**Kommt alle!**) oder durch einen Satz, der sagt, was sein **sollte**. Diese Wörter sind aber nur

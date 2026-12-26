@@ -89,7 +89,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Im Buch:** Ihrem Bruder vertraut Jonna nur halb. Sie möchte wissen, was ihr Opa am See gesucht hat, doch sie ist vorsichtig und überlegt lange. Ihre Haare sind zu einem dicken Zopf geflochten.
+              **Im Buch:** Ihrem Bruder vertraut Jonna nur halb. Sie möchte wissen, was ihr Opa am See gesucht hat, doch sie überlegt lange. Bei jedem Knarren auf dem Dachboden bleibt sie stehen und lauscht erst. Ihre Haare sind zu einem dicken Zopf geflochten.
 
               **Im Film:** Jonna hat kurze Haare und trägt eine gelbe Regenjacke. Sie ist mutig und rudert trotz Gewitter. Sie will die Briefe allein lesen. Ihren Bruder lässt sie zu Hause.
       - type: vue-component

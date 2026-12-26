@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -36,9 +36,10 @@ Jede Seite sagt, wozu sie da ist, lässt zuerst etwas selbst bemerken und endet 
 - Keine neuen Bausteine, keine neuen Sachfakten; neue Texte sind ausgedacht.
 - `scope` bleibt (offene Aufgaben); je Seite an den neuen Inhalt angeglichen.
 - Fehlermeldungen von Steckbrief, Handlungstreppe und Treppenvergleich nennen keine Begründung mehr, sondern eine Probefrage (Fund der Fable-Prüfung).
-- Offen gelassen (Kleinigkeiten der Fable-Prüfung): Steckbrief-Runde mischt zwei Reportagen; Titelseiten-Fund lässt „das Foto“ nicht zu; kleine Schrift in der nummerierten Anzeige bei 360 px.
-- Nach der zweiten Fable-Runde offen: „Figurenkarte Buch“ ist leicht; Glossar ohne einige erklärte Wörter (z. B. Zeugenprobe, Drehbuch); Markierübung sagt bei einem falschen Satz nur „passt nicht“ (Baustein); ungeprüft, ob die Film-Quellen „Zeitraffung“ oder „Zeitraffer“ sagen; Konsolenmeldung „Hydration … mismatches“ auf der Selbsteinschätzung.
+- Offen gelassen (Kleinigkeiten der Fable-Prüfung): Titelseiten-Fund lässt „das Foto“ nicht zu; kleine Schrift in der nummerierten Anzeige bei 360 px.
+- Nach der zweiten Fable-Runde offen: Markierübung sagt bei einem falschen Satz nur „passt nicht“ (Baustein); Konsolenmeldung „Hydration … mismatches“ auf der Selbsteinschätzung.
 - Kein `lernapps update` (installiert 0.27.1, neu wäre 0.27.2): Vorlage und Werkzeug sind nicht Teil dieser Überarbeitung.
+- Abschluss-PR auf Branch `ueberarbeitung-abschluss` (Auftrag des Orchestrators, nach dem Merge von PR 4).
 - Lern- und Fachprüfung macht eine gemeinsame Fable-Prüfung (Vorgabe: Fable prüft zuletzt), nicht zwei Unter-Agenten.
 
 ## Notes
@@ -167,11 +168,12 @@ page, which a link. -->
 - [x] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
 - [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+      Creator: Orchestrator: „Ja, hak 'Musterseite zeigen' mit meinem 'ohne Zwischenstopp' ab.“
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -182,20 +184,21 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Creator, weitergegeben vom Orchestrator: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“; Orchestrator: „Gemergt (PR #4).“
+- [x] (skipped: Den Merge von PR 4 nach main hat der Orchestrator gemacht; der Pages-Lauf auf main war erfolgreich) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Titel, Klassenstufen und Zusammenfassung des Eintrags bleiben gleich) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Kein Push auf main durch diese Session; der Plan kommt mit dem Abschluss-PR 5) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: entry unchanged) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -207,11 +210,11 @@ page, which a link. -->
 
 ### Phases reached
 
-Explore und Plan bestätigt, Code gebaut und geprüft. Offen im Plan: der Zwischenstopp „Musterseite“ (nicht gezeigt, Auftrag war ohne Zwischenstopp; nicht selbst abgehakt), dahinter Inhaltsleitfaden, Check, Bildschirme und Commit-Aufgaben (Arbeit dazu ist getan, außer Veröffentlichen).
+Explore, Plan, Code bestätigt und geprüft; Commit: veröffentlicht durch Merge von PR 4 (Orchestrator, mit Auftrag des Creators: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“).
 
 ### Creator turns after the plan
 
-Eine Antwort nach der Bestätigung: die Planantwort mit der Änderung zur offenen Aufgabe Buch und Film; keine weiteren (Stand Ende Code).
+Zwei: die Planantwort mit der Änderung zur offenen Aufgabe Buch und Film; nach dem Merge der Auftrag für diesen Abschluss (Figurenkarte, Glossar, Reportage-Steckbrief, Zeitraffer).
 
 ### Where I had to guess
 
