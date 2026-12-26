@@ -112,7 +112,7 @@ blocks:
           gattung: reportage
           anzahl: 5
           texte:
-            aufgabe: "Sortiere die Karten in den Steckbrief ({a}). Tippe eine Karte und dann ein Feld an."
+            aufgabe: "Die Sätze stammen aus einem Text über den neuen Trinkbrunnen. Sortiere sie in den Steckbrief ({a}). Tippe eine Karte und dann ein Feld an."
             beide: beide
             ablegen: hier ablegen
             vorrat: Karten
@@ -128,7 +128,7 @@ blocks:
             - answer:
                 r2-szene: anfang
                 r2-wechsel: wechsel
-                r-sinne: eindruecke
+                r2-sinne: eindruecke
                 r2-zitat: stimmen
                 r2-zeit: zeit
               seed: 1
@@ -136,7 +136,7 @@ blocks:
             - answer:
                 r2-szene: eindruecke
                 r2-wechsel: wechsel
-                r-sinne: eindruecke
+                r2-sinne: eindruecke
                 r2-zitat: stimmen
                 r2-zeit: zeit
               seed: 1

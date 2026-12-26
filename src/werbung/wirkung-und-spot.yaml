@@ -173,8 +173,11 @@ blocks:
     id: drehbuch
     title: Ein Spot im Drehbuch
     blocks:
+      - type: definition
+        term: Drehbuch
+        explanation: "Der Plan für einen Film: Er sagt für jede Szene, was man sieht und was man hört."
       - type: text
-        text: "Damit beim Dreh alle wissen, was zu tun ist, schreibt man vorher auf, was man in jeder Szene sieht und hört. So sieht das aus:"
+        text: "Ein Drehbuch schreibt man vor dem Dreh, damit alle wissen, was zu tun ist. So sieht das aus:"
       - type: table
         caption: Was sieht und hört man in diesem Spot?
         header: [Szene und Bild, Ton]

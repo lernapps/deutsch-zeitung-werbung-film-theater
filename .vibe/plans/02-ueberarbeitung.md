@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -36,9 +36,10 @@ Jede Seite sagt, wozu sie da ist, lässt zuerst etwas selbst bemerken und endet 
 - Keine neuen Bausteine, keine neuen Sachfakten; neue Texte sind ausgedacht.
 - `scope` bleibt (offene Aufgaben); je Seite an den neuen Inhalt angeglichen.
 - Fehlermeldungen von Steckbrief, Handlungstreppe und Treppenvergleich nennen keine Begründung mehr, sondern eine Probefrage (Fund der Fable-Prüfung).
-- Offen gelassen (Kleinigkeiten der Fable-Prüfung): Steckbrief-Runde mischt zwei Reportagen; Titelseiten-Fund lässt „das Foto“ nicht zu; kleine Schrift in der nummerierten Anzeige bei 360 px.
-- Nach der zweiten Fable-Runde offen: „Figurenkarte Buch“ ist leicht; Glossar ohne einige erklärte Wörter (z. B. Zeugenprobe, Drehbuch); Markierübung sagt bei einem falschen Satz nur „passt nicht“ (Baustein); ungeprüft, ob die Film-Quellen „Zeitraffung“ oder „Zeitraffer“ sagen; Konsolenmeldung „Hydration … mismatches“ auf der Selbsteinschätzung.
+- Offen gelassen (Kleinigkeiten der Fable-Prüfung): Titelseiten-Fund lässt „das Foto“ nicht zu; kleine Schrift in der nummerierten Anzeige bei 360 px.
+- Nach der zweiten Fable-Runde offen: Markierübung sagt bei einem falschen Satz nur „passt nicht“ (Baustein); Konsolenmeldung „Hydration … mismatches“ auf der Selbsteinschätzung.
 - Kein `lernapps update` (installiert 0.27.1, neu wäre 0.27.2): Vorlage und Werkzeug sind nicht Teil dieser Überarbeitung.
+- Abschluss-PR auf Branch `ueberarbeitung-abschluss` (Auftrag des Orchestrators, nach dem Merge von PR 4).
 - Lern- und Fachprüfung macht eine gemeinsame Fable-Prüfung (Vorgabe: Fable prüft zuletzt), nicht zwei Unter-Agenten.
 
 ## Notes
@@ -167,11 +168,12 @@ page, which a link. -->
 - [x] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
 - [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+      Creator: Orchestrator: „Ja, hak 'Musterseite zeigen' mit meinem 'ohne Zwischenstopp' ab.“
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -207,11 +209,11 @@ page, which a link. -->
 
 ### Phases reached
 
-Explore und Plan bestätigt, Code gebaut und geprüft. Offen im Plan: der Zwischenstopp „Musterseite“ (nicht gezeigt, Auftrag war ohne Zwischenstopp; nicht selbst abgehakt), dahinter Inhaltsleitfaden, Check, Bildschirme und Commit-Aufgaben (Arbeit dazu ist getan, außer Veröffentlichen).
+Explore, Plan, Code bestätigt und geprüft; Commit: veröffentlicht durch Merge von PR 4 (Orchestrator, mit Auftrag des Creators: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“).
 
 ### Creator turns after the plan
 
-Eine Antwort nach der Bestätigung: die Planantwort mit der Änderung zur offenen Aufgabe Buch und Film; keine weiteren (Stand Ende Code).
+Zwei: die Planantwort mit der Änderung zur offenen Aufgabe Buch und Film; nach dem Merge der Auftrag für diesen Abschluss (Figurenkarte, Glossar, Reportage-Steckbrief, Zeitraffer).
 
 ### Where I had to guess
 

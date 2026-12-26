@@ -47,6 +47,9 @@ Vorbild: Kapitel „Wandel“ in lernapps/deutsch-sprache-und-wirkung. Jede Inha
 
 - Rückmeldungen der Komponenten (Vorlagen in den Seiten) stellen eine Probefrage; sie setzen nicht den `grund` aus den
   Daten ein, weil er die Lösung nennt.
+- Steckbrief-Karten mit Textstellen stammen je Gattung aus einem Text; die Aufgabe nennt ihn.
+- Film: „Zeitraffung“ ist das Erzählmittel (wenige Bilder), „Zeitraffer“ die beschleunigte Darstellung (DWDS,
+  https://www.dwds.de/wb/Zeitraffer, gelesen 2026-12-26).
 - Keine Klassen wie „8b“ in Texten: AG, Team oder Schülerin statt Klassenbezeichnung.
 - Wiederholungen (`das-brauchst-du`) beginnen mit einem Satz zum Wozu.
 - Geschichte: Die Klasse macht eine Medienwoche. Alle Orte, Personen, Zeitungen, Marken, Produkte und Filme sind

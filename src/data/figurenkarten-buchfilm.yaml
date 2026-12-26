@@ -9,7 +9,12 @@
         text: "Ihre Haare sind zu einem dicken Zopf geflochten.",
         grund: "Den Zopf kann man sehen.",
       }
-    - { id: j2, feld: eigenschaften, text: "Sie ist vorsichtig und überlegt lange.", grund: "Das sagt, wie sie ist." }
+    - {
+        id: j2,
+        feld: eigenschaften,
+        text: "Bei jedem Knarren auf dem Dachboden bleibt sie stehen und lauscht erst.",
+        grund: "Man kann es sehen, aber es zeigt, wie sie ist, nicht wie sie aussieht.",
+      }
     - {
         id: j3,
         feld: wuensche,
