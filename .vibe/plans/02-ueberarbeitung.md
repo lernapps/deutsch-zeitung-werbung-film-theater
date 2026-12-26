@@ -163,10 +163,10 @@ page, which a link. -->
 - [x] Kapitel 6 Buch und Film umbauen (ich selbst)
 - [x] Kapitel 7 Theater umbauen (ich selbst)
 <!-- tasks: slices (7 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
@@ -207,12 +207,15 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Explore und Plan bestätigt, Code gebaut und geprüft. Offen im Plan: der Zwischenstopp „Musterseite“ (nicht gezeigt, Auftrag war ohne Zwischenstopp; nicht selbst abgehakt), dahinter Inhaltsleitfaden, Check, Bildschirme und Commit-Aufgaben (Arbeit dazu ist getan, außer Veröffentlichen).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Eine Antwort nach der Bestätigung: die Planantwort mit der Änderung zur offenen Aufgabe Buch und Film; keine weiteren (Stand Ende Code).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Umfang: alle 15 Inhaltsseiten umgebaut.
+- Ein Prüfer (Fable) macht Lern- und Fachprüfung in zwei Runden; Fachprüfung aus eigenem Wissen, Quellen nicht neu geöffnet.
+- Ein Sammel-Abhaken mehrerer Plan-Aufgaben wurde vom Berechtigungsschutz abgelehnt, weil Prüfungen noch fehlten; danach einzeln und erst nach der Arbeit abgehakt.
+- Der Inhalt entstand, bevor die Regeln zu Fragen noch einmal ganz gelesen waren.
