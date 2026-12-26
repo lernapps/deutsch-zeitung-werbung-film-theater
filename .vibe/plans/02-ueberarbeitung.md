@@ -34,7 +34,11 @@ Jede Seite sagt, wozu sie da ist, lässt zuerst etwas selbst bemerken und endet 
 - Alle 15 Inhaltsseiten werden umgebaut, die 5 Wiederholungen bekommen einen Wozu-Satz: keine Inhaltsseite erfüllt Nachtrag 7 A1.
 - Branch `ueberarbeitung` statt `increment/02-…` (Auftrag des Orchestrators).
 - Keine neuen Bausteine, keine neuen Sachfakten; neue Texte sind ausgedacht.
-- `scope` bleibt (offene Aufgaben).
+- `scope` bleibt (offene Aufgaben); je Seite an den neuen Inhalt angeglichen.
+- Fehlermeldungen von Steckbrief, Handlungstreppe und Treppenvergleich nennen keine Begründung mehr, sondern eine Probefrage (Fund der Fable-Prüfung).
+- Offen gelassen (Kleinigkeiten der Fable-Prüfung): Steckbrief-Runde mischt zwei Reportagen; Zuordnung „Begriffe“ im Drama überschneidet sich mit der Sortierung; Titelseiten-Fund lässt „das Foto“ nicht zu; kleine Schrift in der nummerierten Anzeige bei 360 px.
+- Kein `lernapps update` (installiert 0.27.1, neu wäre 0.27.2): Vorlage und Werkzeug sind nicht Teil dieser Überarbeitung.
+- Lern- und Fachprüfung macht eine gemeinsame Fable-Prüfung (Vorgabe: Fable prüft zuletzt), nicht zwei Unter-Agenten.
 
 ## Notes
 
@@ -145,18 +149,18 @@ page, which a link. -->
 - [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
 - [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Kapitel 1 Nachricht nach Nachtrag 7 umbauen (ich selbst)
-- [ ] Kapitel 2 Zeitung umbauen (ich selbst)
-- [ ] Kapitel 3 Werbung umbauen (ich selbst)
-- [ ] Kapitel 4 Kamera umbauen (ich selbst)
-- [ ] Kapitel 5 Schnitt und Ton umbauen (ich selbst)
-- [ ] Kapitel 6 Buch und Film umbauen (ich selbst)
-- [ ] Kapitel 7 Theater umbauen (ich selbst)
+- [x] Kapitel 1 Nachricht nach Nachtrag 7 umbauen (ich selbst)
+- [x] Kapitel 2 Zeitung umbauen (ich selbst)
+- [x] Kapitel 3 Werbung umbauen (ich selbst)
+- [x] Kapitel 4 Kamera umbauen (ich selbst)
+- [x] Kapitel 5 Schnitt und Ton umbauen (ich selbst)
+- [x] Kapitel 6 Buch und Film umbauen (ich selbst)
+- [x] Kapitel 7 Theater umbauen (ich selbst)
 <!-- tasks: slices (7 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
