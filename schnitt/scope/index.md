@@ -8,7 +8,8 @@ Ein Hörspiel erzählt mit Stimmen, Geräuschen, Musik und Stille. Im Film komme
 
 Ein Schnitt setzt ein Bild direkt an das nächste. Eine Überblendung lässt ein Bild weich in das nächste übergehen.
 Eine Parallelmontage zeigt im Wechsel zwei Handlungen, die zur gleichen Zeit geschehen oder zusammengehören. Eine
-Zeitraffung zeigt einen langen Zeitraum in wenigen Bildern. Wirkungen sind möglich, keine Regeln.
+Zeitraffung zeigt einen langen Zeitraum in wenigen Bildern.
+Beim Zeitraffer laufen die Abläufe selbst beschleunigt ab. Wirkungen sind möglich, keine Regeln.
 
 ## Ton im Film
 

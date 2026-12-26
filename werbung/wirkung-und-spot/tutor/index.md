@@ -89,7 +89,9 @@ Bilder und Reihenfolge lenken dich, Wörter tun es auch. Auf dem Regler siehst d
 
 ### Ein Spot im Drehbuch
 
-Damit beim Dreh alle wissen, was zu tun ist, schreibt man vorher auf, was man in jeder Szene sieht und hört. So sieht das aus:
+- **Drehbuch**: Der Plan für einen Film: Er sagt für jede Szene, was man sieht und was man hört.
+
+Ein Drehbuch schreibt man vor dem Dreh, damit alle wissen, was zu tun ist. So sieht das aus:
 
 Was sieht und hört man in diesem Spot?:
 - Szene und Bild | Ton

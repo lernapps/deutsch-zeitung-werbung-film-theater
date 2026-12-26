@@ -77,7 +77,7 @@ meist aus mehreren Schnitten.
 
 - **Parallelmontage**: Zwei Handlungen werden im Wechsel gezeigt, oft um Spannung zu erzeugen.
 
-- **Zeitraffung**: Ein langer Zeitraum wird in wenigen Bildern gezeigt.
+- **Zeitraffung**: Ein langer Zeitraum wird in wenigen Bildern gezeigt. Laufen die Bilder selbst beschleunigt ab, heißt das Zeitraffer.
 
 - **Schuss und Gegenschuss**: Im Gespräch zeigt die Kamera abwechselnd die eine und die andere Person.
 

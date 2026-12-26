@@ -64,8 +64,9 @@ für eine Tatsache. Und wenn du es in fremden Texten nicht erkennst, übernimmst
 - **werten**: Zeigen, wie jemand etwas findet, zum Beispiel gut, schlecht oder zu spät, oder dazu drängen, es auch so zu sehen.
 
 Toms Wörter „endlich“ und „toll“ sagen nichts über den Radweg, was man nachsehen könnte. Sie sagen etwas über
-Tom. Ob ein Satz so etwas tut, prüfst du mit der **Zeugenprobe**: Stell dir viele Zeugen vor, die alles gesehen
-haben. Würde jeder den Satz genauso sagen? Dann informiert er. Sagt ihn nur, wer es so sieht, dann wertet er.
+Tom. Ob ein Satz so etwas tut, prüfst du mit einer Probe.
+
+- **Zeugenprobe**: Stell dir viele Zeugen vor, die alles gesehen haben. Würde jeder den Satz genauso sagen? Dann informiert er. Sagt ihn nur, wer es so sieht, dann wertet er.
 
 Verraten wird eine Wertung oft durch ein wertendes Adjektiv (ein **kluger** Plan), durch Wörter wie
 **endlich**, **leider** oder **zum Glück**, durch eine Übertreibung (die **beste** Idee des Jahres; so eine höchste Steigerung heißt Superlativ), durch eine
