@@ -5,10 +5,40 @@ scope: |
   Eine Erzählung wird durch eine Erzählstimme berichtet. Im Drama sprechen und handeln die Figuren selbst; was sie denken,
   muss gesagt oder gezeigt werden. Beim Umschreiben wird aus dem Erzählersatz eine Regieanweisung oder eine Rede.
 blocks:
+  - type: text
+    text: |
+      Du weißt, wie ein Dramentext gebaut ist. Jetzt wollt ihr für die Medienwoche selbst eine Szene spielen, aber euer
+      Stoff ist eine Erzählung. In der Erzählung kann jemand einfach sagen: „Lina hatte Angst.“ Auf der Bühne steht
+      niemand, der das erzählt. Ihr müsst es zeigen.
+  - type: section
+    id: einstieg
+    title: Was geht auf der Bühne verloren?
+    blocks:
+      - type: single-choice
+        id: vorlesen
+        text: "Eine Schülerin liest auf der Bühne einfach vor: „Lina stand vor der Tür und hatte Angst.“ Warum ist das noch keine Theaterszene?"
+        options:
+          - text: "Weil niemand Lina spielt: Man hört nur, wie jemand über sie berichtet."
+            correct: true
+            info: "Im Drama sprechen und handeln die Figuren selbst."
+          - text: "Weil auf der Bühne keine Sätze aus Büchern gesprochen werden dürfen."
+            correct: false
+            info: "Das darf man. Es ist dann aber eine Lesung."
+          - text: "Weil der Satz zu kurz ist, um auf der Bühne gehört zu werden."
+            correct: false
+            info: "Die Länge macht keine Szene. Es kommt darauf an, wer handelt."
+        explanation: "Eine Erzählung berichtet, ein Drama zeigt."
   - type: section
     id: regel
     title: Vom Erzählen zum Spielen
     blocks:
+      - type: text
+        text: |
+          Eine **Erzählstimme** kann in Figuren hineinschauen und sagen, was sie fühlen. Auf der Bühne gibt es diese Stimme
+          nicht. Was die Figur sagt, hört man, und was sie tut, sieht man. Darum wird aus einem Erzählersatz entweder eine
+          Rede, eine Regieanweisung oder etwas, das man sehen kann. So kann das aussehen:
+
+          **Merke: Was nur die Erzählstimme weiß, muss eine Figur sagen oder tun.**
       - type: example
         title: So wird umgeschrieben
         blocks:
@@ -114,26 +144,36 @@ blocks:
       - type: open-task
         id: szene-schreiben
         task: |
-          Schreib diese Erzählstelle zu einer kurzen Szene um: „Nora fand den verschwundenen Ball unter der Treppe. Sie
-          wusste, dass Ole ihn versteckt hatte, und war wütend. Als er kam, schwieg sie erst.“
+          Die Theater-AG braucht von dir eine Szene aus dieser Erzählstelle (ausgedacht):
+
+          „Nora fand den verschwundenen Ball unter der Treppe. Sie wusste sofort, dass Ole ihn versteckt hatte, weil er sich
+          gestern so über das verlorene Spiel geärgert hatte. Als er pfeifend kam, schwieg sie erst. Dann hielt sie ihm den
+          Ball hin und hoffte, dass er von selbst alles zugeben würde.“
+
+          Schreib die Szene mit Figurennamen, Figurenrede und Regieanweisungen. Sorge dafür, dass das Publikum merkt, was
+          Nora weiß und was sie hofft.
         points:
-          - text: Figurennamen stehen vor der Rede, Regieanweisungen sind als solche erkennbar.
-            source: /theater/dramentext/#regel
-          - text: Noras Wut wird durch Rede oder Handlung gezeigt, nicht erzählt.
+          - text: "Noras Wissen kommt vor, etwa in einem kurzen Monolog: Ole hat den Ball versteckt, weil er sich geärgert hat. Keine Erzählstimme sagt das."
             source: /theater/erzaehlung-zu-szene/#regel
-          - text: Es gibt keine Erzählstimme.
+          - text: "Oles Pfeifen und Noras Schweigen stehen als Regieanweisung da, nicht als gesprochener Satz."
+            source: /theater/dramentext/#regel
+          - text: "Noras Hoffnung wird sichtbar, zum Beispiel: Sie hält ihm den Ball hin, sieht ihn an und wartet."
+            source: /theater/erzaehlung-zu-szene/#regel
+          - text: "Am Ende bleibt offen oder hörbar, ob Ole etwas zugibt, ohne dass eine Stimme erklärt, was passiert."
             source: /theater/erzaehlung-zu-szene/#regel
         solution: |
           *(NORA kniet unter der Treppe und zieht den Ball hervor.)*
 
-          **NORA:** Ole. Natürlich. *(Sie drückt den Ball fest.)*
+          **NORA:** Ole. Seit gestern bist du sauer, weil wir verloren haben. *(Sie drückt den Ball fest.)*
 
-          *(OLE kommt, pfeifend. NORA sagt nichts und sieht ihn lange an.)*
+          *(OLE kommt, pfeifend. NORA schweigt und sieht ihn lange an.)*
 
           **OLE:** Was ist denn?
 
-          **NORA:** Rate mal.
+          *(NORA hält ihm den Ball hin und wartet.)*
+
+          **OLE:** *(leise)* Ich wollte ihn nur eine Nacht behalten.
       - type: text
         text:
           "Damit endet die Medienwoche: Ihr habt eine Zeitung geplant, Werbung zerlegt, die Kamera eingestellt, Buch und
-          Film verglichen und eine Szene geschrieben."
+          Film verglichen und eine Szene geschrieben. Überall habt ihr gesehen, dass jemand entscheidet, was ihr seht."

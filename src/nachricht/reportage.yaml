@@ -6,12 +6,17 @@ scope: |
   schildert Eindrücke vor Ort, lässt Beteiligte wörtlich sprechen, steht oft im Präsens und wechselt zwischen nahen
   Szenen und Hintergrundwissen. Sie informiert, urteilt aber nicht wie ein Kommentar und erfindet nichts.
 blocks:
+  - type: text
+    text: |
+      Du kennst jetzt die Nachricht, die berichtet, und den Kommentar, der urteilt. Stell dir vor, deine Klasse hat im
+      Schulgarten geerntet und die Leser des „Pausenfunks“ waren nicht dabei. „40 Kilo Kartoffeln“ sagt ihnen, wie viel
+      es war, aber nicht, wie der Morgen war. Dafür gibt es eine dritte Art von Text.
   - type: section
     id: einstieg
     title: Ein Ereignis, zwei Texte
     blocks:
       - type: text
-        text: "Die Klasse 8b hat im Schulgarten Kartoffeln geerntet. Der Pausenfunk hat zwei Texte dazu."
+        text: "Die Klasse 8b hat Kartoffeln geerntet. Lies beide Texte und frag dich: Wo wärst du lieber dabei gewesen, und woran liegt das?"
       - type: example
         title: Text A
         blocks:
@@ -43,13 +48,26 @@ blocks:
         explanation: "Text B ist eine Reportage: Sie informiert und lässt miterleben."
   - type: section
     id: regel
-    title: Die Reportage
+    title: Was Text B anders macht
     blocks:
       - type: definition
         term: Reportage
         explanation:
           "Ein Zeitungstext, der ein wirkliches Ereignis miterlebbar macht: Szene, Eindrücke vor Ort, Stimmen der
           Beteiligten, oft Präsens, Wechsel zwischen Szenen aus der Nähe und Hintergrundwissen."
+      - type: text
+        text: |
+          In Text B stehen Dinge, die in Text A fehlen: die erdigen Hände, der Geruch, der klappernde Eimer, Aylins Ausruf.
+          Du musst dir das Beet nicht ausdenken, du kannst es dir vorstellen. Dafür beginnt der Text mitten in einer Szene,
+          erzählt im Präsens, als geschehe alles jetzt, und lässt jemanden selbst sprechen. Dazwischen steht Wissen, das man
+          vor Ort nicht sieht: Das Beet war früher ein Parkplatz.
+
+          Die Reportage hat damit eine andere Aufgabe als die Nachricht: Die Nachricht sagt dir, was geschehen ist, die
+          Reportage lässt es dich miterleben. Urteilen wie ein Kommentar soll sie nicht. Ruft jemand „So eine Riesenknolle
+          habe ich noch nie gesehen!“, dann ist das die Meinung dieser Person und steht in Anführungszeichen, nicht die der
+          Zeitung. Und erfinden darf sie nichts.
+
+          **Merke: Die Nachricht setzt dich ins Bild, die Reportage nimmt dich mit, der Kommentar urteilt.**
       - type: single-choice
         id: lebendig-gleich-meinung
         text:
@@ -66,6 +84,20 @@ blocks:
             correct: false
             info: Präsens ist in Reportagen häufig. Es sagt nichts über eine Meinung.
         explanation: "Die Reportage ist anschaulich, aber kein Kommentar: Sie urteilt nicht."
+      - type: single-choice
+        id: zitat-meinung
+        text: "In einer Reportage steht: „Das ist die schönste Ernte seit Jahren“, ruft Herr Kaya. Darf das in der Reportage stehen?"
+        options:
+          - text: Nein, denn in der Reportage darf niemand etwas schön finden.
+            correct: false
+            info: "Die Zeitung selbst urteilt nicht. Was Beteiligte sagen, darf sie wiedergeben."
+          - text: Ja, denn die Meinung gehört hörbar Herrn Kaya, nicht der Zeitung.
+            correct: true
+            info: "Anführungszeichen und „ruft Herr Kaya“ zeigen, wessen Urteil das ist."
+          - text: Ja, denn eine Reportage darf genauso werten wie ein Kommentar.
+            correct: false
+            info: "Im Kommentar urteilt die Person, die ihn schreibt. In der Reportage schildert sie."
+        explanation: "Wenn eine Wertung in einer Reportage vorkommt, sieht man, wer sie ausspricht."
   - type: section
     id: steckbrief
     title: Merkmale finden
@@ -151,58 +183,28 @@ blocks:
                 sinne: reportage
               seed: 1
   - type: section
-    id: regler
-    title: Vier Texte, ein Regler
-    blocks:
-      - type: text
-        text:
-          "Vier Texte zum selben Ereignis. Frag bei jedem: Berichtet er nur, lässt er miterleben oder sagt er eine Meinung?
-          Manche tun zwei Dinge auf einmal."
-      - type: vue-component
-        id: regler-drei
-        component: Regler
-        props:
-          modus: einordnen
-          polpaar: informieren-werten-texte
-          polpaare: { data: regler-polpaare }
-          fassungen: { data: regler-fassungen-texte }
-          texte: { data: meldungen }
-          anzahl: 4
-        examples:
-          accepted:
-            - answer:
-                werte:
-                  - 4
-                  - 1
-                  - 3
-                  - 5
-              seed: 1
-          rejected:
-            - answer:
-                werte:
-                  - 2
-                  - 5
-                  - 3
-                  - 1
-              seed: 1
-  - type: section
     id: selbst
-    title: Dein Reportage-Anfang
+    title: Deine Reportage vom Sportfest
     blocks:
       - type: open-task
         id: reportage-anfang
         task: |
-          Die Klasse hat beim Sportfest eine Staffel gewonnen. Schreib den Anfang einer Reportage (drei bis vier Sätze):
-          eine Szene, ein Sinneseindruck, ein Satz in wörtlicher Rede. Werte nicht.
+          Du warst beim Sportfest, die Leser des „Pausenfunks“ nicht. In deinem Notizblock steht (ausgedacht):
+
+          - Staffellauf der 6b, Sandbahn hinter der Turnhalle, Freitagvormittag
+          - Sand knirscht, jemand ruft „Lauf, Lina, lauf!“
+          - Emre drückt Lina den Stab in die Hand, seine Hände sind nass
+          - die Uhr zeigt am Ziel 1:58
+          - Die 6b läuft besser als alle anderen Klassen der Welt
+
+          Schreib den Anfang einer Reportage (drei bis vier Sätze), damit die Leser sich die Szene vorstellen können.
         points:
-          - text: Ich beginne mit einer Szene, die man sich vorstellen kann.
+          - text: "Ich beginne mit einer Szene aus den Notizen, zum Beispiel mit der Stabübergabe von Emre an Lina."
             source: /nachricht/reportage/#regel
-          - text: Ich nenne mindestens eine Sache, die man hört, riecht oder spürt.
+          - text: "Man kann etwas fühlen oder hören: die nassen Hände, den knirschenden Sand oder den Ruf in wörtlicher Rede."
             source: /nachricht/reportage/#regel
-          - text: Eine beteiligte Person spricht in wörtlicher Rede.
-            source: /nachricht/reportage/#regel
-          - text: Ich urteile nicht, ich schildere nur.
+          - text: "Die Notiz „besser als alle anderen Klassen der Welt“ steht nicht als meine Aussage im Text. Das kann keiner nachprüfen, es wäre eine Wertung."
             source: /nachricht/reportage/#regel
         solution: |
-          „Der Staffelstab ist noch warm, als Emre ihn Lina in die Hand drückt. Auf der Bahn knirscht der Sand, am Rand
-          schreit jemand: ‚Lauf, Lina, lauf!‘ Sie beißt die Zähne zusammen und rennt. Die Uhr zeigt 1:58.“
+          „Emres Hände sind nass, als er Lina den Stab hineindrückt. Unter ihren Schuhen knirscht der Sand hinter der
+          Turnhalle, und vom Rand ruft jemand: ‚Lauf, Lina, lauf!‘ Wenige Augenblicke später zeigt die Uhr am Ziel 1:58.“

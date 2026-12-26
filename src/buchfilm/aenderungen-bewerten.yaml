@@ -5,13 +5,48 @@ scope: |
   Eine Änderung in der Verfilmung ist nicht automatisch gut oder schlecht. Ein Urteil nennt, was verändert ist, und
   begründet mit der Wirkung auf Handlung, Figur oder Spannung.
 blocks:
+  - type: text
+    text: |
+      Du kannst jetzt sagen, was ein Film verändert. Die nächste Frage stellt sich sofort, wenn ihr über den Film
+      streitet: Ist das gut so? „Gefällt mir“ überzeugt niemanden. Wer sagt, **was** anders ist und **was das bewirkt**,
+      kann über einen Film diskutieren, ohne nur laut zu sein.
+  - type: section
+    id: einstieg
+    title: Zwei Urteile
+    blocks:
+      - type: example
+        title: Nach dem Film (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Kim:** „Der Film ist schlechter als das Buch. Jonna rudert allein los, und im Buch macht sie das nicht.“
+
+              **Arda:** „Dass Jonna die Briefe allein liest, macht sie selbstständiger. Aber die Nähe zum Bruder fehlt mir.“
+      - type: single-choice
+        id: kim-arda
+        text: "Wem kannst du eher glauben, und warum?"
+        options:
+          - text: "Kim, weil Kim sich klar entscheidet und nichts offenlässt."
+            correct: false
+            info: "Klar klingen reicht nicht. Kims Angabe zum Buch stimmt nicht einmal: Auch dort rudert Jonna allein."
+          - text: "Beiden gleich, weil man über Geschmack nicht streiten kann."
+            correct: false
+            info: "Meinungen darf man haben. Ob die Gründe stimmen, kann man trotzdem prüfen."
+          - text: "Arda, weil Arda die Änderung richtig nennt und sagt, was sie bewirkt."
+            correct: true
+            info: "Änderung, Wirkung und auch ein Verlust: Das kann man prüfen."
+        explanation: "Ein Urteil ist nur so gut wie das, worauf es sich stützt."
   - type: section
     id: regel
     title: Urteilen mit Grund
     blocks:
       - type: text
-        text: "Sag nicht nur „Der Film ist schlechter“. Nenne die Änderung und erkläre, was sie mit Figur, Handlung oder
-          Spannung macht."
+        text: |
+          Kim nennt ein Urteil und prüft die Änderung nicht einmal: Auch im Buch rudert Jonna allein. Arda nennt die
+          Änderung, sagt, was sie mit der Figur macht, und wägt ab. Ein begründetes Urteil hat also diese Teile: Änderung
+          richtig beschreiben, Wirkung auf Figur, Handlung oder Spannung nennen, und auch sehen, was dagegen spricht.
+
+          **Merke: Erst prüfen, was wirklich anders ist, dann sagen, was es bewirkt.**
       - type: single-choice
         id: urteil
         text: "Welches Urteil über die Änderung „Jonna liest die Briefe allein statt mit ihrem Bruder“ ist begründet?"
@@ -121,14 +156,25 @@ blocks:
     blocks:
       - type: open-task
         id: urteil-schreiben
-        task: "Im Film ist Jonna mutiger als im Buch. Schreib dein Urteil über diese Änderung in drei bis vier Sätzen."
+        task: |
+          Im Schülerforum steht diese Filmkritik (ausgedacht):
+
+          „Die Verfilmung von ‚Der Kompass‘ ist Quatsch. Im Buch zeigt Jonna ihrem Bruder die Briefe, im Film liest sie
+          sie allein am Steg. Und das Gewitter beim Rudern steht im Buch auch nicht. Alles nur für die Spannung!“
+
+          Antworte der Person in drei bis fünf Sätzen: Stimmt, was sie über das Buch sagt? Was bewirken die beiden
+          Änderungen, und wie urteilst du?
         points:
-          - text: Ich nenne die Änderung genau.
+          - text: "Ich sage, dass beide Angaben zum Buch stimmen: Dort zeigt Jonna dem Bruder die Briefe, und der See ist ruhig."
+            source: /buchfilm/zwei-treppen/#buch
+          - text: "Zum Gewitter: Es macht die Fahrt gefährlicher und spannender und lässt Jonna mutiger wirken."
             source: /buchfilm/aenderungen-bewerten/#figur
-          - text: Ich begründe mit der Wirkung auf Figur, Handlung oder Spannung.
+          - text: "Zum Steg: Jonna wirkt selbstständiger, aber die Nähe zum Bruder geht verloren."
             source: /buchfilm/aenderungen-bewerten/#regel
-          - text: Ich nenne auch, was dafür oder dagegen spricht.
+          - text: "Mein Urteil folgt aus diesen Wirkungen, und ich sage auch, was dagegen spricht."
             source: /buchfilm/aenderungen-bewerten/#regel
         solution: |
-          Jonna rudert im Film trotz Gewitter allein. Sie wirkt dadurch mutig und die Fahrt spannend. Dagegen spricht,
-          dass die vorsichtige, überlegende Jonna aus dem Buch kaum noch zu erkennen ist.
+          „Du hast recht: Im Buch ist der See ruhig, und Jonna zeigt ihrem Bruder die Briefe. Das Gewitter macht die Fahrt
+          spannender und Jonna mutiger. Am Steg liest sie allein, sie wirkt selbstständig, aber die Nähe zum Bruder fehlt.
+          Ich finde das Gewitter gelungen. Die Szene am Steg nicht ganz, weil im Buch gerade das gemeinsame Lesen die beiden
+          näherbringt.“

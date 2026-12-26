@@ -6,20 +6,49 @@ scope: |
   Eine Parallelmontage zeigt im Wechsel zwei Handlungen, die zur gleichen Zeit geschehen oder zusammengehören. Eine
   Zeitraffung zeigt einen langen Zeitraum in wenigen Bildern. Wirkungen sind möglich, keine Regeln.
 blocks:
+  - type: text
+    text: |
+      Größe und Perspektive legen fest, was ein einzelnes Bild zeigt. Ein Film besteht aber aus vielen Bildern
+      nacheinander. Erst wenn ihr beim Kurzfilm entscheidet, was auf was folgt, versteht man eine Geschichte. Dieselben
+      Aufnahmen können dann ganz verschieden wirken.
   - type: section
     id: einstieg
-    title: Zwischen zwei Bildern
+    title: Zwei Bilder, zwei Geschichten
     blocks:
       - type: text
-        text:
-          "Ein Film besteht aus vielen Einstellungen. Der **Schnitt** entscheidet, was du direkt nach was siehst. Das
-          Verbinden der Bilder zu einer Folge heißt **Montage**."
+        text: "Ihr habt nur zwei Aufnahmen: **A** ein leerer Teller, **B** das Gesicht eines Jungen."
+      - type: single-choice
+        id: teller-gesicht
+        text: "Film 1 zeigt erst den Teller, dann das Gesicht. Film 2 zeigt erst das Gesicht, dann den Teller. Warum denkst du in Film 1 eher „Er hat Hunger“?"
+        options:
+          - text: "Weil das Gesicht in Film 1 anders aussieht als in Film 2."
+            correct: false
+            info: "Beide Filme benutzen dieselbe Aufnahme des Gesichts."
+          - text: "Weil der Teller länger zu sehen ist, wenn er zuerst kommt."
+            correct: false
+            info: "Wie lange ein Bild steht, wurde nicht geändert, nur die Reihenfolge."
+          - text: "Weil du das zweite Bild als Antwort auf das erste verstehst."
+            correct: true
+            info: "Erst der leere Teller, dann der Junge: Du denkst dir selbst einen Zusammenhang dazu."
+        explanation: "Die Reihenfolge stellt Zusammenhänge her, die in keinem einzelnen Bild stehen."
+  - type: section
+    id: regel
+    title: Verbinden und erzählen
+    blocks:
+      - type: text
+        text: |
+          Wie ihr Bilder verbindet und in welcher Folge, heißt **Montage**. Dabei entscheidet ihr zwei verschiedene
+          Dinge. Erstens den **Übergang** von einem Bild zum nächsten: hart oder weich. Zweitens, was die **Folge** der
+          Bilder erzählt.
+      - type: definition
+        term: Montage
+        explanation: "Das Verbinden der Einstellungen zu einer Folge."
       - type: definition
         term: Schnitt
         explanation: "Das Ende einer Einstellung und der direkte Beginn der nächsten, ohne Übergang."
       - type: definition
         term: Überblendung
-        explanation: "Ein Bild geht weich in das nächste über; kurz sieht man beide."
+        explanation: "Ein Bild geht weich in das nächste über; kurz sieht man beide. Sie ist ein Übergang wie der Schnitt."
       - type: single-choice
         id: ueberblendung-schnitt
         text: "Zwei Bilder liegen kurz übereinander, dann ist nur noch das zweite da. Was ist das?"
@@ -34,15 +63,19 @@ blocks:
             correct: true
             info: "Die Bilder gehen ineinander über."
         explanation: "Bei der Überblendung sind für einen Moment zwei Bilder sichtbar."
-      - type: definition
-        term: Schuss und Gegenschuss
-        explanation: Im Gespräch zeigt die Kamera abwechselnd die eine und die andere Person.
+      - type: text
+        text: |
+          Auf dieser Ebene geht es nur um den Übergang. Was eine Folge erzählt, ist die zweite Entscheidung. Sie besteht
+          meist aus mehreren Schnitten.
       - type: definition
         term: Parallelmontage
         explanation: "Zwei Handlungen werden im Wechsel gezeigt, oft um Spannung zu erzeugen."
       - type: definition
         term: Zeitraffung
         explanation: "Ein langer Zeitraum wird in wenigen Bildern gezeigt."
+      - type: definition
+        term: Schuss und Gegenschuss
+        explanation: Im Gespräch zeigt die Kamera abwechselnd die eine und die andere Person.
       - type: single-choice
         id: parallel
         text: "Man sieht abwechselnd einen Jungen, der rennt, und eine Tür, die sich langsam schließt. Welches Mittel ist das?"
@@ -57,18 +90,22 @@ blocks:
             correct: false
             info: Hier vergeht kaum Zeit, es passiert beides zugleich.
         explanation: "Bei der Parallelmontage wechseln zwei Handlungen ab, oft mit Spannung."
+      - type: text
+        text: "**Merke: Frag erst, wie ein Bild ins nächste geht, und dann, was die Folge erzählt.**"
   - type: section
     id: zuordnen
     title: Mittel erkennen
     blocks:
+      - type: text
+        text: "Zuerst nur der Übergang, dann nur die Folge."
       - type: vue-component
-        id: mittel
+        id: uebergang
         component: Sortieren
         props:
           runden: { data: sortieren }
-          auswahl: montage
+          auswahl: uebergang
           frei: ja
-          anzahl: 6
+          anzahl: 4
           texte:
             karte: "Wähle zu jeder Karte."
             falsch: "Falsche Zuordnungen: {n}. Schau auf „{karte}“: „{gewaehlt}“ passt nicht. {hinweis}"
@@ -76,22 +113,30 @@ blocks:
             grenzfall: "Diese Karte war knifflig:"
         examples:
           accepted:
-            - answer:
-                ub2: ueberblendung
-                ub1: ueberblendung
-                sg2: gegenschuss
-                sg1: gegenschuss
-                sn2: schnitt
-                pa2: parallelmontage
+            - answer: { ub3: ueberblendung, sn2: schnitt, ub1: ueberblendung, ub2: ueberblendung }
               seed: 1
           rejected:
-            - answer:
-                ub2: gegenschuss
-                ub1: ueberblendung
-                sg2: gegenschuss
-                sg1: gegenschuss
-                sn2: schnitt
-                pa2: parallelmontage
+            - answer: { ub3: schnitt, sn2: schnitt, ub1: ueberblendung, ub2: ueberblendung }
+              seed: 1
+      - type: vue-component
+        id: mittel
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: folge
+          frei: ja
+          anzahl: 5
+          texte:
+            karte: "Wähle zu jeder Karte."
+            falsch: "Falsche Zuordnungen: {n}. Schau auf „{karte}“: „{gewaehlt}“ passt nicht. {hinweis}"
+            unbeantwortet: "Wähle bei jeder Karte etwas aus."
+            grenzfall: "Diese Karte war knifflig:"
+        examples:
+          accepted:
+            - answer: { sg1: gegenschuss, ze1: zeitraffung, pa2: parallelmontage, sg2: gegenschuss, ze2: zeitraffung }
+              seed: 1
+          rejected:
+            - answer: { sg1: zeitraffung, ze1: zeitraffung, pa2: parallelmontage, sg2: gegenschuss, ze2: zeitraffung }
               seed: 1
   - type: section
     id: folge

@@ -7,10 +7,17 @@ scope: |
   Produkt und eine Aufforderung. Werbesprache nutzt Superlative, Vergleiche, Metaphern, Aufforderungen, Alliterationen
   (gleicher Anlaut) und Reime.
 blocks:
+  - type: text
+    text: |
+      Auch der „Pausenfunk“ druckt Anzeigen, und beim Werbetag macht die Klasse selbst welche. Anzeigen stehen aber nicht
+      nur in Zeitungen: Du siehst sie auf Plakaten, in Videos und in Spielen. Sie wollen, dass du etwas willst. Wenn du
+      weißt, wie sie das anstellen, entscheidest du selbst, ob du dein Taschengeld dafür ausgibst.
   - type: section
     id: einstieg
-    title: Was holt deinen Blick?
+    title: Was weißt du wirklich?
     blocks:
+      - type: text
+        text: "Stell dir vor, du hältst so eine Flasche in der Hand. Lies die Anzeige und frag dich, was du davon nachprüfen könntest."
       - type: figure
         image: images/anzeige-limo.svg
         source: eigene Zeichnung
@@ -18,37 +25,31 @@ blocks:
         alt:
           "Erfundene Anzeige für die Limonade Blubberbirne mit Name, Spruch, lachender Birne, Flasche, Angaben und einem
           roten Knopf."
-        caption: "Blubberbirne ist eine erfundene Limonade. Aus welchen Teilen besteht die Anzeige?"
-  - type: section
-    id: regel
-    title: Teile und Mittel
-    blocks:
-      - type: definition
-        term: Produktname
-        explanation: "So heißt das, was verkauft wird."
-      - type: definition
-        term: Produktbild
-        explanation: "Das Bild, das die Ware selbst zeigt."
-      - type: definition
-        term: Angaben zum Produkt
-        explanation: "Was man nachprüfen kann: Inhalt, Menge, Preis."
+        caption: "Blubberbirne ist eine erfundene Limonade."
       - type: single-choice
         id: angabe-oder-wirkung
-        text: "In der Anzeige steht „Mit 30 % Birnensaft, 0,5 Liter, 1,20 Euro“. Was tun diese Angaben?"
+        text: "In der Anzeige steht „Mit 30 % Birnensaft, 0,5 Liter, 1,20 Euro“. Warum ist das anders als die übrigen Sätze?"
         options:
-          - text: Sie beeinflussen, weil sie mitten in einer Werbung stehen.
+          - text: Weil diese Sätze klein gedruckt sind und deshalb weniger auffallen.
             correct: false
-            info: "Auch in Anzeigen stehen nachprüfbare Angaben. Frag bei jedem Satz neu."
-          - text: Sie sind der Slogan der Marke.
+            info: "Die Schriftgröße sagt nichts darüber, ob ein Satz etwas behauptet, das man prüfen kann."
+          - text: Weil hier der Slogan der Marke steht, den man sich merken soll.
             correct: false
             info: "Ein Slogan ist ein einprägsamer Spruch. Hier steht eine Liste von Angaben."
-          - text: Sie informieren, denn man kann sie nachprüfen.
+          - text: Weil man Saftanteil, Menge und Preis messen oder nachschauen kann.
             correct: true
-            info: "Saftanteil, Menge und Preis kann man messen oder nachschauen."
-        explanation: "Eine Anzeige mischt Angaben und Werbewirkung. Beides kannst du trennen."
-      - type: definition
-        term: Aufforderung
-        explanation: "Ein Satz, der dich zum Handeln drängt, etwa „Greif zu!“."
+            info: "Darum informieren diese Angaben, obwohl sie mitten in einer Werbung stehen."
+        explanation: "Frag bei jedem Satz einer Anzeige neu: Könnte ich das prüfen?"
+  - type: section
+    id: regel
+    title: Zwei Sorten von Inhalt
+    blocks:
+      - type: text
+        text: |
+          Eine Anzeige mischt zwei Dinge. Die **Angaben**, etwa Saftanteil, Menge und Preis, kannst du messen oder
+          nachschauen. Alles andere soll **wirken**: ein großer Name, ein kurzer Spruch, ein lachendes Gesicht, ein roter
+          Knopf mit „Greif zu!“. Das ist nicht gelogen, denn es behauptet meist gar nichts, was man prüfen könnte. Es soll
+          dich aber dazu bringen, hinzusehen, dir etwas zu merken und zu kaufen.
       - type: definition
         term: Slogan
         explanation: "Ein kurzer, einprägsamer Spruch, der zum Produkt gehört."
@@ -56,7 +57,7 @@ blocks:
         term: Blickfang
         explanation:
           "Was den Blick zuerst festhält, zum Beispiel eine große Figur oder eine kräftige Farbe. Man sagt auch
-          Eyecatcher."
+          Eyecatcher. Blickfang ist eine Aufgabe, die ein Teil der Anzeige übernimmt."
       - type: matching
         id: teile-anzeige
         text: Benenne die Teile der Anzeige.
@@ -72,53 +73,44 @@ blocks:
             labels:
               - { x: 4, y: 8.4, text: Produktname }
               - { x: 4, y: 17, text: Slogan }
-              - { x: 14, y: 45, text: Blickfang }
+              - { x: 14, y: 45, text: Werbefigur }
               - { x: 90, y: 45, text: Produktbild }
               - { x: 4, y: 76, text: Angaben zum Produkt }
               - { x: 15, y: 84, text: Aufforderung }
         pairsFrom: material
-        explanation: "Name, Slogan, Blickfang, Bild, Angaben und Aufforderung: So baut sich eine Anzeige auf."
-      - type: definition
-        term: Wortneuschöpfung
-        explanation: Ein Wort, das es vorher nicht gab, etwa „kuschelweich-warm“.
-      - type: definition
-        term: Englische Wörter
-        explanation: Sie sollen oft neu und modern klingen, etwa „fresh“.
+        explanation: "Name, Slogan, Werbefigur, Produktbild, Angaben und Aufforderung: So baut sich eine Anzeige auf."
+      - type: single-choice
+        id: blickfang-finden
+        text: "Die Birne lacht groß und bunt. Warum ist sie hier der Blickfang?"
+        options:
+          - text: Weil sie zeigt, was in der Flasche drin ist, und das Produkt erklärt.
+            correct: false
+            info: "Erklären ist nicht die Aufgabe eines Blickfangs. Er soll zuerst den Blick holen."
+          - text: Weil sie in der Mitte steht und die Mitte zuerst gelesen wird.
+            correct: false
+            info: "Die Stelle hilft, aber auch eine Figur am Rand kann den Blick fangen."
+          - text: Weil ein großes, buntes Gesicht zuerst ins Auge springt.
+            correct: true
+            info: "Erst schaust du hin, dann liest du. Dafür ist der Blickfang da."
+        explanation: "Blickfang heißt: Er holt den ersten Blick. Welcher Teil das schafft, ist von Anzeige zu Anzeige verschieden."
+      - type: text
+        text: |
+          Wirken sollen auch die Wörter. Ein **Vergleich** stellt etwas mit „wie“ oder „als“ neben etwas anderes („frisch
+          wie ein Bach“), eine **Metapher** nennt etwas, was es gar nicht ist („ein Sommer in der Flasche“). Beide setzen
+          ein Bild in deinen Kopf. Eine **Aufforderung** („Hol sie dir!“) sagt dir, was du tun sollst. Ein **Reim**
+          („Trink die Birne, kühl die Stirne“) klingt nach und bleibt hängen. **Englische Wörter** („so fresh“) sollen
+          modern wirken. Und dann gibt es noch diese drei:
       - type: definition
         term: Superlativ
-        explanation: "Die höchste Steigerungsform: die beste, das frischeste."
+        explanation: "Die höchste Steigerungsform: die beste, das frischeste. Er lässt etwas unschlagbar wirken."
       - type: definition
         term: Alliteration
-        explanation: "Mehrere Wörter beginnen mit demselben Laut: bunt, bissig, beliebt."
-      - type: table
-        caption: Sprachliche Mittel in der Werbung
-        header:
-          - Mittel und Beispiel
-          - Erkennungszeichen und mögliche Wirkung
-        rows:
-          - - "Superlativ: die **leckerste** Limo"
-            - das Höchste (am …sten, „das Beste“); wirkt unschlagbar
-          - - "Vergleich: frisch **wie** ein Bach"
-            - oft mit „wie“ oder „als“; macht ein Bild im Kopf
-          - - "Metapher: ein Sommer in der Flasche"
-            - etwas heißt, was es nicht ist; macht ein Bild im Kopf
-          - - "Aufforderung: **Hol** sie dir!"
-            - Befehlsform; drängt zum Handeln
-          - - "Alliteration: **b**unt, **b**issig, **b**eliebt"
-            - gleicher erster Laut; bleibt im Ohr
-          - - "Reim: Trink die Birne, kühl die Stirne"
-            - Wortenden klingen gleich; bleibt im Ohr
-          - - "Wortneuschöpfung: kuschelweich-warm"
-            - neues Wort; fällt auf
-          - - "Englisch: so fresh"
-            - englische Wörter; wirkt modern
-      - type: example
-        title: Vorsicht, typischer Fehler
-        blocks:
-          - type: text
-            text:
-              "„Frisch“ ist noch kein Superlativ, „die frischeste“ schon. Und bei der Alliteration zählt der Laut, nicht der
-              Buchstabe: „Vier Fische“ alliteriert."
+        explanation: "Mehrere Wörter beginnen mit demselben Laut: bunt, bissig, beliebt. Das bleibt im Ohr. Es zählt der Laut, nicht der Buchstabe: „Vier Fische“ alliteriert."
+      - type: definition
+        term: Wortneuschöpfung
+        explanation: Ein Wort, das es vorher nicht gab, etwa „kuschelweich-warm“. Es fällt auf.
+      - type: text
+        text: "**Merke: Frag bei jedem Teil, ob du ihn prüfen kannst oder ob er nur etwas in dir bewirken soll.**"
   - type: section
     id: uebung
     title: Jetzt du
@@ -157,36 +149,31 @@ blocks:
                 re1: reim
                 gr1: vergleich
               seed: 1
-      - type: open-task
-        id: zwei-mittel
-        task:
-          "„Brummi-Müsli: stark wie ein Bär! Greif zu und mach die Schüssel leer!“ Welche Mittel stecken darin? Nenne
-          mindestens zwei und zeige je die Stelle."
-        points:
-          - text: Ich habe mindestens zwei Mittel mit ihrem Namen genannt.
-            source: /werbung/anzeige/#regel
-          - text: Zu jedem Mittel habe ich die Wörter zitiert.
-            source: /werbung/anzeige/#regel
-        solution:
-          "Vergleich: „stark wie ein Bär“. Reim: „Bär“ und „leer“ klingen am Ende ähnlich. Aufforderung: „Greif zu“ und
-          „mach die Schüssel leer“."
   - type: section
     id: selbst
-    title: Dein Werbeslogan
+    title: Ein Freund fragt dich
     blocks:
       - type: open-task
-        id: slogan
+        id: zwei-mittel
         task: |
-          Erfinde ein Produkt (keine echte Marke) und schreib drei Slogans dazu: einen mit Vergleich, einen mit
-          Alliteration, einen mit Aufforderung. Schreib zu jedem, was er beim Leser erreichen will.
+          Ein Freund schickt dir dieses Foto von einem Plakat (ausgedacht) und schreibt: „Ich will mein Taschengeld dafür
+          sparen. Überzeugt dich das?“
+
+          „**Knusperkeks Tiger-Taler.** Stark wie ein Tiger! Die leckersten Taler der Welt. 8 Stück, 2,49 Euro.
+          Greif zu!“
+
+          Antworte ihm in drei bis fünf Sätzen. Sag ihm, was auf dem Plakat prüfbar ist, was nur wirken soll und was er
+          wissen müsste, bevor er kauft.
         points:
-          - text: Mein Produkt ist erfunden.
+          - text: "Ich habe gesagt, dass „8 Stück“ und „2,49 Euro“ prüfbar sind."
             source: /werbung/anzeige/#regel
-          - text: Ein Slogan vergleicht, einer alliteriert, einer fordert auf, und ich kann die Stelle zeigen.
+          - text: "Bei mindestens zwei Stellen habe ich das Mittel und die Wirkung genannt, zum Beispiel „Stark wie ein Tiger“ als Vergleich, der Kraft ins Bild setzt, oder „die leckersten“ als Superlativ."
             source: /werbung/anzeige/#regel
-          - text: Zu jedem Slogan steht, was er bewirken soll.
+          - text: "Ich habe gesagt, dass „die leckersten Taler der Welt“ niemand nachprüfen kann."
+            source: /werbung/anzeige/#regel
+          - text: "Ich habe etwas genannt, das auf dem Plakat fehlt, etwa was in den Keksen ist oder wie groß sie sind."
             source: /werbung/anzeige/#regel
         solution: |
-          Produkt „Wupp“, eine Trinkflasche. Vergleich: „Leicht wie eine Feder“ (soll bequem wirken). Alliteration:
-          „Wupp, wir wandern“ (soll im Kopf bleiben). Aufforderung: „Füll auf und los!“ (soll zum Kaufen und Nutzen
-          drängen).
+          „Prüfen kannst du nur, dass es 8 Stück für 2,49 Euro sind. ‚Stark wie ein Tiger‘ ist ein Vergleich und soll dich
+          an Kraft denken lassen, obwohl ein Keks dich nicht stärker macht. ‚Die leckersten der Welt‘ ist ein Superlativ,
+          den niemand prüfen kann. Schau erst auf die Packung, wie groß die Taler sind und was drin ist.“

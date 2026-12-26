@@ -7,14 +7,46 @@ scope: |
   Menschen wirklich entscheiden. Die Zielgruppe sind die Menschen, die die Werbung ansprechen soll. Ein Drehbuch für
   einen Spot sagt Szene für Szene, was man sieht und hört.
 blocks:
+  - type: text
+    text: |
+      Du kannst jetzt an einer Anzeige sehen, was wirken soll. Ein Werbespot hat dafür mehr Mittel: Bilder, Töne und eine
+      Reihenfolge. Die Klasse will beim Werbetag einen Spot drehen. Dafür müsst ihr wissen, für wen er gemacht ist, und
+      was die Zuschauer nacheinander erleben sollen.
+  - type: section
+    id: einstieg
+    title: Zweimal dieselbe Klingel
+    blocks:
+      - type: example
+        title: Zwei Werbetexte für dieselbe Ware (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **A:** „Fahrradklingel Bimmel. Laut, aus Metall, 6 Euro.“
+
+              **B:** „Damit dich alle hören! Bimmel, die Klingel für deinen sicheren Schulweg.“
+      - type: single-choice
+        id: klingel-zwei
+        text: "Beide verkaufen dieselbe Klingel. An wen denkt B wohl besonders, und woran merkst du das?"
+        options:
+          - text: An Leute, die eine Klingel aus Metall suchen, denn B nennt das Material.
+            correct: false
+            info: "Das Material steht in A, nicht in B."
+          - text: An Kinder und Eltern, die auf den Schulweg achten, denn B spricht von Sicherheit.
+            correct: true
+            info: "„Sicherer Schulweg“ und das „du“ zeigen, wen B ansprechen will."
+          - text: An Leute, die sparen wollen, denn B verschweigt den Preis.
+            correct: false
+            info: "Ein fehlender Preis sagt nichts über Sparen. Schau auf die Wörter."
+        explanation: "Werbung wählt aus, wen sie anspricht, und wählt danach ihre Wörter."
   - type: section
     id: aida
     title: Vom Hinschauen zum Kaufen
     blocks:
       - type: text
-        text: "Werbende wollen Schritt für Schritt etwas bewirken. Ein bekanntes, altes Modell dafür ist **AIDA**:
-          Aufmerksamkeit, Interesse, Wunsch (englisch *desire*), Handlung (englisch *action*). Nicht jede Werbung und
-          nicht jeder Mensch folgt diesen Schritten."
+        text:
+          "Bei B hat die Klingel eine Zielgruppe. Ein Spot braucht außerdem eine Reihenfolge: Erst soll man hinschauen,
+          dann mehr wissen wollen, dann die Ware haben wollen und zuletzt etwas tun. Ein altes Modell dafür heißt
+          **AIDA**. Nicht jede Werbung und nicht jeder Mensch folgt diesen Schritten."
       - type: definition
         term: AIDA
         explanation: "Ein altes Werbemodell: Aufmerksamkeit, Interesse, Wunsch (desire), Handlung (action)."
@@ -33,7 +65,7 @@ blocks:
           "Erst hinschauen (Aufmerksamkeit), dann mehr wissen wollen (Interesse), dann haben wollen (Wunsch), dann
           etwas tun (Handlung)."
       - type: text
-        text: "So findest du die Zielgruppe: **Wer** ist im Bild? **Wer** wird angesprochen (du, Sie)? Und **wer** bezahlt?"
+        text: "Die **Zielgruppe** verrät sich durch drei Fragen: Wer ist im Bild? Wer wird angesprochen (du, Sie)? Und wer bezahlt? Oft sind das nicht dieselben.\n\n**Merke: Wer angesprochen wird, sagt dir, wen die Werbung gewinnen will.**"
       - type: single-choice
         id: zielgruppe
         text:
@@ -56,7 +88,8 @@ blocks:
     blocks:
       - type: text
         text:
-          "So siehst du, welche Wörter dich in einer Anzeige lenken wollen. Der zweite Regler: links informiert ein Satz
+          "Bilder und Reihenfolge lenken dich, Wörter tun es auch. Auf dem Regler siehst du, welche Wörter in einem Satz
+          das Wissen verlassen: links informiert ein Satz
           (was es ist, was es kostet), rechts will er beeinflussen. Gezählt wird wie vorher: ein wertendes Wort eine
           Stufe (auch beim Preis, etwa „nur“ oder „unschlagbare“), ein werbender Zusatzsatz zwei. Weitere Angaben zählen nicht. Eine Stufe daneben zählt, wenn
           die Reihenfolge stimmt."
@@ -134,8 +167,10 @@ blocks:
     id: drehbuch
     title: Ein Spot im Drehbuch
     blocks:
+      - type: text
+        text: "Damit beim Dreh alle wissen, was zu tun ist, schreibt man vorher auf, was man in jeder Szene sieht und hört. So sieht das aus:"
       - type: table
-        caption: Ein kurzes Drehbuch
+        caption: Was sieht und hört man in diesem Spot?
         header: [Szene und Bild, Ton]
         rows:
           - ["1: Regen, ein gelber Stiefel springt in eine Pfütze.", "Lautes Platschen."]
@@ -143,16 +178,27 @@ blocks:
           - ["3: Der Stiefel im Laden, Preis 25 Euro.", "Sprecherin: „Jetzt im Laden.“"]
       - type: open-task
         id: spot
-        task:
-          "Plane einen Spot mit vier Szenen für dein erfundenes Produkt. Schreib zu jeder Szene, was man sieht und was man
-          hört."
+        task: |
+          Der Fahrradladen „Rundlauf“ (ausgedacht) schreibt an eure Klasse: „Macht uns einen Spot für die Klingel
+          **Bimmel**. Sie ist aus Metall, klingt laut und kostet 6 Euro. Wir wollen Kinder auf dem Schulweg erreichen und
+          die Eltern, die bezahlen.“
+
+          Schreib dem Laden ein Drehbuch mit vier Szenen, mit Bild und Ton, und erkläre in zwei Sätzen, wie ihr beide
+          Gruppen ansprecht.
         points:
-          - text: Jede Szene hat ein Bild und einen Ton.
-            source: /werbung/wirkung-und-spot/#drehbuch
-          - text: Die erste Szene holt Aufmerksamkeit, die letzte sagt, was man tun soll.
+          - text: "Szene 1 holt Aufmerksamkeit, zum Beispiel mit einem lauten Klingeln oder einem Fastzusammenstoß, der gut ausgeht."
             source: /werbung/wirkung-und-spot/#aida
-          - text: Ich kann sagen, welche Zielgruppe ich ansprechen will und woran man das merkt.
+          - text: "Etwas zeigt, dass die Klingel für Kinder cool ist, und etwas anderes, dass sie für Eltern Sicherheit und 6 Euro bedeutet."
             source: /werbung/wirkung-und-spot/#aida
+          - text: "Die letzte Szene sagt, was man tun soll, und wo (im Laden „Rundlauf“)."
+            source: /werbung/wirkung-und-spot/#aida
+          - text: "Ich erfinde nichts Prüfbares dazu: Kein „9 von 10 Kindern“ und keine Angabe, die der Laden nicht gemacht hat."
+            source: /werbung/wirkung-und-spot/#regler
         solution: |
-          Zielgruppe: wandernde Familien. 1: Ein Rucksack fällt in den Bach, Platschen. 2: Er treibt oben, ein Kind ruft
-          „Der schwimmt!“. 3: Nahaufnahme trockene Brote. 4: Flasche und Rucksack im Regal, „Wupp. Ab nach draußen.“
+          1. Ein Kind fährt um die Ecke, „Bimmel!“, eine Katze springt zur Seite und schaut verblüfft. Ton: helles,
+             lautes Klingeln.
+          2. Aus der Nähe: die glänzende Klingel aus Metall. Ton: Freund ruft „Zeig mal!“
+          3. Die Mutter nickt, das Preisschild zeigt 6 Euro. Ton: Mutter: „Man hört dich, das beruhigt.“
+          4. Der Laden „Rundlauf“. Ton: „Hol dir Bimmel bei Rundlauf!“
+
+          Für die Kinder gibt es Katze und Klingelton, für die Eltern den Satz der Mutter und den Preis.

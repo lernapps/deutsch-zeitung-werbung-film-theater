@@ -7,6 +7,11 @@ scope: |
   Figur allein. Dramen sind in Szenen und oft in Aufzüge (Akte) gegliedert. Der Auszug stammt aus Friedrich Schillers
   „Wilhelm Tell“.
 blocks:
+  - type: text
+    text: |
+      Nach dem Kurzfilm kommt die Theaterszene. Auf der Bühne gibt es keinen Kameramann und keinen Schnitt, nur Menschen,
+      die spielen. Damit alle wissen, was sie sagen und tun sollen, steht ein Text bereit, und der ist anders gebaut als
+      eine Geschichte. Wer ihn lesen kann, weiß, was das Publikum hören wird und was nicht.
   - type: section
     id: einstieg
     title: Eine Szene aus der Aula
@@ -39,22 +44,29 @@ blocks:
         explanation: "Regieanweisungen lenken das Spiel, gesprochen wird nur die Figurenrede."
   - type: section
     id: regel
-    title: Die Bauteile
+    title: Zwei Arten von Zeilen
     blocks:
+      - type: text
+        text: |
+          Im Probentext stehen zwei Sorten Zeilen nebeneinander. Die eine **wird gesprochen**, die andere **wird nur
+          gelesen**: von den Spielenden, die wissen müssen, wie sie reden, gehen und stehen. Die Schauspielerin sagt
+          „Hast du den Schlüssel gesehen?“, aber nie „leise“.
       - type: definition
         term: Figurenrede
         explanation: "Alles, was eine Figur auf der Bühne sagt."
       - type: definition
+        term: Nebentext
+        explanation: "Alles, was nicht gesprochen wird, zum Beispiel Figurennamen und Regieanweisungen."
+      - type: definition
         term: Regieanweisung
         explanation:
-          "Ein Hinweis im Text, was man tut, sieht oder hört; er wird nicht gesprochen. Er gehört zum Nebentext, also
-          zu allem, was nicht gesprochen wird."
-      - type: definition
-        term: Figurenname
-        explanation: "Er steht vor der Rede und zeigt, wer spricht. Er wird nicht mitgesprochen."
-      - type: definition
-        term: Szenenangabe
-        explanation: "Eine Regieanweisung am Anfang einer Szene: Sie sagt, wo und wann gespielt wird."
+          "Ein Hinweis, was man tut, sieht oder hört, zum Beispiel wie jemand spricht. Steht er am Anfang einer Szene und
+          sagt, wo und wann gespielt wird, heißt er auch Szenenangabe."
+      - type: text
+        text: |
+          Vor jeder Rede steht außerdem der **Figurenname**, damit klar ist, wer spricht. Er wird nicht mitgesprochen.
+
+          **Merke: Frag bei jeder Zeile: Hört das Publikum diese Wörter?**
       - type: matching
         id: begriffe
         text: "Welche Stelle ist was? Ordne zu."
@@ -62,10 +74,7 @@ blocks:
           - { left: "Figurenname", right: "JONAS" }
           - { left: "Figurenrede", right: "„Ich warte hier.“" }
           - { left: "Regieanweisung", right: "(schaut auf die Uhr)" }
-          - { left: "Szenenangabe", right: "3. Szene. Ein Bahnsteig." }
-        explanation:
-          "Die Szenenangabe ist eine besondere Regieanweisung am Anfang einer Szene: Sie sagt, wo und wann gespielt
-          wird."
+        explanation: "Der Name steht davor, die Rede wird gesprochen, die Klammer sagt, was man tut."
       - type: vue-component
         id: teile-sortieren
         component: Sortieren
@@ -97,20 +106,29 @@ blocks:
                 ra2: regie
                 fn2: figurenname
               seed: 1
+  - type: section
+    id: aufbau
+    title: Akte, Szenen, allein oder zu zweit
+    blocks:
+      - type: text
+        text: |
+          Ein ganzes Stück ist länger als eine Probe. Damit man sich darin zurechtfindet, ist es in große Teile gegliedert,
+          und diese wieder in kleine. Und eine Figur, die auf der Bühne steht, spricht entweder mit jemandem oder allein.
+          Das Zweite ist wichtig, weil es keine Erzählstimme gibt, die verrät, was jemand denkt.
+      - type: definition
+        term: Akt
+        explanation: "Ein großer Teil eines Dramas aus mehreren Szenen. Man sagt auch Aufzug."
       - type: definition
         term: Szene
         explanation:
           "Ein Abschnitt eines Dramas, meist mit denselben Figuren am selben Ort. Kommt jemand dazu, beginnt oft ein
           neuer Abschnitt."
       - type: definition
-        term: Akt
-        explanation: "Ein großer Teil eines Dramas aus mehreren Szenen. Man sagt auch Aufzug."
+        term: Dialog
+        explanation: "Figuren sprechen miteinander."
       - type: definition
         term: Monolog
         explanation: "Eine Figur spricht allein, oft über Gedanken oder einen Plan."
-      - type: definition
-        term: Dialog
-        explanation: "Figuren sprechen miteinander."
       - type: single-choice
         id: welcher-monolog
         text: Drei Ausschnitte. Welcher ist ein Monolog?

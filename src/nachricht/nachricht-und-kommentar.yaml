@@ -8,12 +8,17 @@ scope: |
   Tatsachen stimmen. Werten heißt nicht lügen. In vielen Zeitungen stehen Kommentare gekennzeichnet, oft mit dem Wort
   „Kommentar“ oder „Meinung“.
 blocks:
+  - type: text
+    text: |
+      Mit der Zeugenprobe prüfst du einzelne Sätze. Eine Zeitung besteht aber aus ganzen Texten, und manche davon dürfen
+      werten, andere nicht. Wenn du das weißt, liest du einen Text anders, je nachdem, wo er steht, und du merkst, wann
+      dir jemand eine Meinung als Bericht verkauft.
   - type: section
     id: einstieg
-    title: Zweimal dieselbe Linie
+    title: Zweimal dieselbe Buslinie
     blocks:
       - type: text
-        text: "Im Pausenfunk stehen zwei Texte über dieselbe Sache."
+        text: "Im Pausenfunk stehen zwei Texte über dieselbe Sache. Lies beide und achte darauf, wer etwas findet."
       - type: example
         title: Text A
         blocks:
@@ -50,8 +55,14 @@ blocks:
         explanation: "Ein Kommentar sagt eine Meinung und steht unter dem Namen der Person, die sie hat."
   - type: section
     id: regel
-    title: Woran du beide erkennst
+    title: Was die beiden trennt
     blocks:
+      - type: text
+        text: |
+          Text A sagt, was die Verkehrsbetriebe vorhaben, und nennt eine Zahl, die man nachprüfen kann. Er sagt nicht, ob
+          das gut ist. Text B urteilt („ein schwerer Fehler“), begründet das und steht unter einem Namen. Beide Texte
+          haben also verschiedene Aufgaben: A soll dich ins Bild setzen, B will, dass du mitdenkst und vielleicht
+          zustimmst.
       - type: definition
         term: Nachricht
         explanation:
@@ -62,6 +73,14 @@ blocks:
         explanation:
           "Ein Text mit dem Namen der Person, die ihn schreibt, der eine Meinung zu einem aktuellen Ereignis sagt und
           begründet."
+      - type: text
+        text: |
+          Darum steht in der Nachricht das Wichtigste vorne: Wer nur den Anfang liest, weiß schon das Entscheidende. Der
+          Kommentar braucht dagegen eine Begründung, denn eine Meinung ohne Grund überzeugt niemanden. Auch in ihm müssen
+          die Tatsachen stimmen. In vielen Zeitungen sind Kommentare gekennzeichnet, oft mit dem Wort „Kommentar“ oder
+          „Meinung“.
+
+          **Merke: Frag bei jedem Zeitungstext zuerst, ob er dich ins Bild setzt oder ob jemand darin urteilt.**
       - type: single-choice
         id: w-fragen-anfang
         text: Welcher Satz steht am besten am Anfang einer Nachricht?

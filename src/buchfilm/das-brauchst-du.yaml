@@ -5,6 +5,8 @@ scope: |
 blocks:
   - type: text
     text: |
+      Um Buch und Film zu vergleichen, musst du zuerst das Buch gut lesen: was passiert und wie eine Figur ist.
+
       **Jugendbuch lesen:** Ich kann die Handlung in Schritten erzählen und eine Figur beschreiben.
 
       - Die **Handlung** ist eine Folge von Ereignissen, oft mit einem Höhepunkt.

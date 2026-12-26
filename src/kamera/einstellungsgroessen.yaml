@@ -6,14 +6,19 @@ scope: |
   Halbnah, Nah, Groß, Detail. Die Grenzen sind nicht scharf, besonders zwischen Amerikanisch und Halbnah. Eine Wirkung
   kann entstehen, hängt aber auch von Handlung, Ton und Schnitt ab.
 blocks:
+  - type: text
+    text: |
+      Beim Werbespot habt ihr geplant, was man sieht. Jetzt dreht ihr, und die erste Frage am Set lautet: Wie nah muss
+      die Kamera ran? Stell dir vor, ein Kind versteckt heimlich einen Zettel. Filmt ihr das ganze Klassenzimmer, sieht
+      es niemand. Wer die Entfernung wählt, bestimmt, worauf die Zuschauer achten.
   - type: section
     id: probieren
     title: Stell die Kamera ein
     blocks:
       - type: text
         text:
-          "In der Medienwoche dreht ihr einen kurzen Film. Zuerst entscheidet ihr, wie nah die Kamera kommt. Drück die
-          Knöpfe und sieh, was sich ändert."
+          "Drück die Knöpfe und sieh, was sich ändert. Achte auf eine Frage: Wann erkennst du, was die Figur macht, und
+          wann erkennst du, wie es ihr geht?"
       - type: vue-component
         component: FilmKameraAnzeige
         nojs:
@@ -26,8 +31,15 @@ blocks:
           texte: { data: meldungen-kamera }
   - type: section
     id: regel
-    title: Acht Größen
+    title: Weit weg oder ganz nah
     blocks:
+      - type: text
+        text: |
+          Du hast beim Ausprobieren vermutlich gemerkt: Ganz weit weg siehst du, **wo** jemand ist, aber kaum, was er
+          fühlt. Ganz nah siehst du ein Gesicht oder ein Detail, aber der Ort ist weg. Jede Stufe zeigt also etwas und
+          lässt anderes weg. Die Stufen heißen **Einstellungsgrößen**, von ganz weit nach ganz nah.
+
+          **Merke: Überleg erst, was die Zuschauer bemerken sollen, und wähl dann die Größe.**
       - type: definition
         term: Einstellungsgröße
         explanation: "Wie groß Figur und Umgebung im Bild sind, also wie viel die Kamera zeigt."
@@ -48,7 +60,7 @@ blocks:
           - [Detail, "ein kleiner Teil, zum Beispiel die Augen", etwas Wichtiges]
       - type: text
         text:
-          "Amerikanisch und Halbnah liegen dicht beieinander. Wo ein Bild genau dazwischen liegt, zählt in dieser App
+          "Die Grenzen sind nicht scharf. Amerikanisch und Halbnah liegen dicht beieinander. Wo ein Bild genau dazwischen liegt, zählt in dieser App
           beides."
       - type: single-choice
         id: nah-gross-detail
@@ -113,15 +125,20 @@ blocks:
       - type: open-task
         id: drei-einstellungen
         task: |
-          Eine Figur findet im Schulflur einen Brief und erschrickt. Plane drei Einstellungen, nenne ihre Größen und sag
-          zu jeder, was man sieht.
+          Jonas führt die Kamera. Im Drehbuch eures Kurzfilms steht (ausgedacht):
+
+          „Ben steht allein am leeren Bahnsteig. Er liest auf seinem Handy: ‚Zug fällt aus.‘ Er schaut auf den Koffer
+          mit dem Geschenk für seine Oma.“
+
+          Schreib Jonas eine Notiz mit drei Einstellungen: welche Größe, was man sieht und warum gerade diese Größe.
         points:
-          - text: Meine drei Einstellungen haben verschiedene Größen.
+          - text: "Eine Einstellung zeigt, dass Ben allein an einem Bahnsteig ist (Weit, Totale oder Halbtotale)."
             source: /kamera/einstellungsgroessen/#regel
-          - text: Ich habe zu jeder gesagt, was man sieht.
+          - text: "Die Nachricht „Zug fällt aus“ kann man lesen, weil ich Detail (oder sehr nah auf das Handy) wähle."
             source: /kamera/einstellungsgroessen/#regel
-          - text: Ich kann begründen, warum die nahe und die weite Einstellung an ihrer Stelle stehen.
+          - text: "Bens Gefühl oder der Koffer kommt in einer nahen Einstellung (Nah, Groß oder Detail) vor, und ich sage, was man dort bemerkt."
             source: /kamera/einstellungsgroessen/#regel
         solution: |
-          1. Totale: der lange Flur, die Figur klein, sie bückt sich. 2. Halbnah: sie hält den Brief. 3. Groß: ihr
-          Gesicht, die Augen weit auf. So kann man das Erschrecken mitfühlen.
+          „1. Totale: der leere Bahnsteig, Ben klein mit seinem Koffer. So sieht man, wie allein er ist. 2. Detail: das
+          Display mit ‚Zug fällt aus‘, damit jeder die Nachricht lesen kann. 3. Groß: Bens Gesicht, der Mund sinkt. So
+          spürt man, wie enttäuscht er ist.“

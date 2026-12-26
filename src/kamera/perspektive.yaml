@@ -5,12 +5,17 @@ scope: |
   Die Perspektive sagt, aus welcher Höhe die Kamera auf eine Figur schaut: Vogelperspektive, Aufsicht, Normalsicht,
   Untersicht, Froschperspektive. Wirkungen wie „mächtig“ oder „klein“ sind möglich, aber keine Regel.
 blocks:
+  - type: text
+    text: |
+      Wie nah die Kamera kommt, habt ihr geklärt. Es gibt noch eine zweite Entscheidung: aus welcher Höhe. Denk an ein
+      Kind, das ausgeschimpft wird. Ob die Kamera auf es herabschaut oder zu ihm hinauf, ändert, wie du es siehst, auch
+      wenn alles andere gleich bleibt.
   - type: section
     id: probieren
     title: Heb und senk die Kamera
     blocks:
       - type: text
-        text: "Dieselbe Figur, verschiedene Höhen. Achte darauf, wo der Horizont liegt."
+        text: "Dieselbe Figur, verschiedene Höhen. Achte darauf, wo der Horizont liegt und wie groß dir die Figur vorkommt."
       - type: vue-component
         component: FilmKameraAnzeige
         nojs:
@@ -22,8 +27,15 @@ blocks:
           texte: { data: meldungen-kamera }
   - type: section
     id: regel
-    title: Oben, Augenhöhe, unten
+    title: Die Höhe ändert den Eindruck
     blocks:
+      - type: text
+        text: |
+          Von unten ragt die Figur über den Horizont, von oben liegt viel Boden hinter ihr. Darum kann eine Figur, zu der
+          du hinaufschaust, groß und mächtig wirken, und eine, auf die du hinabschaust, klein. Sicher ist das nicht:
+          Was die Figur tut und was man hört, wirkt mit. Deshalb sagt man „**kann** wirken“.
+
+          **Merke: Die Perspektive legt eine Wirkung nahe, sie legt sie nicht fest.**
       - type: definition
         term: Kameraperspektive
         explanation: "Die Höhe, aus der die Kamera auf das Gezeigte blickt."
@@ -114,16 +126,25 @@ blocks:
     blocks:
       - type: open-task
         id: absicht
-        task:
-          "Ein Film zeigt, wie ein Kind zum ersten Mal allein vor die Klasse tritt. Wähle Größe und Perspektive für das Kind
-          und für die Klasse und begründe beides."
+        task: |
+          Mia führt Regie und fragt dich: „Ich brauche für drei Momente die Einstellung. Was schlägst du vor?“ (Szene
+          ausgedacht)
+
+          1. Lia verliert das Spiel und schaut zur Siegerin auf.
+          2. Die Siegerin reckt jubelnd den Pokal.
+          3. Später setzen sich beide auf die Bank und reden.
+
+          Schreib Mia zu jedem Moment Größe und Perspektive und warum.
         points:
-          - text: Ich nenne für beide Bilder eine Größe und eine Perspektive.
+          - text: "Moment 1: Ich wähle die Höhe so, dass man Lias Gefühl merkt, zum Beispiel Aufsicht auf Lia, weil sie dann klein wirken kann."
             source: /kamera/perspektive/#regel
-          - text: Ich begründe mit „kann wirken“, nicht als Gesetz.
+          - text: "Moment 2: Ich kann begründen, warum die Siegerin zum Beispiel in Untersicht groß wirken kann."
             source: /kamera/perspektive/#regel
-          - text: Ich habe gesagt, was man in jedem Bild sieht.
+          - text: "Moment 3: Ich wähle Normalsicht, weil beide nun auf gleicher Höhe reden."
+            source: /kamera/perspektive/#regel
+          - text: "Zu jedem Moment nenne ich eine Größe, mit der man das Wichtige sieht, etwa Nah für die Gesichter beim Gespräch."
             source: /kamera/einstellungsgroessen/#regel
         solution: |
-          Das Kind: Nah, Aufsicht. Es kann klein und unsicher wirken. Die Klasse: Totale, Normalsicht vom Pult aus, so
-          sieht man, wie viele ihm zuschauen.
+          „1: Nah, Aufsicht. Lia kann klein und enttäuscht wirken. 2: Halbtotale mit Pokal, Untersicht. Die Siegerin
+          kann groß und stolz wirken. 3: Halbnah, Normalsicht: Die beiden sind jetzt gleich auf gleich, und man sieht
+          ihre Gesten.“

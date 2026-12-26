@@ -4,11 +4,11 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 3 }
 ---
 
 # Increment: ueberarbeitung
@@ -75,8 +75,9 @@ Kapitel „Wandel“ in deutsch-sprache-und-wirkung (Branch `work`).
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] (skipped: Keine neue Art von Inhalt, nur Muster der ersten Version.) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Orchestrator: „Ja zu (a), (b) und (d). Zu (c): 'Aus einem Buch, das du kennst' fällt weg, aber nicht ersatzlos [...] Weiter bis 'Fertig' ohne Zwischenstopp.“
 
 ### Answers
 
@@ -91,16 +92,17 @@ Kapitel „Wandel“ in deutsch-sprache-und-wirkung (Branch `work`).
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: keine neue Komponente und keine neue Übungsart) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: „Ja zu (a), (b) und (d). Zu (c) mit Änderung. Weiter bis Fertig ohne Zwischenstopp.“
 
 ### Content method
 
@@ -119,7 +121,7 @@ Je Seite: erster Absatz (Anschluss + Wozu an einer Lage), Fund, eine Erklärung 
 | perspektive | dieselbe Figur, zwei Höhen | Erklärung zum Fund | drei Momente einer Szene |
 | schnitt-und-montage | zwei Bilder, zwei Geschichten | Übergang und Bildfolge als zwei Ebenen, zwei Sortierungen | keine |
 | ton | dasselbe Bild, anderer Ton | Erklärung | Storyboard zu einer gedruckten Szene |
-| zwei-treppen | Satz im Buch, Hände im Film | Anschluss | entfällt (hatte kein Material) |
+| zwei-treppen | Satz im Buch, Hände im Film | Anschluss | ausgedachter Buchausschnitt und beschriebene Filmszene: an die Filmklub-Zeitung, was der Film anders macht und warum |
 | aenderungen-bewerten | zwei Urteile | Anschluss | Antwort auf eine Filmkritik mit Fehler |
 | dramentext | Probenblatt: was hört das Publikum? | Karten in eine Erklärung; Karten mit demselben Namen in allen drei Fächern | keine |
 | erzaehlung-zu-szene | dieselbe Stelle erzählt und gespielt | Anschluss, Steckbrief | Erzählstelle mit Gedanke für die Theater-AG |
@@ -140,15 +142,22 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
 - [ ] Load skill `lernapps-explainer` and the content guide.
 - [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Kapitel 1 Nachricht nach Nachtrag 7 umbauen (ich selbst)
+- [ ] Kapitel 2 Zeitung umbauen (ich selbst)
+- [ ] Kapitel 3 Werbung umbauen (ich selbst)
+- [ ] Kapitel 4 Kamera umbauen (ich selbst)
+- [ ] Kapitel 5 Schnitt und Ton umbauen (ich selbst)
+- [ ] Kapitel 6 Buch und Film umbauen (ich selbst)
+- [ ] Kapitel 7 Theater umbauen (ich selbst)
+<!-- tasks: slices (7 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.

@@ -7,38 +7,58 @@ scope: |
   eine Unterzeile darunter gehören. Der Vorspann fasst das Wichtigste in wenigen Sätzen zusammen. Unter einem Foto
   steht die Bildunterschrift. Ein Anreißer ist ein kurzer Hinweis auf einen Text weiter hinten.
 blocks:
+  - type: text
+    text: |
+      Du weißt jetzt, was Nachricht, Kommentar und Reportage tun. Aber wer eine Zeitung aufschlägt oder eine Startseite
+      öffnet, liest nicht alles. Oft reicht ein kurzer Blick, und man glaubt zu wissen, was heute wichtig ist. Wer die
+      Seite gestaltet hat, hat also mitentschieden, was du dir merkst.
   - type: section
     id: einstieg
-    title: Der erste Blick
+    title: Drei Sekunden für eine Seite
     blocks:
       - type: text
-        text: "Der Pausenfunk braucht eine Titelseite. Sie entscheidet, was die Leser zuerst sehen."
-      - type: text
-        text:
-          "Aus Kapitel 1 weißt du: Eine Nachricht informiert, ein Kommentar wertet, eine Reportage lässt miterleben. Eine
-          Zeitung mischt alle drei, und die Redaktion entscheidet, was wo steht."
+        text: "Schau drei Sekunden auf die Titelseite der erfundenen Schülerzeitung, dann beantworte die Frage darunter."
       - type: figure
         image: images/titelseite.svg
         source: eigene Zeichnung
         licence: CC-BY-4.0
         alt: "Titelseite der erfundenen Schülerzeitung Pausenfunk mit großer Überschrift, Foto, Texten und einem Kasten."
-        caption: "So könnte die Titelseite aussehen. Wie heißen ihre Teile?"
+        caption: "So könnte die Titelseite aussehen."
+      - type: single-choice
+        id: erster-blick
+        text: "Was siehst du auf dieser Seite wahrscheinlich zuerst, und warum?"
+        options:
+          - text: "Den kleinen Kasten unten rechts, weil er einen Rahmen hat."
+            correct: false
+            info: "Der Rahmen fällt auf, aber der Kasten ist klein und steht weit unten."
+          - text: "Die Zeile unter dem Foto, weil man Bildern zuerst vertraut."
+            correct: false
+            info: "Die Zeile ist klein. Man liest sie meist erst, wenn das Foto den Blick geholt hat."
+          - text: "Die große Überschrift, weil sie groß ist und weit oben steht."
+            correct: true
+            info: "Größe und Platz lenken den Blick."
+        explanation: "Die Seite entscheidet mit, was du zuerst siehst."
   - type: section
     id: regel
-    title: Aufmacher und Vorspann
+    title: Warum du genau dort hinschaust
     blocks:
+      - type: text
+        text: |
+          Groß, fett und weit oben: Das sieht man zuerst, und deshalb setzt die Redaktion dorthin, was sie für am
+          wichtigsten hält. Ganz oben steht der Name der Zeitung. Darunter bekommt ein Text den größten Platz, und zu
+          seiner großen Überschrift gehören oft kleinere Zeilen darüber und darunter.
+      - type: definition
+        term: Zeitungskopf
+        explanation: "Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe."
+      - type: definition
+        term: Schlagzeile
+        explanation: "Die große Überschrift, die den Blick anzieht. Sie ist nur die Überschrift, der Aufmacher ist der ganze Text."
       - type: definition
         term: Dachzeile
         explanation: "Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht."
       - type: definition
-        term: Schlagzeile
-        explanation: "Die große Überschrift, die den Blick anzieht."
-      - type: definition
-        term: Vorspann
-        explanation: Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen.
-      - type: definition
-        term: Bildunterschrift
-        explanation: "Der Satz unter einem Foto, der sagt, was darauf zu sehen ist."
+        term: Unterzeile
+        explanation: "Eine kleinere Zeile unter der Schlagzeile. Sie ergänzt eine Einzelheit."
       - type: single-choice
         id: zeilen
         text: "Über der Schlagzeile „Wasser für alle“ steht „Neuer Trinkbrunnen auf dem Hof“. Wozu dient diese Zeile?"
@@ -53,15 +73,14 @@ blocks:
             correct: false
             info: "Der Vorspann steht unter den Überschriften und ist länger."
         explanation: "Dachzeile, Schlagzeile und Unterzeile gehören zusammen."
+      - type: text
+        text: "Die Überschriften sagen wenig. Wer mehr wissen will, liest weiter, und wer nur kurz schaut, soll trotzdem das Wichtigste mitnehmen. Dafür gibt es noch mehr Bausteine."
       - type: definition
-        term: Zeitungskopf
-        explanation: "Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe."
+        term: Vorspann
+        explanation: Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen. Danach folgt der lange Haupttext.
       - type: definition
-        term: Unterzeile
-        explanation: "Eine kleinere Zeile unter der Schlagzeile. Sie ergänzt eine Einzelheit."
-      - type: definition
-        term: Haupttext
-        explanation: Der lange Text nach dem Vorspann.
+        term: Bildunterschrift
+        explanation: "Der Satz unter einem Foto, der sagt, was darauf zu sehen ist."
       - type: definition
         term: Anreißer
         explanation: "Ein kurzer Hinweis auf der Titelseite auf einen Text weiter hinten."
@@ -87,12 +106,6 @@ blocks:
               - { x: 96, y: 79, text: Anreißer }
         pairsFrom: material
         explanation: "Vom Kopf bis zum Anreißer: Jedes Teil hat seine Aufgabe."
-      - type: definition
-        term: Meldung
-        explanation: "Eine kurze Nachricht über ein Ereignis."
-      - type: definition
-        term: Aufmacher
-        explanation: "Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile."
       - type: ordering
         id: reihenfolge
         text: "So liest man den Aufmacher von oben nach unten. Ordne die Teile."
@@ -100,8 +113,17 @@ blocks:
         explanation:
           "Die Dachzeile ordnet ein, die Schlagzeile zieht den Blick an, Unterzeile und Vorspann erklären mehr, dann
           folgt der Text."
+  - type: section
+    id: uebung
+    title: Welche Meldung nach oben?
+    blocks:
       - type: text
-        text: "Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind davon betroffen?"
+        text: |
+          Den größten Platz bekommt nur eine Meldung. Die Redaktion fragt dafür: Ist sie neu? Wen betrifft sie, und wie
+          viele? Müssen die Leser etwas tun? Was klein und unten steht, wirkt weniger wichtig, auch wenn es wahr ist.
+      - type: definition
+        term: Aufmacher
+        explanation: "Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile."
       - type: single-choice
         id: aufmacher
         text: Welche Meldung sollte der Aufmacher der nächsten Ausgabe sein?
@@ -116,15 +138,6 @@ blocks:
             correct: true
             info: "Es ist neu, betrifft viele, und alle müssen jetzt handeln."
         explanation: "Ein Aufmacher ist neu und betrifft viele."
-  - type: section
-    id: uebung
-    title: Die Aufmachung entscheidet
-    blocks:
-      - type: example
-        title: Vorsicht, typischer Fehler
-        blocks:
-          - type: text
-            text: Der **Aufmacher** ist der ganze wichtigste Text. Die **Schlagzeile** ist nur seine große Überschrift.
       - type: single-choice
         id: zwei-seiten
         text: "Titelseite A macht groß auf mit „Heizung kaputt: Unterricht fällt aus“. Titelseite B macht groß auf mit
@@ -140,3 +153,5 @@ blocks:
             correct: false
             info: Der Blick geht zuerst zur größten Schlagzeile.
         explanation: Schon die Aufmachung lenkt den Blick.
+      - type: text
+        text: "**Merke: Die Größe und der Platz sagen dir, was die Redaktion wichtig findet, nicht, was wichtig ist.**"

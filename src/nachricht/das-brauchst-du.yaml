@@ -6,6 +6,8 @@ scope: |
 blocks:
   - type: text
     text: |
+      Bevor du Zeitungstexte untersuchst, brauchst du eine Frage, die bei jedem Text hilft.
+
       **Textfunktionen:** Ich kann erkennen, ob ein Text erzählt, beschreibt, informiert, anleitet oder überzeugen will.
 
       Frag dich bei jedem Text: Was soll er bei dir erreichen?

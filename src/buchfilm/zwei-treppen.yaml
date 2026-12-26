@@ -6,6 +6,29 @@ scope: |
   hinzugefügt? Ein Film erzählt mit Bildern und Ton. Was im Buch erzählt wird, kann im Film gezeigt werden. Das ist
   dann dasselbe Ereignis, kein neues.
 blocks:
+  - type: text
+    text: |
+      Ton und Bild können erzählen, was kein Satz sagt. Das merkst du, wenn ein Buch verfilmt wird. Nach dem Kino sagt
+      jemand: „Im Buch war das ganz anders!“ Aber was genau war anders, und was wurde nur anders gezeigt? Wer das
+      auseinanderhält, kann über einen Film reden, statt nur „schöner“ oder „schlechter“ zu sagen.
+  - type: section
+    id: einstieg
+    title: Ein Satz und zwei Hände
+    blocks:
+      - type: single-choice
+        id: gezeigt
+        text: "Die Klasse hat das erfundene Buch „Der Kompass“ verfilmt. Im Buch steht „Jonna hatte Angst“, im Film hörst du kein Wort davon, du siehst nur ihre zitternden Hände. Was ist passiert?"
+        options:
+          - text: Ein hinzugefügtes Ereignis, denn die Hände stehen nicht im Buch.
+            correct: false
+            info: "Die Angst steht im Buch. Der Film zeigt sie nur."
+          - text: Ein weggelassenes Gefühl, weil niemand „Angst“ sagt.
+            correct: false
+            info: "Das Gefühl ist da, nur ohne das Wort."
+          - text: Dasselbe, gezeigt statt erzählt.
+            correct: true
+            info: "Der Film übersetzt Gefühle oft in sichtbare Zeichen."
+        explanation: "Ein Film zeigt Gedanken oft mit Gesicht, Gesten, Musik oder Stimme aus dem Off."
   - type: section
     id: buch
     title: Die Treppe des Buchs
@@ -70,22 +93,13 @@ blocks:
           - [weggelassen, "es fehlt im Film"]
           - [hinzugefügt, "es steht nur im Film"]
       - type: text
-        text: "Passiert dasselbe, aber ein Teil ist anders (wer dabei ist, wo oder wie es geschieht), dann heißt das
-          **verändert**. Die Filmszenen bilden die zweite Treppe."
-      - type: single-choice
-        id: gezeigt
-        text: "Im Buch steht: „Sie hatte Angst.“ Im Film sieht man ihre zitternden Hände. Was ist das?"
-        options:
-          - text: Ein hinzugefügtes Ereignis, denn die Hände stehen nicht im Buch.
-            correct: false
-            info: "Die Angst steht im Buch. Der Film zeigt sie nur."
-          - text: Ein weggelassenes Gefühl, weil niemand „Angst“ sagt.
-            correct: false
-            info: "Das Gefühl ist da, nur ohne das Wort."
-          - text: Dasselbe, gezeigt statt erzählt.
-            correct: true
-            info: "Der Film übersetzt Gefühle oft in sichtbare Zeichen."
-        explanation: "Ein Film zeigt Gedanken oft mit Gesicht, Gesten, Musik oder Stimme aus dem Off."
+        text: |
+          Ein Buch erzählt mit Sätzen, ein Film zeigt Bilder und lässt Töne hören. Deshalb ist nicht jeder Unterschied im
+          Wortlaut ein Unterschied in der Geschichte. Die Filmszenen bilden eine zweite Treppe neben der des Buchs, und
+          für jeden Schritt fragst du, ob sein Partner dasselbe Ereignis ist. Passiert dasselbe, aber ein Teil ist anders
+          (wer dabei ist, wo oder wie es geschieht), dann heißt das **verändert**.
+
+          **Merke: Such erst den Partner im Buch, und frag dann, ob wirklich etwas anderes passiert.**
   - type: section
     id: uebung
     title: Buch und Film Schritt für Schritt
@@ -135,20 +149,34 @@ blocks:
         explanation: Erst suchst du den Partner im Buch. Gibt es keinen, ist die Szene hinzugefügt.
   - type: section
     id: selbst
-    title: Deine Änderung
+    title: Deine Filmkritik
     blocks:
       - type: open-task
         id: eine-aenderung
-        task:
-          "Wähle aus einem Buch, das du kennst, eine Szene. Beschreibe, wie ein Film sie verändern könnte, und sag, was
-          dadurch anders wirkt."
+        task: |
+          Du schreibst für die Zeitung des Filmklubs. Hier sind die Buchstelle und die Filmszene (beide ausgedacht):
+
+          **Buch „Die Laterne“:** „Am Abend sagte Juri seiner Schwester Noemi, dass er Angst vor der Nachtwanderung habe.
+          Noemi lachte nicht. Sie gab ihm ihre Laterne und ging neben ihm bis zur alten Brücke. Dort erzählte sie, dass sie
+          früher auch Angst gehabt hatte.“
+
+          **Filmszene:** Totale: Juri steht allein am Waldrand, der Mund öffnet sich und schließt sich wieder. Stille. Nah:
+          Noemi sieht seine zitternden Hände, nimmt die Laterne und drückt sie ihm in die Hand. Schnitt. Detail: die alte
+          Brücke. Die beiden gehen nebeneinander, man hört nur Schritte und eine leise Melodie.
+
+          Schreib für die Filmklub-Zeitung vier bis sechs Sätze: Was macht der Film anders, was zeigt er nur anders, und was
+          bewirkt das?
         points:
-          - text: Ich habe die Szene des Buchs und die Filmfassung beschrieben.
-            source: /buchfilm/zwei-treppen/#uebung
-          - text: Ich nenne die Art des Unterschieds (gleich, verändert, weggelassen, hinzugefügt).
+          - text: "Juris Angst ist dieselbe: Im Buch sagt er sie, im Film zeigen Hände und Schweigen sie (gezeigt statt erzählt)."
             source: /buchfilm/zwei-treppen/#regel
-          - text: Ich begründe, was dadurch anders wirkt.
+          - text: "Noemis Erzählen an der Brücke fehlt im Film. Die beiden gehen nur nebeneinander."
+            source: /buchfilm/zwei-treppen/#regel
+          - text: "Ich sage, was das bewirkt, zum Beispiel: Man weiß nicht mehr, dass Noemi selbst Angst hatte, und die Nähe der beiden zeigt sich nur durch das gemeinsame Gehen."
             source: /buchfilm/aenderungen-bewerten/#regel
+          - text: "Ich nenne mindestens ein Mittel des Films (etwa Stille, Detail, leise Melodie) und was es erzählt."
+            source: /schnitt/ton/#stille
         solution: |
-          Im Buch liest die Figur den Brief in der Nacht. Im Film liest sie ihn am Morgen auf dem Schulweg (verändert).
-          Das kann die Spannung nehmen, weil niemand schläft und nichts heimlich geschieht.
+          „Juri hat im Film Angst wie im Buch, aber er sagt es nicht: Man sieht es an seinen zitternden Händen, und die
+          Stille lässt uns warten. Noemi gibt ihm wie im Buch die Laterne. Weggelassen ist, dass sie an der Brücke erzählt,
+          früher selbst Angst gehabt zu haben. Dadurch wirkt ihr Mut wie selbstverständlich, und wir erfahren weniger über
+          sie. Die leise Melodie zeigt, dass es den beiden zusammen besser geht.“
