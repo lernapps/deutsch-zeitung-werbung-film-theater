@@ -63,6 +63,8 @@ seiner großen Überschrift gehören oft kleinere Zeilen darüber und darunter.
 
 - **Zeitungskopf**: Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe.
 
+- **Aufmacher**: Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile.
+
 - **Schlagzeile**: Die große Überschrift, die den Blick anzieht. Sie ist nur die Überschrift, der Aufmacher ist der ganze Text.
 
 - **Dachzeile**: Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht.
@@ -87,8 +89,6 @@ Die Überschriften sagen wenig. Wer mehr wissen will, liest weiter, und wer nur 
 
 Den größten Platz bekommt nur eine Meldung. Die Redaktion fragt dafür: Ist sie neu? Wen betrifft sie, und wie
 viele? Müssen die Leser etwas tun? Was klein und unten steht, wirkt weniger wichtig, auch wenn es wahr ist.
-
-- **Aufmacher**: Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile.
 
 - Aufgabe `aufmacher` (unten)
 

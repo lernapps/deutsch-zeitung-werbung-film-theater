@@ -63,16 +63,7 @@ lässt anderes weg. Die Stufen heißen **Einstellungsgrößen**, von ganz weit n
 
 - **Einstellungsgröße**: Wie groß Figur und Umgebung im Bild sind, also wie viel die Kamera zeigt.
 
-Von weit nach nah:
-- Größe | Was du siehst | Kann zeigen
-- Weit | weite Landschaft, Menschen winzig | den Ort, die Figur verloren darin
-- Totale | die ganze Figur klein in der Umgebung | wo die Handlung spielt
-- Halbtotale | die Figur von Kopf bis Fuß | die Körperhaltung
-- Amerikanisch | etwa ab den Oberschenkeln | Haltung und Hände
-- Halbnah | etwa ab der Hüfte | Gesten
-- Nah | Kopf und Brust | Gesten und Miene
-- Groß | das ganze Gesicht | ein Gefühl
-- Detail | ein kleiner Teil, zum Beispiel die Augen | etwas Wichtiges
+Von weit nach nah heißen sie: Weit, Totale, Halbtotale, Amerikanisch, Halbnah, Nah, Groß und Detail.
 
 Die Grenzen sind nicht scharf. Amerikanisch und Halbnah liegen dicht beieinander. Wo ein Bild genau dazwischen liegt, zählt in dieser App beides.
 

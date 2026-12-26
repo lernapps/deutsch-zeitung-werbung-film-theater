@@ -114,6 +114,8 @@ Friedrich Schiller hat 1804 das Drama „Wilhelm Tell“ geschrieben. Tell musst
 >
 > – Friedrich Schiller, Wilhelm Tell, 4. Aufzug, 3. Szene, 1804
 
+Worthilfen: „Vollend ich’s“ heißt „bringe ich es zu Ende“, „erlangen“ heißt hier „erreichen“, „wehret“ heißt „hindert“.
+
 - Aufgabe `monolog` (unten)
 
 - Aufgabe `tritt-auf` (unten)
@@ -220,10 +222,10 @@ Friedrich Schiller hat 1804 das Drama „Wilhelm Tell“ geschrieben. Tell musst
 - Aufgabe: Drei Ausschnitte. Welcher ist ein Monolog?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ MIA: Wo warst du? JONAS: Im Keller, ganz allein. – Hier antwortet jemand: Das ist ein Dialog.
-  - ✓ MIA (allein, sieht auf den Schlüssel): Wenn ich aufschließe, weiß ich es. Will ich das? – Niemand antwortet, Mia spricht ihre Gedanken aus.
-  - ✗ (JONAS kommt herein. MIA versteckt schnell den Schlüssel.) – Hier spricht niemand: Das ist eine Regieanweisung.
-- Lösung: MIA (allein, sieht auf den Schlüssel): Wenn ich aufschließe, weiß ich es. Will ich das?
+  - ✗ MIA: Wo warst du so lange? JONAS: Im Keller, ganz allein, eine Stunde. – Hier antwortet jemand: Das ist ein Dialog.
+  - ✓ MIA (sieht auf den Schlüssel): Wenn ich aufschließe, weiß ich es. Will ich das? – Niemand antwortet, Mia spricht ihre Gedanken aus.
+  - ✗ (JONAS kommt herein. MIA versteckt schnell den Schlüssel in der Tasche.) – Hier spricht niemand: Das ist eine Regieanweisung.
+- Lösung: MIA (sieht auf den Schlüssel): Wenn ich aufschließe, weiß ich es. Will ich das?
 - Erklärung: Im Monolog spricht eine Figur allein.
 - Link: [../?via=tutor#welcher-monolog](../?via=tutor#welcher-monolog)
 

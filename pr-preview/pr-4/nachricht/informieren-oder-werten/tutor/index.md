@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Sätze auf den Regler schieben und die Signale finden, die eine Meinung zeigen.
 
-Eure Klasse macht eine Medienwoche und schreibt die Schülerzeitung „Pausenfunk“. Wer liest, will wissen: Ist das
+Du weißt, dass Texte informieren oder überzeugen können. In der Medienwoche schreibt eure Klasse die Schülerzeitung „Pausenfunk“. Wer liest, will wissen: Ist das
 so passiert, oder findet das nur jemand? Wenn du beides in deinen Texten vermischst, halten Leute deine Meinung
 für eine Tatsache. Und wenn du es in fremden Texten nicht erkennst, übernimmst du eine Meinung, ohne es zu merken.
 
@@ -68,7 +68,7 @@ Tom. Ob ein Satz so etwas tut, prüfst du mit der **Zeugenprobe**: Stell dir vie
 haben. Würde jeder den Satz genauso sagen? Dann informiert er. Sagt ihn nur, wer es so sieht, dann wertet er.
 
 Verraten wird eine Wertung oft durch ein wertendes Adjektiv (ein **kluger** Plan), durch Wörter wie
-**endlich**, **leider** oder **zum Glück**, durch eine Übertreibung (die **beste** Idee des Jahres), durch eine
+**endlich**, **leider** oder **zum Glück**, durch eine Übertreibung (die **beste** Idee des Jahres, eine höchste Steigerung), durch eine
 Aufforderung (**Kommt alle!**) oder durch einen Satz, der sagt, was sein **sollte**. Diese Wörter sind aber nur
 Hinweise. Nicht jedes Adjektiv wertet: Dass ein Radweg **neu** und **800 Meter lang** ist, kann jeder
 nachprüfen. Auch ein Superlativ kann informieren, etwa „der **längste** Fluss“, denn man kann messen. Und wer
@@ -215,7 +215,7 @@ Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu we
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Meine Nachricht nennt, wer wann wo gegen wen wie hoch gewonnen hat: Schulmannschaft, Freitag, Sportplatz am Mühlweg, Grünberg, 3 zu 1. Quelle: [/nachricht/informieren-oder-werten/#regel](../../../nachricht/informieren-oder-werten/#regel)
   - P2 (Inhalt) Gestrichen sind „tolle“, „zum Glück“, „Endlich“ und der Satz vom Wahnsinnsspiel, denn das zeigt nur, wie Milan das Spiel findet. Quelle: [/nachricht/informieren-oder-werten/#regel](../../../nachricht/informieren-oder-werten/#regel)
-  - P3 (Inhalt) Den Satz mit dem Trainer habe ich behalten dürfen, aber so, dass man sieht, dass er das meint. Dass er es gesagt hat, kann man nachprüfen. Quelle: [/nachricht/informieren-oder-werten/#regel](../../../nachricht/informieren-oder-werten/#regel)
-- Musterantwort: „Die Fußballmannschaft unserer Schule hat am Freitag auf dem Sportplatz am Mühlweg 3 zu 1 gegen die Schule aus Grünberg gewonnen. Der Grünberger Trainer meinte, sein Team habe unglücklich verloren.“ „Ich habe ‚tolle‘, ‚zum Glück‘, ‚Endlich‘ und den letzten Satz gestrichen, weil sie nur sagen, wie du das Spiel findest. Der Satz mit dem Trainer bleibt: Er sagt, was jemand gemeint hat, und nennt, wer.“
+  - P3 (Inhalt) Den Satz mit dem Trainer habe ich behalten, und man sieht, dass das seine Meinung ist. Dass er es gesagt hat, kann man nachprüfen. Quelle: [/nachricht/informieren-oder-werten/#regel](../../../nachricht/informieren-oder-werten/#regel)
+- Musterantwort: „Die Mannschaft unserer Schule hat am Freitag auf dem Sportplatz am Mühlweg 3 zu 1 gegen die Schule aus Grünberg gewonnen. Der Grünberger Trainer meinte, sein Team habe unglücklich verloren.“ „Ich habe ‚tolle‘, ‚zum Glück‘, ‚Endlich‘ und den letzten Satz gestrichen, weil sie nur sagen, wie du das Spiel findest. Der Satz mit dem Trainer bleibt: Er sagt, was jemand gemeint hat, und nennt, wer.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sachlich-umschreiben](../?via=tutor#sachlich-umschreiben)

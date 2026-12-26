@@ -63,13 +63,7 @@ Was die Figur tut und was man hört, wirkt mit. Deshalb sagt man „**kann** wir
 
 - **Kameraperspektive**: Die Höhe, aus der die Kamera auf das Gezeigte blickt.
 
-Fünf Perspektiven:
-- Perspektive | Blick, kann wirken
-- Vogelperspektive | senkrecht oder sehr steil von oben: verloren, klein
-- Aufsicht | schräg von oben: unterlegen
-- Normalsicht | auf Augenhöhe: nüchtern, gleich auf gleich
-- Untersicht | schräg von unten: groß, mächtig
-- Froschperspektive | vom Boden aus: riesig, bedrohlich
+Von oben nach unten heißen die Höhen: Vogelperspektive, Aufsicht, Normalsicht (Augenhöhe), Untersicht und Froschperspektive.
 
 - Aufgabe `kein-gesetz` (unten)
 
@@ -279,13 +273,13 @@ Fünf Perspektiven:
 
 ### Aufgabe absicht
 
-- Aufgabe: Mia führt Regie und fragt dich: „Ich brauche für drei Momente die Einstellung. Was schlägst du vor?“ (Szene ausgedacht) 1. Lia verliert das Spiel und schaut zur Siegerin auf. 2. Die Siegerin reckt jubelnd den Pokal. 3. Später setzen sich beide auf die Bank und reden. Schreib Mia zu jedem Moment Größe und Perspektive und warum.
+- Aufgabe: Mia führt Regie und fragt dich: „Ich brauche für drei Momente die Einstellung. Was schlägst du vor?“ (Szene ausgedacht) 1. Noor steht zum ersten Mal unten am Sprungturm und schaut hinauf. 2. Oben auf dem Brett zögert sie und blickt ins Wasser. 3. Später sitzen Noor und der Trainer nebeneinander am Beckenrand. Schreib Mia zu jedem Moment Größe und Perspektive und warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Moment 1: Ich wähle die Höhe so, dass man Lias Gefühl merkt, zum Beispiel Aufsicht auf Lia, weil sie dann klein wirken kann. Quelle: [/kamera/perspektive/#regel](../../../kamera/perspektive/#regel)
-  - P2 (Inhalt) Moment 2: Ich kann begründen, warum die Siegerin zum Beispiel in Untersicht groß wirken kann. Quelle: [/kamera/perspektive/#regel](../../../kamera/perspektive/#regel)
-  - P3 (Inhalt) Moment 3: Ich wähle Normalsicht, weil beide nun auf gleicher Höhe reden. Quelle: [/kamera/perspektive/#regel](../../../kamera/perspektive/#regel)
-  - P4 (Inhalt) Zu jedem Moment nenne ich eine Größe, mit der man das Wichtige sieht, etwa Nah für die Gesichter beim Gespräch. Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
-- Musterantwort: „1: Nah, Aufsicht. Lia kann klein und enttäuscht wirken. 2: Halbtotale mit Pokal, Untersicht. Die Siegerin kann groß und stolz wirken. 3: Halbnah, Normalsicht: Die beiden sind jetzt gleich auf gleich, und man sieht ihre Gesten.“
+  - P1 (Inhalt) Moment 1: Ich zeige, wie hoch der Turm für Noor wirkt, zum Beispiel mit Untersicht auf den Turm und einer Totalen oder Halbtotalen. Quelle: [/kamera/perspektive/#regel](../../../kamera/perspektive/#regel)
+  - P2 (Inhalt) Moment 2: Ich wähle eine Perspektive, die ihre Angst zeigen kann, etwa Vogelperspektive oder Aufsicht von oben auf Noor oder das Wasser, und begründe es. Quelle: [/kamera/perspektive/#regel](../../../kamera/perspektive/#regel)
+  - P3 (Inhalt) Moment 3: Ich wähle Normalsicht, weil beide jetzt ruhig auf gleicher Höhe sitzen. Quelle: [/kamera/perspektive/#regel](../../../kamera/perspektive/#regel)
+  - P4 (Inhalt) Zu jedem Moment nenne ich eine Größe, mit der man das Wichtige sieht, etwa Nah oder Groß, wenn man Noors Gesicht lesen soll. Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
+- Musterantwort: „1: Halbtotale, Untersicht am Turm hoch. Er kann riesig wirken. 2: Nah auf Noor, Aufsicht von oben. Sie kann klein und ängstlich wirken. 3: Halbnah, Normalsicht. Die beiden reden gleich auf gleich.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#absicht](../?via=tutor#absicht)

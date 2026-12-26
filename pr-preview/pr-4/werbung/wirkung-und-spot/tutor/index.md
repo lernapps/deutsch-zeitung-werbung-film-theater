@@ -57,25 +57,27 @@ was die Zuschauer nacheinander erleben sollen.
 
 - Aufgabe `klingel-zwei` (unten)
 
-### Vom Hinschauen zum Kaufen
-
-Bei B hat die Klingel eine Zielgruppe. Ein Spot braucht außerdem eine Reihenfolge: Erst soll man hinschauen, dann mehr wissen wollen, dann die Ware haben wollen und zuletzt etwas tun. Ein altes Modell dafür heißt **AIDA**. Nicht jede Werbung und nicht jeder Mensch folgt diesen Schritten.
-
-- **AIDA**: Ein altes Werbemodell: Aufmerksamkeit, Interesse, Wunsch (desire), Handlung (action).
+### Für wen ist das gemacht?
 
 - **Zielgruppe**: Die Menschen, die eine Werbung besonders ansprechen soll.
 
-- Aufgabe `aida-schritte` (unten)
-
 Die **Zielgruppe** verrät sich durch drei Fragen: Wer ist im Bild? Wer wird angesprochen (du, Sie)? Und wer bezahlt? Oft sind das nicht dieselben.
 
-**Merke: Wer angesprochen wird, sagt dir, wen die Werbung gewinnen will.**
+**Merke: Frag, wer im Bild ist, wer angesprochen wird und wer bezahlt.**
 
 - Aufgabe `zielgruppe` (unten)
 
+### Vom Hinschauen zum Kaufen
+
+Wer angesprochen werden soll, steht damit fest. Ein Spot braucht außerdem eine Reihenfolge: Erst soll man hinschauen, dann mehr wissen wollen, dann die Ware haben wollen und zuletzt etwas tun. Ein altes Modell dafür heißt **AIDA**. Nicht jede Werbung und nicht jeder Mensch folgt diesen Schritten.
+
+- **AIDA**: Ein altes Werbemodell: Aufmerksamkeit (attention), Interesse (interest), Wunsch (desire), Handlung (action).
+
+- Aufgabe `aida-schritte` (unten)
+
 ### Informieren oder beeinflussen?
 
-Bilder und Reihenfolge lenken dich, Wörter tun es auch. Auf dem Regler siehst du, welche Wörter in einem Satz das Wissen verlassen: links informiert ein Satz (was es ist, was es kostet), rechts will er beeinflussen. Gezählt wird wie vorher: ein wertendes Wort eine Stufe (auch beim Preis, etwa „nur“ oder „unschlagbare“), ein werbender Zusatzsatz zwei. Weitere Angaben zählen nicht. Eine Stufe daneben zählt, wenn die Reihenfolge stimmt.
+Bilder und Reihenfolge lenken dich, Wörter tun es auch. Auf dem Regler siehst du, welche Wörter in einem Satz mehr wollen, als dir etwas zu sagen: links informiert ein Satz (was es ist, was es kostet), rechts will er beeinflussen. So zählen wir hier, wie beim Regler in der Zeitung: ein wertendes Wort eine Stufe (auch beim Preis, etwa „nur“ oder „unschlagbare“), ein werbender Zusatzsatz zwei. Weitere Angaben zählen nicht. Eine Stufe daneben zählt, wenn die Reihenfolge stimmt.
 
 - Aufgabe `regler-werbung` (unten)
 
@@ -107,14 +109,6 @@ Was sieht und hört man in diesem Spot?:
 - Erklärung: Werbung wählt aus, wen sie anspricht, und wählt danach ihre Wörter.
 - Link: [../?via=tutor#klingel-zwei](../?via=tutor#klingel-zwei)
 
-### Aufgabe aida-schritte
-
-- Aufgabe: Ein Spot für die Rollrakete. Ordne, was er nacheinander erreichen will (AIDA).
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Trommelschlag, ein Kind saust vorbei., 2. Aus der Nähe: die zwei Bremsen., 3. Freunde lachen: „Will ich auch!“, 4. Schrift: „Jetzt im Laden.“
-- Erklärung: Erst hinschauen (Aufmerksamkeit), dann mehr wissen wollen (Interesse), dann haben wollen (Wunsch), dann etwas tun (Handlung).
-- Link: [../?via=tutor#aida-schritte](../?via=tutor#aida-schritte)
-
 ### Aufgabe zielgruppe
 
 - Aufgabe: Der Spot zeigt Kinder, die mit dem Roller zur Schule fahren, und am Ende sagt eine Mutter: „Zwei Bremsen, damit du sicher bist.“ Wen soll er vor allem ansprechen?
@@ -126,6 +120,14 @@ Was sieht und hört man in diesem Spot?:
 - Lösung: Kinder, die es cool finden, und Eltern, die bezahlen und auf Sicherheit achten.
 - Erklärung: Eine Werbung kann mehrere Zielgruppen ansprechen: wer benutzt und wer bezahlt.
 - Link: [../?via=tutor#zielgruppe](../?via=tutor#zielgruppe)
+
+### Aufgabe aida-schritte
+
+- Aufgabe: Ein Spot für die Rollrakete. Ordne, was er nacheinander erreichen will (AIDA).
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Trommelschlag, ein Kind saust vorbei., 2. Aus der Nähe: die zwei Bremsen., 3. Freunde lachen: „Will ich auch!“, 4. Schrift: „Jetzt im Laden.“
+- Erklärung: Erst hinschauen (Aufmerksamkeit), dann mehr wissen wollen (Interesse), dann haben wollen (Wunsch), dann etwas tun (Handlung).
+- Link: [../?via=tutor#aida-schritte](../?via=tutor#aida-schritte)
 
 ### Aufgabe regler-werbung
 
@@ -202,6 +204,6 @@ Was sieht und hört man in diesem Spot?:
   - P2 (Inhalt) Etwas zeigt, dass die Klingel für Kinder cool ist, und etwas anderes, dass sie für Eltern Sicherheit und 6 Euro bedeutet. Quelle: [/werbung/wirkung-und-spot/#aida](../../../werbung/wirkung-und-spot/#aida)
   - P3 (Inhalt) Die letzte Szene sagt, was man tun soll, und wo (im Laden „Rundlauf“). Quelle: [/werbung/wirkung-und-spot/#aida](../../../werbung/wirkung-und-spot/#aida)
   - P4 (Inhalt) Ich erfinde nichts Prüfbares dazu: Kein „9 von 10 Kindern“ und keine Angabe, die der Laden nicht gemacht hat. Quelle: [/werbung/wirkung-und-spot/#regler](../../../werbung/wirkung-und-spot/#regler)
-- Musterantwort: 1. Ein Kind fährt um die Ecke, „Bimmel!“, eine Katze springt zur Seite und schaut verblüfft. Ton: helles, lautes Klingeln. 2. Aus der Nähe: die glänzende Klingel aus Metall. Ton: Freund ruft „Zeig mal!“ 3. Die Mutter nickt, das Preisschild zeigt 6 Euro. Ton: Mutter: „Man hört dich, das beruhigt.“ 4. Der Laden „Rundlauf“. Ton: „Hol dir Bimmel bei Rundlauf!“ Für die Kinder gibt es Katze und Klingelton, für die Eltern den Satz der Mutter und den Preis.
+- Musterantwort: 1. Ein Kind fährt um die Ecke, „Bimmel!“, eine Katze springt zur Seite und schaut verblüfft. Ton: helles, lautes Klingeln. 2. Aus der Nähe: die glänzende Klingel aus Metall. Ton: Freund ruft „Zeig mal!“ 3. Die Mutter nickt, das Preisschild zeigt 6 Euro. Ton: Mutter: „Man hört dich, das beruhigt.“ 4. Der Laden „Rundlauf“. Ton: „Hol dir Bimmel bei Rundlauf!“ Die Kinder gewinnen wir mit der Katze und dem Klingelton. Die Eltern erreichen wir mit dem Satz der Mutter und dem Preis.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#spot](../?via=tutor#spot)

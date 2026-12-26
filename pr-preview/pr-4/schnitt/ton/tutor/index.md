@@ -73,7 +73,7 @@ Auch wenn nichts zu hören ist, erzählt der Ton. Entscheidend ist, was vorher w
 
 ### Dasselbe Bild, andere Musik
 
-Eine Figur geht allein über den leeren Hof. Einmal hörst du leise, langsame Musik, einmal fröhliche, schnelle.
+Eine Figur geht allein über den leeren Hof. Stell dir dasselbe Bild mit verschiedener Musik vor.
 
 - Aufgabe `zweimal-musik` (unten)
 
@@ -197,6 +197,6 @@ Bild: Storyboard mit vier Feldern: 1 Halbtotale, eine Figur vor einer Tür. 2 Gr
   - P2 (Inhalt) Sami und das Handy sind in einer nahen Einstellung zu erkennen (Nah oder Detail), damit man die Nachricht bemerkt. Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
   - P3 (Inhalt) Beim Auftritt wird der Ton plötzlich still, und ich sage, was das bewirken kann, etwa Spannung oder Aufregung. Quelle: [/schnitt/ton/#stille](../../../schnitt/ton/#stille)
   - P4 (Inhalt) Jeder Wechsel zwischen den Feldern heißt Schnitt oder Überblendung, und mindestens einen begründe ich mit dem, was er erzählt. Quelle: [/schnitt/schnitt-und-montage/#regel](../../../schnitt/schnitt-und-montage/#regel)
-- Musterantwort: „1. Halbnah: Sami steht im Halbdunkel. Ton: Stimmen von der Bühne aus dem Off. Schnitt. 2. Detail: das brummende Handy, ‚Du bist gleich dran!‘ (Ton im Bild). Schnitt, weil er sofort reagiert. 3. Halbtotale: Sami läuft, Ton: Schritte im Bild, Musik aus dem Off. Überblendung. 4. Nah: Sami im Licht. Es ist plötzlich still. Die Stille lässt die Zuschauer mit ihm warten: Was passiert jetzt?“
+- Musterantwort: „1. Halbnah: Sami steht im Halbdunkel. Ton: Stimmen von der Bühne aus dem Off. Schnitt. 2. Detail: das brummende Handy, ‚Du bist gleich dran!‘ (Ton im Bild). Schnitt, weil er sofort reagiert. 3. Halbtotale: Sami läuft, Ton: Schritte im Bild, Musik aus dem Off. Schnitt, weil er ohne Pause auf der Bühne ankommt. 4. Nah: Sami im Licht. Es ist plötzlich still. Die Stille lässt die Zuschauer mit ihm warten: Was passiert jetzt?“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigenes-storyboard](../?via=tutor#eigenes-storyboard)

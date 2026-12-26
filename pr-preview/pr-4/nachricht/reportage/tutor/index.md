@@ -41,19 +41,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Reportage“
 
-Eine Reportage an ihren Merkmalen erkennen und drei Texte zum selben Ereignis auf den Regler legen.
+Eine Reportage an ihren Merkmalen erkennen und von Nachricht und Kommentar unterscheiden.
 
-Du kennst jetzt die Nachricht, die berichtet, und den Kommentar, der urteilt. Stell dir vor, deine Klasse hat im
+Du kennst jetzt die Nachricht, die berichtet, und den Kommentar, der urteilt. Stell dir vor, deine AG hat im
 Schulgarten geerntet und die Leser des „Pausenfunks“ waren nicht dabei. „40 Kilo Kartoffeln“ sagt ihnen, wie viel
 es war, aber nicht, wie der Morgen war. Dafür gibt es eine dritte Art von Text.
 
 ### Ein Ereignis, zwei Texte
 
-Die Klasse 8b hat Kartoffeln geerntet. Lies beide Texte und frag dich: Wo wärst du lieber dabei gewesen, und woran liegt das?
+Die Garten-AG hat Kartoffeln geerntet. Lies beide Texte und frag dich: Wo wärst du lieber dabei gewesen, und woran liegt das?
 
 **Beispiel: Text A**
 
-Die Klasse 8b hat am Freitag im Schulgarten 40 Kilogramm Kartoffeln geerntet. Sie hatte die Knollen im April gesetzt.
+Die Garten-AG hat am Freitag im Schulgarten 40 Kilogramm Kartoffeln geerntet. Sie hatte die Knollen im April gesetzt.
 
 **Beispiel: Text B**
 
@@ -199,12 +199,12 @@ Zeitung. Und erfinden darf sie nichts.
 
 ### Aufgabe reportage-anfang
 
-- Aufgabe: Du warst beim Sportfest, die Leser des „Pausenfunks“ nicht. In deinem Notizblock steht (ausgedacht): - Staffellauf der 6b, Sandbahn hinter der Turnhalle, Freitagvormittag - Sand knirscht, jemand ruft „Lauf, Lina, lauf!“ - Emre drückt Lina den Stab in die Hand, seine Hände sind nass - die Uhr zeigt am Ziel 1:58 - Die 6b läuft besser als alle anderen Klassen der Welt Schreib den Anfang einer Reportage (drei bis vier Sätze), damit die Leser sich die Szene vorstellen können.
+- Aufgabe: Du warst beim Sportfest, die Leser des „Pausenfunks“ nicht. In deinem Notizblock steht (ausgedacht): - Staffellauf von Team Blitz, Sandbahn hinter der Turnhalle, Freitagvormittag - Sand knirscht, jemand ruft „Lauf, Lina, lauf!“ - Emre drückt Lina den Stab in die Hand, seine Hände sind nass - die Uhr zeigt am Ziel 1:58 - Team Blitz läuft besser als alle anderen Teams der Welt Schreib den Anfang einer Reportage (drei bis vier Sätze), damit die Leser sich die Szene vorstellen können.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich beginne mit einer Szene aus den Notizen, zum Beispiel mit der Stabübergabe von Emre an Lina. Quelle: [/nachricht/reportage/#regel](../../../nachricht/reportage/#regel)
   - P2 (Inhalt) Man kann etwas fühlen oder hören: die nassen Hände, den knirschenden Sand oder den Ruf in wörtlicher Rede. Quelle: [/nachricht/reportage/#regel](../../../nachricht/reportage/#regel)
-  - P3 (Inhalt) Die Notiz „besser als alle anderen Klassen der Welt“ steht nicht als meine Aussage im Text. Das kann keiner nachprüfen, es wäre eine Wertung. Quelle: [/nachricht/reportage/#regel](../../../nachricht/reportage/#regel)
-- Musterantwort: „Emres Hände sind nass, als er Lina den Stab hineindrückt. Unter ihren Schuhen knirscht der Sand hinter der Turnhalle, und vom Rand ruft jemand: ‚Lauf, Lina, lauf!‘ Wenige Augenblicke später zeigt die Uhr am Ziel 1:58.“
+  - P3 (Inhalt) Die Notiz „besser als alle anderen Teams der Welt“ steht nicht als meine Aussage im Text. Das kann keiner nachprüfen, es wäre eine Wertung. Quelle: [/nachricht/reportage/#regel](../../../nachricht/reportage/#regel)
+- Musterantwort: „Emres Hände sind nass, als er Lina den Stab hineindrückt. Unter ihren Schuhen knirscht der Sand hinter der Turnhalle, und vom Rand ruft jemand: ‚Lauf, Lina, lauf!‘ Am Ziel zeigt die Uhr 1:58.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#reportage-anfang](../?via=tutor#reportage-anfang)
