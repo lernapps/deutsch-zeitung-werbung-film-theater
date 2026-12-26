@@ -141,9 +141,9 @@ die Tatsachen stimmen. In vielen Zeitungen sind Kommentare gekennzeichnet, oft m
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ja, denn wer wertet, lässt die Tatsachen weg, die nicht passen. – Ein Kommentar braucht Tatsachen als Grund. Eine Meinung ist keine Lüge.
-  - ✓ Nein, er zeigt offen eine Meinung, die Tatsachen bleiben wahr. – Der Kommentar urteilt und begründet. Erfundene Tatsachen wären auch dort falsch.
+  - ✓ Nein, er zeigt offen eine Meinung, und die Tatsachen müssen stimmen. – Der Kommentar urteilt und begründet. Erfundene Tatsachen wären auch dort falsch.
   - ✗ Nein, denn ein Kommentar wertet nicht, er erklärt die Lage. – Gerade die Meinung unterscheidet ihn von der Nachricht.
-- Lösung: Nein, er zeigt offen eine Meinung, die Tatsachen bleiben wahr.
+- Lösung: Nein, er zeigt offen eine Meinung, und die Tatsachen müssen stimmen.
 - Erklärung: Werten ist nicht lügen. Eine Meinung kann gut begründet sein.
 - Link: [../?via=tutor#luegt-kommentar](../?via=tutor#luegt-kommentar)
 
@@ -228,6 +228,6 @@ die Tatsachen stimmen. In vielen Zeitungen sind Kommentare gekennzeichnet, oft m
   - P1 (Inhalt) Ich sage klar, was ich von der Schließung halte, zum Beispiel dass sie ein Fehler ist oder verständlich. Quelle: [/nachricht/nachricht-und-kommentar/#regel](../../../nachricht/nachricht-und-kommentar/#regel)
   - P2 (Inhalt) Ich begründe mein Urteil mit etwas, das zur Bücherei passt, etwa wer sie in der Pause braucht oder dass keine Aufsicht da ist. Quelle: [/nachricht/nachricht-und-kommentar/#regel](../../../nachricht/nachricht-und-kommentar/#regel)
   - P3 (Inhalt) Die Tatsachen stimmen mit der Nachricht überein: ab Februar, große Pause, Aufsicht fehlt. Quelle: [/nachricht/nachricht-und-kommentar/#regel](../../../nachricht/nachricht-und-kommentar/#regel)
-- Musterantwort: *Von Ida (ausgedacht)* „Dass die Bücherei ab Februar in der großen Pause zubleibt, ist ein Fehler. Viele haben zu Hause keinen ruhigen Platz zum Lesen. Wenn eine Aufsicht fehlt, sollte die Schule jemanden suchen, statt die Tür zuzusperren.“
+- Musterantwort: *Von [dein Name]* „Dass die Bücherei ab Februar in der großen Pause zubleibt, ist ein Fehler. Gerade in der großen Pause ist Zeit, um Bücher auszuleihen. Wenn eine Aufsicht fehlt, sollte die Schule jemanden suchen, statt die Tür zuzusperren.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-kommentar](../?via=tutor#eigener-kommentar)

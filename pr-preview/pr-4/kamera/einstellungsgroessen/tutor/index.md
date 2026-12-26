@@ -61,6 +61,8 @@ lässt anderes weg. Die Stufen heißen **Einstellungsgrößen**, von ganz weit n
 
 **Merke: Überleg erst, was die Zuschauer bemerken sollen, und wähl dann die Größe.**
 
+- **Einstellung**: Ein Stück Film, das ohne Unterbrechung aufgenommen und gezeigt wird.
+
 - **Einstellungsgröße**: Wie groß Figur und Umgebung im Bild sind, also wie viel die Kamera zeigt.
 
 Von weit nach nah heißen sie: Weit, Totale, Halbtotale, Amerikanisch, Halbnah, Nah, Groß und Detail.

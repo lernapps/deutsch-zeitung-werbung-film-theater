@@ -87,7 +87,7 @@ Vergleiche Jonna im Buch mit Jonna im Film. Sortiere zuerst die Karte zum Buch, 
 
 **Im Buch:** Ihrem Bruder vertraut Jonna nur halb. Sie möchte wissen, was ihr Opa am See gesucht hat, doch sie ist vorsichtig und überlegt lange. Ihre Haare sind zu einem dicken Zopf geflochten.
 
-**Im Film:** Jonna trägt eine gelbe Regenjacke. Sie ist mutig und rudert trotz Gewitter. Sie will die Briefe allein lesen. Ihren Bruder lässt sie zu Hause.
+**Im Film:** Jonna hat kurze Haare und trägt eine gelbe Regenjacke. Sie ist mutig und rudert trotz Gewitter. Sie will die Briefe allein lesen. Ihren Bruder lässt sie zu Hause.
 
 - Aufgabe `karte-buch` (unten)
 
@@ -111,7 +111,7 @@ Vergleiche Jonna im Buch mit Jonna im Film. Sortiere zuerst die Karte zum Buch, 
 
 ### Aufgabe urteil
 
-- Aufgabe: Im Film kommt die Nachbarin nicht vor. Welches Urteil darüber ist begründet?
+- Aufgabe: Im Buch erzählt eine Nachbarin Jonna, dass ihr Opa am See gesucht hat. Im Film kommt sie nicht vor. Welches Urteil darüber ist begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Film ist schlechter, weil ihm eine Figur aus dem Buch fehlt, die man beim Lesen kennt. – Das sagt nur, dass etwas fehlt, nicht was das bewirkt.

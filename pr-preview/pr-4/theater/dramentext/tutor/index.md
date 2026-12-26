@@ -77,8 +77,6 @@ Vor jeder Rede steht außerdem der **Figurenname**, damit klar ist, wer spricht.
 
 **Merke: Frag bei jeder Zeile: Hört das Publikum diese Wörter?**
 
-- Aufgabe `begriffe` (unten)
-
 - Aufgabe `teile-sortieren` (unten)
 
 ### Akte, Szenen, allein oder zu zweit
@@ -131,14 +129,6 @@ Worthilfen: „Vollend ich’s“ heißt „bringe ich es zu Ende“, „erlange
 - Lösung: „(leise)“
 - Erklärung: Regieanweisungen lenken das Spiel, gesprochen wird nur die Figurenrede.
 - Link: [../?via=tutor#wird-nicht-gesprochen](../?via=tutor#wird-nicht-gesprochen)
-
-### Aufgabe begriffe
-
-- Aufgabe: Welche Stelle ist was? Ordne zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Figurenname – JONAS; Figurenrede – „Ich warte hier.“; Regieanweisung – (schaut auf die Uhr)
-- Erklärung: Der Name steht davor, die Rede wird gesprochen, die Klammer sagt, was man tut.
-- Link: [../?via=tutor#begriffe](../?via=tutor#begriffe)
 
 ### Aufgabe teile-sortieren
 

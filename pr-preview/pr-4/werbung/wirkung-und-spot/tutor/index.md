@@ -61,6 +61,8 @@ was die Zuschauer nacheinander erleben sollen.
 
 - **Zielgruppe**: Die Menschen, die eine Werbung besonders ansprechen soll.
 
+Bei der Klingel haben dir Wörter wie „du“ und „Schulweg“ gezeigt, an wen Anzeige B denkt. So findest du das auch bei anderer Werbung.
+
 Die **Zielgruppe** verrät sich durch drei Fragen: Wer ist im Bild? Wer wird angesprochen (du, Sie)? Und wer bezahlt? Oft sind das nicht dieselben.
 
 **Merke: Frag, wer im Bild ist, wer angesprochen wird und wer bezahlt.**
