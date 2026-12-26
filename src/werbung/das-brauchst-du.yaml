@@ -6,6 +6,8 @@ scope: |
 blocks:
   - type: text
     text: |
+      Werbung redet oft in Bildern. Dafür musst du Vergleich und Metapher unterscheiden können.
+
       **Vergleich und Metapher:** Ich kann erkennen, ob ein Satz etwas mit „wie“ vergleicht oder ein Bild ohne „wie“ setzt.
 
       - **Vergleich:** „Die Limo ist frisch **wie** ein Morgen am See.“

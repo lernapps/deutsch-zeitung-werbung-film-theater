@@ -31,23 +31,39 @@ Wiederholungsseiten (`das-brauchst-du`): nachricht (textfunktionen), werbung (ve
 
 ## Content structure
 
-- Je Seite Abschnitte: `einstieg` (kurze Aufgabe aus der Medienwoche), Erklärung (`regel`: Prinzip, Beispiel,
-  Gegenbeispiel, typischer Fehler), `uebung` (leicht zu schwer), Ende mit `open-task` am Kapitelschluss.
-- Geschichte: Die Klasse macht eine Medienwoche (Schülerzeitung „Pausenfunk“, Werbetag, Kurzfilm, Theaterszene).
-  Alle Orte, Personen, Zeitungen, Marken, Produkte und Filme sind erfunden.
+Vorbild: Kapitel „Wandel“ in lernapps/deutsch-sprache-und-wirkung. Jede Inhaltsseite:
+
+1. Erster Absatz ohne Überschrift: knüpft an die vorige Seite an und sagt an einer Lage aus dem Leben, wozu man das lernt
+   (nie „Hier lernst du …“).
+2. `einstieg`: ein Fund oder Rätsel, möglichst als Auswahlfrage oder Komponente, an dem das Kind selbst etwas bemerkt.
+3. Eine Erklärung im Fließtext, die diesen Fund erklärt, höchstens ein „**Merke:** …“. Definitionskarten nur für neue
+   Fachwörter; was eine Karte sagt, steht nicht noch einmal im Text oder in einer Tabelle. Keine Fehler- oder
+   Beispielboxen, die dasselbe wiederholen. Karten und Übungen wechseln sich ab.
+4. Üben heißt begründen und anwenden (Warum …? Was bewirkt …?). Kategorien, die zugeordnet werden, liegen auf einer
+   Ebene; Überlappung (Thema gegen Ort bei Ressorts) ist selbst Thema der Aufgabe.
+5. Offene Aufgabe: gedrucktes, ausgedachtes Material mit Adressat; verlangt mehr als die geschlossenen Aufgaben;
+   2 bis 4 Kontrollpunkte nennen den Inhalt, der an diesem Material drinstehen muss; die Musterlösung erfüllt genau
+   diese Punkte.
+
+- Rückmeldungen der Komponenten (Vorlagen in den Seiten) stellen eine Probefrage; sie setzen nicht den `grund` aus den
+  Daten ein, weil er die Lösung nennt.
+- Keine Klassen wie „8b“ in Texten: AG, Team oder Schülerin statt Klassenbezeichnung.
+- Wiederholungen (`das-brauchst-du`) beginnen mit einem Satz zum Wozu.
+- Geschichte: Die Klasse macht eine Medienwoche. Alle Orte, Personen, Zeitungen, Marken, Produkte und Filme sind
+  erfunden.
 - Jede Seite hat eine feste Auswahlfrage oder `generated` als Pflichtübung; eine Komponente zählt nicht.
 - Absurde Sätze nur in generierten Übungen (etwa einer von sieben), nie in Erklärungen.
-- Jede Seite hat `scope` (wegen `open-task`); `src/app.yaml` hat `scope` mit `out`.
+- Jede Seite hat `scope`; `src/app.yaml` hat `scope` mit `out`.
 
 ## Built per chapter
 
 | Ordner | Werkzeug und Daten |
 |---|---|
-| nachricht | `Regler` (Bauplan `regler-bauplaene-zeitung`, Fassungen `regler-fassungen-texte`), `MarkingExercise`, `Steckbrief` (`steckbriefe`, `steckbrief-karten`) |
-| zeitung | gezeichnete Titelseite `images/titelseite.svg` (`labelled-figure`), `Sortieren` Runde `ressorts` (6 Ressorts, Tabelle Ressort/Frage auf der Seite) |
-| werbung | Anzeige `images/anzeige-limo.svg`, `Sortieren` Runde `werbesprache`, `Regler` „informieren – beeinflussen“ (`regler-bauplaene-werbung`, `meldungen-werbung`), Drehbuch-Tabelle |
+| nachricht | `Regler` (Bauplan `regler-bauplaene-zeitung`), `MarkingExercise`, `Steckbrief` (`steckbriefe`, `steckbrief-karten`) |
+| zeitung | gezeichnete Titelseite `images/titelseite.svg` (`labelled-figure`), `Sortieren` Runde `ressorts` (6 Ressorts; Thema gegen Ort im Text erklärt) |
+| werbung | Anzeige `images/anzeige-limo.svg`, `Sortieren` Runde `werbesprache`, `Regler` „informieren – beeinflussen“ (`regler-bauplaene-werbung`, `meldungen-werbung`), Drehbuch-Tabelle (Werbefigur ist ein Teil, Blickfang eine Aufgabe) |
 | kamera | `FilmKamera`, `FilmKameraAnzeige`, `KameraBild` (`kamera`, `meldungen-kamera`) |
-| schnitt | `Sortieren` Runden `montage` (mit Schuss und Gegenschuss) und `ton`, `images/storyboard.svg` |
+| schnitt | `Sortieren` Runden `uebergang` (Schnitt, Überblendung), `folge` (Parallelmontage, Zeitraffung, Schuss und Gegenschuss) und `ton`, `images/storyboard.svg` |
 | buchfilm | `Handlungstreppe` (`buchfilm-handlungen`), `Treppenvergleich` (`buchfilm-vergleich`), `Figurenkarte` (`figurenkarten-buchfilm`), `Sortieren` Runde `figurvergleich` |
 | theater | `Sortieren` Runden `drama` und `umschreiben`, Auszug „Wilhelm Tell“ 4,3 (`quote`), `Steckbrief` Drama/Erzählung |
 
@@ -60,7 +76,8 @@ Herkunft der Kopien steht im Kopf jeder Datei. Neu in dieser App: `FilmKamera`, 
 - Begriffe wie in den Quellen unten; Kinderwörter gleich lassen: Regler, Steckbrief, Kamera, Handlungstreppe,
   Figurenkarte, Zuordnen.
 - Zitat- und Satzzeichen nach dem Amtlichen Regelwerk (deutsche Anführungszeichen „…“).
-- Zwei Regler: „informieren – werten“ (Zeitung) und „informieren – beeinflussen“ (Werbung).
+- Zwei Regler: „informieren – werten“ (Zeitung) und „informieren – beeinflussen“ (Werbung). Die Reportage ist keine Stufe
+  dazwischen; sie hat eine andere Aufgabe (miterleben).
 
 ## Exercise patterns
 
@@ -73,7 +90,8 @@ Herkunft der Kopien steht im Kopf jeder Datei. Neu in dieser App: `FilmKamera`, 
 - **Nicht zu leicht:** Keine falsche Antwort mit „immer“, „nie“, „sicher“, „alle“, „gar“ (Test). Karten wiederholen
   weder Wörter der Erklärung noch den Namen des Fachs. Wo ein Fach je Karte den Rest verraten würde: `frei: ja`.
   Zuordnungen verlangen eine Anwendung, nicht die Zeile der Tabelle.
-- **Offen:** `open-task` mit 3–5 Kontrollpunkten und Musterlösung am Kapitelende.
+- **Offen:** siehe „Content structure“, Punkt 5.
+- **Sortier-Hinweise:** eine Probefrage je Runde, nie die Frage, die nur zu einem Fach passt.
 - `reason`-Vorlagen mit Platzhaltern in `src/data/`, sie nennen Signal oder Probe, nie die Lösung.
 
 ## Figures

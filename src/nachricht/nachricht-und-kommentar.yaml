@@ -8,12 +8,17 @@ scope: |
   Tatsachen stimmen. Werten heißt nicht lügen. In vielen Zeitungen stehen Kommentare gekennzeichnet, oft mit dem Wort
   „Kommentar“ oder „Meinung“.
 blocks:
+  - type: text
+    text: |
+      Mit der Zeugenprobe prüfst du einzelne Sätze. Eine Zeitung besteht aber aus ganzen Texten, und manche davon dürfen
+      werten, andere nicht. Wenn du das weißt, liest du einen Text anders, je nachdem, wo er steht, und du merkst, wann
+      dir jemand eine Meinung als Bericht verkauft.
   - type: section
     id: einstieg
-    title: Zweimal dieselbe Linie
+    title: Zweimal dieselbe Buslinie
     blocks:
       - type: text
-        text: "Im Pausenfunk stehen zwei Texte über dieselbe Sache."
+        text: "Im Pausenfunk stehen zwei Texte über dieselbe Sache. Lies beide und achte darauf, wer etwas findet."
       - type: example
         title: Text A
         blocks:
@@ -30,13 +35,13 @@ blocks:
             text: |
               **Die Linie 7 muss bleiben**
 
-              *Von Jana Roth, Klasse 9a*
+              *Von Jana Roth, Schülerin*
 
               Die Verkehrsbetriebe wollen die Linie 7 einstellen. Das ist ein schwerer Fehler. Denn wer außerhalb wohnt,
               kommt sonst nicht mehr zum Schwimmen.
       - type: single-choice
         id: welcher-kommentar
-        text: Welcher Text ist der Kommentar, und woran erkennst du das am sichersten?
+        text: In welchem Text urteilt jemand selbst, und woran erkennst du das am sichersten?
         options:
           - text: "Text A, weil er mit einer Zahl eine Meinung beweisen will."
             correct: false
@@ -50,8 +55,14 @@ blocks:
         explanation: "Ein Kommentar sagt eine Meinung und steht unter dem Namen der Person, die sie hat."
   - type: section
     id: regel
-    title: Woran du beide erkennst
+    title: Was die beiden trennt
     blocks:
+      - type: text
+        text: |
+          Text A sagt, was die Verkehrsbetriebe vorhaben, und nennt eine Zahl, die man nachprüfen kann. Er sagt nicht, ob
+          das gut ist. Text B urteilt („ein schwerer Fehler“), begründet das und steht unter einem Namen. Beide Texte
+          haben also verschiedene Aufgaben: A soll dich ins Bild setzen, B will, dass du mitdenkst und vielleicht
+          zustimmst.
       - type: definition
         term: Nachricht
         explanation:
@@ -62,6 +73,14 @@ blocks:
         explanation:
           "Ein Text mit dem Namen der Person, die ihn schreibt, der eine Meinung zu einem aktuellen Ereignis sagt und
           begründet."
+      - type: text
+        text: |
+          Darum steht in der Nachricht das Wichtigste vorne: Wer nur den Anfang liest, weiß schon das Entscheidende. Der
+          Kommentar braucht dagegen eine Begründung, denn eine Meinung ohne Grund überzeugt niemanden. Auch in ihm müssen
+          die Tatsachen stimmen. In vielen Zeitungen sind Kommentare gekennzeichnet, oft mit dem Wort „Kommentar“ oder
+          „Meinung“.
+
+          **Merke: Frag bei jedem Zeitungstext zuerst, ob er dich ins Bild setzt oder ob jemand darin urteilt.**
       - type: single-choice
         id: w-fragen-anfang
         text: Welcher Satz steht am besten am Anfang einer Nachricht?
@@ -92,7 +111,7 @@ blocks:
           - text: Ja, denn wer wertet, lässt die Tatsachen weg, die nicht passen.
             correct: false
             info: Ein Kommentar braucht Tatsachen als Grund. Eine Meinung ist keine Lüge.
-          - text: Nein, er zeigt offen eine Meinung, und die Tatsachen darin müssen trotzdem stimmen.
+          - text: Nein, er zeigt offen eine Meinung, und die Tatsachen müssen stimmen.
             correct: true
             info: Der Kommentar urteilt und begründet. Erfundene Tatsachen wären auch dort falsch.
           - text: Nein, denn ein Kommentar wertet nicht, er erklärt die Lage.
@@ -120,8 +139,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
-            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ Frag dich: Was erfährst du darin, und wozu steht so etwas im Text?"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ Frag dich: Trifft das nur auf eine der beiden Textsorten zu oder auf beide?"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
@@ -158,8 +177,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
-            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ Frag dich: Was erfährst du darin, und wozu steht so etwas im Text?"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ Frag dich: Trifft das nur auf eine der beiden Textsorten zu oder auf beide?"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
@@ -181,3 +200,27 @@ blocks:
                 ordnung: nachricht
                 gruende: kommentar
               seed: 1
+  - type: section
+    id: selbst
+    title: Aus Bericht wird Kommentar
+    blocks:
+      - type: open-task
+        id: eigener-kommentar
+        task: |
+          Die Redakteurin Ida schreibt dir: „Wir haben nur diese Nachricht (ausgedacht). Schreib uns einen kurzen
+          Kommentar dazu, drei bis vier Sätze.“
+
+          „Die Schulbücherei ist ab Februar in der großen Pause geschlossen. Das hat die Schule am Dienstag mitgeteilt.
+          Eine Aufsicht fehlt.“
+        points:
+          - text: "Ich sage klar, was ich von der Schließung halte, zum Beispiel dass sie ein Fehler ist oder verständlich."
+            source: /nachricht/nachricht-und-kommentar/#regel
+          - text: "Ich begründe mein Urteil mit etwas, das zur Bücherei passt, etwa wer sie in der Pause braucht oder dass keine Aufsicht da ist."
+            source: /nachricht/nachricht-und-kommentar/#regel
+          - text: "Die Tatsachen stimmen mit der Nachricht überein: ab Februar, große Pause, Aufsicht fehlt."
+            source: /nachricht/nachricht-und-kommentar/#regel
+        solution: |
+          *Von [dein Name]*
+
+          „Dass die Bücherei ab Februar in der großen Pause zubleibt, ist ein Fehler. Gerade in der großen Pause ist Zeit,
+          um Bücher auszuleihen. Wenn eine Aufsicht fehlt, sollte die Schule jemanden suchen, statt die Tür zuzusperren.“

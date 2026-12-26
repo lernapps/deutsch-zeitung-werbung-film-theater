@@ -10,9 +10,9 @@
 - id: ausschnitt
   text: "Bildausschnitt: {merkmal}"
 - id: falsch
-  text: "Im Bild siehst du {merkmal}. Das ist „{richtig}“, nicht „{gewaehlt}“: Bei „{gewaehlt}“ siehst du {gmerkmal}."
+  text: "„{gewaehlt}“ passt nicht: Dabei siehst du {gmerkmal}. Vergleiche das Punkt für Punkt mit dem Bild."
 - id: falsch-bild
-  text: "Dieses Bild zeigt {gmerkmal}, das ist „{gewaehlt}“. Gesucht ist „{richtig}“: {merkmal}."
+  text: "Dieses Bild zeigt {gmerkmal}, das ist „{gewaehlt}“. Gesucht ist „{richtig}“. Was müsste man dafür sehen?"
 - id: unbeantwortet
   text: "Wähle zuerst eine Antwort."
 - id: legende

@@ -6,12 +6,40 @@ scope: |
   außerhalb des Bildes. Musik kann eine Stimmung nahelegen. Stille kann Spannung erzeugen. Ein Storyboard zeigt mit
   gezeichneten Feldern, welche Einstellungen folgen.
 blocks:
+  - type: text
+    text: |
+      Bilder und ihre Folge stehen. Jetzt fehlt, was man hört. Du kennst das vom Hörspiel: Geräusche, Musik und Stille
+      erzählen mit. Stell dir einen Gang durch den dunklen Flur vor, einmal mit fröhlicher Musik, einmal nur mit
+      Schritten. Wer den Ton wählt, entscheidet, wie du dich beim Zuschauen fühlst.
+  - type: section
+    id: einstieg
+    title: Hören ohne zu sehen
+    blocks:
+      - type: single-choice
+        id: hoeren-ohne-sehen
+        text: "Im Bild ist nur eine geschlossene Tür. Du hörst Schritte, die näher kommen. Was weißt du jetzt, obwohl niemand zu sehen ist?"
+        options:
+          - text: "Jemand kommt, denn der Ton erzählt, was das Bild nicht zeigt."
+            correct: true
+            info: "Die Schritte werden lauter. Daraus schließt du: Jemand nähert sich."
+          - text: "Die Tür ist verschlossen, weil man sie die ganze Zeit sieht."
+            correct: false
+            info: "Ob sie verschlossen ist, erfährst du weder durch das Bild noch durch die Schritte."
+          - text: "Nichts, denn ohne ein Bild der Person weiß man nichts über sie."
+            correct: false
+            info: "Du weißt sehr wohl etwas: Jemand nähert sich. Das sagt dir das Ohr."
+        explanation: "Der Ton kann erzählen, was außerhalb des Bildes geschieht."
   - type: section
     id: quellen
     title: Woher kommt der Ton?
     blocks:
       - type: text
-        text: "Im Drehbuch eurer Medienwoche steht nicht nur, was man sieht, sondern auch, was man hört."
+        text: |
+          Das Ohr ergänzt, was das Auge nicht sieht. Ein Film kann also auch von Dingen erzählen, die gar nicht im Bild
+          sind. Darum unterscheidet man zuerst, ob du die Quelle eines Tons sehen kannst oder nicht. Das steht auch im
+          Drehbuch: Neben jedem Bild notiert man, was man hört.
+
+          **Merke: Frag bei jedem Ton, ob du seine Quelle im Bild siehst, und was er dich erwarten lässt.**
       - type: definition
         term: Ton im Bild
         explanation: "Die Quelle des Tons ist zu sehen, zum Beispiel ein klingelndes Handy auf dem Tisch."
@@ -52,6 +80,8 @@ blocks:
     id: stille
     title: Stille
     blocks:
+      - type: text
+        text: "Auch wenn nichts zu hören ist, erzählt der Ton. Entscheidend ist, was vorher war."
       - type: single-choice
         id: stille-wirkung
         text:
@@ -73,7 +103,7 @@ blocks:
     title: Dasselbe Bild, andere Musik
     blocks:
       - type: text
-        text: "Eine Figur geht allein über den leeren Hof. Einmal hörst du leise, langsame Musik, einmal fröhliche, schnelle."
+        text: "Eine Figur geht allein über den leeren Hof. Stell dir dasselbe Bild mit verschiedener Musik vor."
       - type: single-choice
         id: zweimal-musik
         text: "Zuerst läuft leise, langsame Musik. Welche Deutung legt das am ehesten nahe?"
@@ -106,16 +136,24 @@ blocks:
       - type: open-task
         id: eigenes-storyboard
         task: |
-          Plane ein Storyboard mit vier Feldern zu: „Jemand kommt zu spät zum Auftritt.“ Zeichne oder beschreibe jedes
-          Feld, nenne die Einstellungsgröße, sag, was man hört (im Bild oder aus dem Off), und wie die Felder verbunden
-          sind (Schnitt oder Überblendung).
+          Die Kamerafrau Ida braucht von dir ein Storyboard mit vier Feldern zu dieser Szene (ausgedacht):
+
+          „Sami wartet hinter der Bühne. Sein Handy brummt: ‚Du bist gleich dran!‘ Er läuft los. Als er auf die Bühne
+          tritt, wird es ganz still.“
+
+          Beschreibe jedes Feld: Einstellungsgröße, was man sieht, was man hört (im Bild oder aus dem Off) und wie die
+          Felder verbunden sind. Sag Ida am Ende, warum die Stille wichtig ist.
         points:
-          - text: Jedes Feld hat eine Einstellungsgröße.
-            source: /kamera/einstellungsgroessen/#regel
-          - text: Zu jedem Feld steht ein Ton mit „im Bild“ oder „aus dem Off“.
+          - text: "Das Brummen oder die Nachricht ist mit dem Handy verbunden: Ich sage, ob man das Handy sieht (im Bild) oder nur hört (Off)."
             source: /schnitt/ton/#quellen
-          - text: Ich habe mindestens eine Verbindung begründet.
-            source: /schnitt/schnitt-und-montage/#einstieg
+          - text: "Sami und das Handy sind in einer nahen Einstellung zu erkennen (Nah oder Detail), damit man die Nachricht bemerkt."
+            source: /kamera/einstellungsgroessen/#regel
+          - text: "Beim Auftritt wird der Ton plötzlich still, und ich sage, was das bewirken kann, etwa Spannung oder Aufregung."
+            source: /schnitt/ton/#stille
+          - text: "Jeder Wechsel zwischen den Feldern heißt Schnitt oder Überblendung, und mindestens einen begründe ich mit dem, was er erzählt."
+            source: /schnitt/schnitt-und-montage/#regel
         solution: |
-          1. Totale, Straße, Schritte (im Bild). Schnitt. 2. Halbnah, sie rennt, Musik aus dem Off. Überblendung. 3.
-          Detail, die Uhr: Ticken (im Bild). Schnitt. 4. Groß, erleichtertes Gesicht, Applaus aus dem Off.
+          „1. Halbnah: Sami steht im Halbdunkel. Ton: Stimmen von der Bühne aus dem Off. Schnitt. 2. Detail: das brummende
+          Handy, ‚Du bist gleich dran!‘ (Ton im Bild). Schnitt, weil er sofort reagiert. 3. Halbtotale: Sami läuft, Ton:
+          Schritte im Bild, Musik aus dem Off. Schnitt, weil er ohne Pause auf der Bühne ankommt. 4. Nah: Sami im Licht. Es ist plötzlich still. Die Stille
+          lässt die Zuschauer mit ihm warten: Was passiert jetzt?“

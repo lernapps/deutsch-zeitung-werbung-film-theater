@@ -2,40 +2,54 @@ title: Ressorts und Online
 description: "Schlagzeilen in Ressorts sortieren und die Online-Zeitung mit der gedruckten vergleichen."
 competencies: [zeitung-aufbau]
 scope: |
-  Zeitungen ordnen ihre Texte in Ressorts (Abteilungen) wie Politik, Wirtschaft, Sport, Kultur und Lokales. Eine
-  Meldung kann zu zwei Ressorts passen. Online-Zeitungen werden laufend aktualisiert, haben Menüs statt Seiten, Links
+  Zeitungen ordnen ihre Texte in Ressorts (Abteilungen) wie Politik, Wirtschaft, Sport, Kultur und Lokales. Das
+  Ressort richtet sich nach dem Thema; Lokales sammelt, was den eigenen Ort betrifft. Eine Meldung kann zu zwei
+  Ressorts passen. Online-Zeitungen werden laufend aktualisiert, haben Menüs statt Seiten, Links
   zu anderen Texten und oft Kommentarfelder. Gedruckte Zeitungen erscheinen an festen Tagen und ändern sich nach dem
   Druck nicht.
 blocks:
+  - type: text
+    text: |
+      Die Titelseite zeigt das Wichtigste, der Rest der Zeitung braucht eine Ordnung. Sonst findet niemand, was er sucht,
+      etwa das Ergebnis vom Spiel. Und online kann sich ein Text sogar noch ändern. Wenn du weißt, wie Redaktionen sortieren, findest du Texte schneller und merkst, dass
+      auch die Einordnung eine Entscheidung ist.
   - type: section
     id: ressorts
-    title: In welches Ressort?
+    title: Wohin gehört die neue Sporthalle?
     blocks:
       - type: text
-        text:
-          "Eine Zeitung hat **Ressorts**, Abteilungen mit eigenen Seiten. Zu welchem Ressort eine Meldung passt, findest du
-          mit einer Frage. Manche Meldungen passen zu zwei Ressorts."
+        text: |
+          Die Meldung lautet: „Stadtrat von Lindenfeld beschließt Geld für neue Sporthalle.“ Tom sagt: „Sport!“ Ida sagt:
+          „Politik!“ Herr Kaya sagt: „Steht bei uns unter Lokales.“
+      - type: single-choice
+        id: sporthalle
+        text: "Warum können sie alle drei einen guten Grund haben?"
+        options:
+          - text: "Weil es bei Zeitungen egal ist, wo eine Meldung steht."
+            correct: false
+            info: "Egal ist es nicht: Die Leser suchen Texte nach Ressorts."
+          - text: "Weil sie nach Verschiedenem fragen: Thema, Entscheider oder Ort."
+            correct: true
+            info: "Die Halle hat mit Sport zu tun, der Stadtrat entscheidet, und es passiert am Ort."
+          - text: "Weil eine Meldung über Geld zu jedem Ressort passen kann."
+            correct: false
+            info: "Geld spricht für Wirtschaft, aber nicht für jedes Ressort."
+        explanation: "Eine Meldung hat mehr als eine Seite: ein Thema, einen Ort und Menschen, die entscheiden."
       - type: definition
         term: Ressort
-        explanation: "Eine Abteilung der Zeitung für ein Themengebiet."
-      - type: table
-        caption: Ressort und Frage
-        header:
-          - Ressort
-          - Frage
-        rows:
-          - - Politik
-            - Entscheiden Parlament, Regierung oder Stadtrat etwas?
-          - - Wirtschaft
-            - Geht es um Geld, Preise, Firmen oder Arbeit?
-          - - Sport
-            - Geht es um Spiel oder Wettkampf?
-          - - Kultur
-            - Geht es um Bühne, Musik, Bücher oder Kunst?
-          - - Lokales
-            - Betrifft es vor allem unseren Ort?
-          - - Panorama
-            - Ist es Buntes aus aller Welt zum Staunen?
+        explanation: "Eine Abteilung der Zeitung mit eigenen Seiten, sortiert nach Thema oder Ort."
+      - type: text
+        text: |
+          Die Ressorts fragen nämlich nach verschiedenen Dingen. **Politik**, **Wirtschaft**,
+          **Sport** und **Kultur** sortieren nach dem **Thema**: Entscheiden Parlament, Regierung oder Stadtrat etwas? Geht es
+          um Geld, Preise, Firmen oder Arbeit? Um Spiel oder Wettkampf? Um Bühne, Musik, Bücher oder Kunst? **Lokales** fragt
+          dagegen nach dem **Ort**: Betrifft es vor allem uns hier? Und **Panorama** sammelt Buntes aus aller Welt zum
+          Staunen.
+
+          Weil eine Meldung ein Thema und einen Ort hat, passt sie oft zu zwei Ressorts. Die Redaktion entscheidet dann,
+          was ihr an dieser Meldung wichtiger ist. In unserer Zeitung steht Ortsnahes meist unter Lokales.
+
+          **Merke: Frag erst, worum es geht, dann, wo es passiert, und entscheide, was mehr zählt.**
       - type: vue-component
         id: schlagzeilen
         component: Sortieren
@@ -72,28 +86,8 @@ blocks:
     id: online
     title: Gedruckt und online
     blocks:
-      - type: table
-        caption: Wie unterscheiden sich gedruckte und Online-Zeitung?
-        header: [Vergleich, gedruckt, online]
-        rows:
-          - [Erscheinen, an festen Tagen, "jederzeit, oft mehrmals am Tag"]
-          - [Ändern, nach dem Druck nicht mehr, Texte werden aktualisiert]
-          - [Ordnung, Seiten und Ressorts, "Menü, Startseite und Suche"]
-          - [Zusätze, Fotos, "Links, Videos, Kommentare"]
-      - type: single-choice
-        id: fehler-online
-        text: "In einem Online-Artikel steht plötzlich eine neue Zahl. Unten: „aktualisiert um 14 Uhr“. Was bedeutet das?"
-        options:
-          - text: "Die gedruckte Ausgabe ist heute ein zweites Mal erschienen."
-            correct: false
-            info: "Gedrucktes ändert sich nicht mehr, und davon steht da nichts."
-          - text: "Jemand hat den Text heimlich und ohne Hinweis geändert."
-            correct: false
-            info: "Der Hinweis „aktualisiert“ macht die Änderung gerade sichtbar."
-          - text: "Die Redaktion hat den Text geändert und zeigt das offen an."
-            correct: true
-            info: "Online kann man ändern. Der Hinweis macht es sichtbar."
-        explanation: "Online-Texte können nachträglich geändert werden. Seriöse Redaktionen weisen darauf hin."
+      - type: text
+        text: "Gedruckt steht alles an seinem festen Platz. Online kann die Redaktion einen Text noch ändern, wenn sie mehr weiß, und das hat Folgen dafür, wie du ihn liest."
       - type: single-choice
         id: breaking
         text:
@@ -110,6 +104,28 @@ blocks:
             correct: false
             info: Dann stünden dort auch drei Verletzte.
         explanation: "Online ist schneller, gedruckt ist später und abgeschlossen."
+      - type: table
+        caption: Wie unterscheiden sich gedruckte und Online-Zeitung?
+        header: [Vergleich, gedruckt, online]
+        rows:
+          - [Erscheinen, an festen Tagen, "jederzeit, oft mehrmals am Tag"]
+          - [Ändern, nach dem Druck nicht mehr, Texte werden aktualisiert]
+          - [Ordnung, Seiten und Ressorts, "Menü, Startseite und Suche"]
+          - [Zusätze, Fotos, "Links, Videos, Kommentare der Leser"]
+      - type: single-choice
+        id: fehler-online
+        text: "In einem Online-Artikel steht plötzlich eine neue Zahl. Unten: „aktualisiert um 14 Uhr“. Was bedeutet das?"
+        options:
+          - text: "Die gedruckte Ausgabe ist heute ein zweites Mal erschienen."
+            correct: false
+            info: "Gedrucktes ändert sich nicht mehr, und davon steht da nichts."
+          - text: "Jemand hat den Text heimlich und ohne Hinweis geändert."
+            correct: false
+            info: "Der Hinweis „aktualisiert“ macht die Änderung gerade sichtbar."
+          - text: "Die Redaktion hat den Text geändert und zeigt das offen an."
+            correct: true
+            info: "Online kann man ändern. Der Hinweis macht es sichtbar."
+        explanation: "Online-Texte können nachträglich geändert werden. Seriöse Redaktionen weisen darauf hin."
   - type: section
     id: selbst
     title: Deine Titelseite
@@ -117,19 +133,28 @@ blocks:
       - type: open-task
         id: titelseite-planen
         task: |
-          Plane die Titelseite für den Pausenfunk. Drei Meldungen liegen vor: die neue Schulbibliothek öffnet, die 8b
-          hat ein Fußballturnier gewonnen, ein Kaugummi klebt unter einem Tisch. Wähle den Aufmacher, schreib Schlagzeile,
-          Dachzeile und Vorspann dazu und nenne zwei Ressorts für die anderen Seiten.
+          Die Chefredakteurin vom „Pausenfunk“ schreibt dir: „Am Montag erscheint die neue Ausgabe. Wir haben vier
+          Meldungen (alle ausgedacht). Sag mir, welche der Aufmacher wird, und schreib Dachzeile, Schlagzeile und Vorspann.
+          Sag auch, was mit den anderen drei Meldungen geschieht (in welches Ressort oder ob wir sie weglassen) und warum.“
+
+          1. Ab Montag ist die Bushaltestelle vor der Schule wegen Bauarbeiten geschlossen. Die Ersatzhaltestelle ist am
+             Rathaus.
+          2. Die Fußball-AG hat beim Fußballturnier in Ebersbach den ersten Platz gemacht.
+          3. Die Theater-AG zeigt am 12. März in der Aula ein neues Stück.
+          4. Unter einem Tisch in Raum 14 klebt ein alter Kaugummi.
         points:
-          - text: Mein Aufmacher ist neu und betrifft viele, und ich kann sagen, warum.
+          - text: "Mein Aufmacher ist die Haltestelle: Sie ist neu, betrifft viele, die mit dem Bus kommen, und sie müssen ab Montag etwas anders machen."
             source: /zeitung/titelseite/#regel
-          - text: Die Schlagzeile ist kurz, die Dachzeile ordnet sie ein.
+          - text: "Im Vorspann steht, was (Haltestelle zu), ab wann (Montag), warum (Bauarbeiten) und wohin man ausweicht (Rathaus)."
             source: /zeitung/titelseite/#regel
-          - text: Der Vorspann sagt in zwei Sätzen das Wichtigste (wer, was, wann, wo).
-            source: /zeitung/titelseite/#regel
-          - text: Ich habe zwei passende Ressorts genannt.
+          - text: "Das Turnier kommt zu Sport, das Theater zu Kultur, und ich sage bei mindestens einer Meldung, dass auch Lokales passen würde, weil es an unserem Ort passiert."
             source: /zeitung/ressorts-und-online/#ressorts
+          - text: "Den Kaugummi habe ich weggelassen oder ganz klein gesetzt: Er betrifft fast niemanden."
+            source: /zeitung/titelseite/#regel
         solution: |
-          Aufmacher ist die Bibliothek, denn alle können sie nutzen. Dachzeile: „Neue Schulbibliothek“. Schlagzeile:
-          „Lesen erlaubt“. Vorspann: „Seit Montag ist die neue Bibliothek im Erdgeschoss geöffnet. Alle Klassen dürfen
-          dort in der großen Pause lesen.“ Ressorts: Sport (Turnier), Lokales.
+          Aufmacher ist Meldung 1: Sie ist neu, betrifft alle, die mit dem Bus kommen, und sie müssen ab Montag woanders
+          einsteigen. Dachzeile: „Bauarbeiten vor der Schule“. Schlagzeile: „Haltestelle zieht um“. Vorspann:
+          „Ab Montag halten die Busse nicht mehr vor der Schule. Wegen der Bauarbeiten steigt ihr am Rathaus ein und aus.“
+
+          Das Turnier kommt zu Sport, das Stück zu Kultur (es passt auch zu Lokales, weil es in unserer Aula ist). Den
+          Kaugummi lassen wir weg, er betrifft niemanden.

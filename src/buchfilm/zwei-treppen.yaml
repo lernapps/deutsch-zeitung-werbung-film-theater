@@ -6,6 +6,57 @@ scope: |
   hinzugefügt? Ein Film erzählt mit Bildern und Ton. Was im Buch erzählt wird, kann im Film gezeigt werden. Das ist
   dann dasselbe Ereignis, kein neues.
 blocks:
+  - type: text
+    text: |
+      Ton und Bild können erzählen, was kein Satz sagt. Das merkst du, wenn ein Buch verfilmt wird. Nach dem Kino sagt
+      jemand: „Im Buch war das ganz anders!“ Aber was genau war anders, und was wurde nur anders gezeigt? Wer das
+      auseinanderhält, kann über einen Film reden, statt nur „schöner“ oder „schlechter“ zu sagen.
+  - type: section
+    id: einstieg
+    title: Ein Satz und zwei Hände
+    blocks:
+      - type: single-choice
+        id: gezeigt
+        text: "Die Klasse hat das erfundene Buch „Der Kompass“ verfilmt. Im Buch steht „Jonna hatte Angst“, im Film hörst du kein Wort davon, du siehst nur ihre zitternden Hände. Was ist passiert?"
+        options:
+          - text: Ein hinzugefügtes Ereignis, denn die Hände stehen nicht im Buch.
+            correct: false
+            info: "Die Angst steht im Buch. Der Film zeigt sie nur."
+          - text: Ein weggelassenes Gefühl, weil niemand „Angst“ sagt.
+            correct: false
+            info: "Das Gefühl ist da, nur ohne das Wort."
+          - text: "Nichts Neues: dieselbe Angst, gezeigt statt erzählt."
+            correct: true
+            info: "Der Film übersetzt Gefühle oft in sichtbare Zeichen."
+        explanation: "Ein Film zeigt Gedanken oft mit Gesicht, Gesten, Musik oder Stimme aus dem Off."
+  - type: section
+    id: regel
+    title: Vier Arten von Unterschied
+    blocks:
+      - type: text
+        text: |
+          Ein Buch erzählt mit Sätzen, ein Film zeigt Bilder und lässt Töne hören. Deshalb ist nicht jeder Unterschied im
+          Wortlaut ein Unterschied in der Geschichte: Jonnas zitternde Hände sind dieselbe Angst, nur gezeigt. Für jeden
+          Schritt der Handlung fragst du, ob der Film dasselbe Ereignis zeigt. Dann ist er **gleich**, auch wenn er anders
+          erzählt wird. Passiert es, aber ein wichtiger Teil ist anders (wer dabei ist, wo oder wie es geschieht), ist er
+          **verändert**. Fehlt es im Film, ist er **weggelassen**, steht es nur im Film, ist er **hinzugefügt**.
+
+          **Merke: Such erst den Partner im Buch, und frag dann, ob wirklich etwas anderes passiert.**
+      - type: text
+        text: "Wie ein Film zeigen kann, was in einer Figur vorgeht, probierst du gleich aus."
+      - type: matching
+        id: gedanken-zeigen
+        text: "Das Buch erzählt, was in Jonna vorgeht. Womit kann der Film das zeigen? Ordne zu."
+        pairs:
+          - left: „Jonna schämt sich.“
+            right: "Geste: Sie zieht die Kapuze tief ins Gesicht."
+          - left: „Jonna ist traurig.“
+            right: "Musik: leise, langsame Klänge, während sie still dasitzt."
+          - left: „Jonna überlegt, ob sie es sagt.“
+            right: "Groß: Der Mund geht auf und wieder zu."
+          - left: „Jonna fällt ein, was sie gestern gehört hat.“
+            right: "Off: Man hört eine Stimme, deren Sprecherin nicht zu sehen ist."
+        explanation: "Der Film braucht Bilder und Töne für das, was das Buch in Worte fasst."
   - type: section
     id: buch
     title: Die Treppe des Buchs
@@ -22,7 +73,7 @@ blocks:
               auf den ruhigen See. Sie findet eine Blechdose mit Briefen. Zu Hause zeigt sie die Briefe ihrem Bruder."
       - type: text
         text:
-          "In der Medienwoche hat die Klasse zwei erfundene Bücher verfilmt. Eine **Handlungstreppe** zeigt die Schritte der
+          "Zum Vergleichen hilft, die Handlung als Treppe aufzubauen. Eine **Handlungstreppe** zeigt die Schritte der
           Handlung nacheinander, Stufe für Stufe. Der **Höhepunkt** ist der Schritt, bei dem am meisten auf dem Spiel
           steht und noch ungewiss ist, wie es ausgeht. Ordne die Schritte aus „Der Kompass“."
       - type: vue-component
@@ -49,7 +100,7 @@ blocks:
             lehre: Lehre
             gelegt: Schritt gelegt.
             zurueck: Schritt zurückgelegt.
-            falschFolge: "„{schritt}“ liegt noch falsch. {grund}"
+            falschFolge: "„{schritt}“ liegt noch falsch. Was muss vorher passiert sein, damit dieser Schritt möglich ist?"
             falschHoehepunkt: "„{schritt}“ ist nicht der Höhepunkt. {grund}"
             falschFuss: "{was} stimmt noch nicht."
             falschLehre: "{lehre}: {grund}"
@@ -57,35 +108,6 @@ blocks:
         examples:
           accepted: [{ answer: { "folge": ["a", "b", "c", "d", "e"], "hoehepunkt": "d" }, seed: 1 }]
           rejected: [{ answer: { "folge": ["b", "a", "c", "d", "e"], "hoehepunkt": "d" }, seed: 1 }]
-  - type: section
-    id: regel
-    title: Vier Arten von Unterschied
-    blocks:
-      - type: table
-        caption: So vergleichst du Ereignis für Ereignis
-        header: [Art, Was passiert]
-        rows:
-          - [gleich, "das Ereignis bleibt, auch wenn es anders erzählt wird"]
-          - [verändert, "das Ereignis bleibt, ein wichtiger Teil ist anders"]
-          - [weggelassen, "es fehlt im Film"]
-          - [hinzugefügt, "es steht nur im Film"]
-      - type: text
-        text: "Passiert dasselbe, aber ein Teil ist anders (wer dabei ist, wo oder wie es geschieht), dann heißt das
-          **verändert**. Die Filmszenen bilden die zweite Treppe."
-      - type: single-choice
-        id: gezeigt
-        text: "Im Buch steht: „Sie hatte Angst.“ Im Film sieht man ihre zitternden Hände. Was ist das?"
-        options:
-          - text: Ein hinzugefügtes Ereignis, denn die Hände stehen nicht im Buch.
-            correct: false
-            info: "Die Angst steht im Buch. Der Film zeigt sie nur."
-          - text: Ein weggelassenes Gefühl, weil niemand „Angst“ sagt.
-            correct: false
-            info: "Das Gefühl ist da, nur ohne das Wort."
-          - text: Dasselbe, gezeigt statt erzählt.
-            correct: true
-            info: "Der Film übersetzt Gefühle oft in sichtbare Zeichen."
-        explanation: "Ein Film zeigt Gedanken oft mit Gesicht, Gesten, Musik oder Stimme aus dem Off."
   - type: section
     id: uebung
     title: Buch und Film Schritt für Schritt
@@ -135,20 +157,34 @@ blocks:
         explanation: Erst suchst du den Partner im Buch. Gibt es keinen, ist die Szene hinzugefügt.
   - type: section
     id: selbst
-    title: Deine Änderung
+    title: Deine Filmkritik
     blocks:
       - type: open-task
         id: eine-aenderung
-        task:
-          "Wähle aus einem Buch, das du kennst, eine Szene. Beschreibe, wie ein Film sie verändern könnte, und sag, was
-          dadurch anders wirkt."
+        task: |
+          Du schreibst für die Zeitung des Filmklubs. Hier sind die Buchstelle und die Filmszene (beide ausgedacht):
+
+          **Buch „Die Laterne“:** „Am Abend sagte Juri seiner Schwester Noemi, dass er Angst vor der Nachtwanderung habe.
+          Noemi lachte nicht. Sie gab ihm ihre Laterne und ging neben ihm bis zur alten Brücke. Dort erzählte sie, dass sie
+          früher auch Angst gehabt hatte.“
+
+          **Filmszene:** Totale: Juri steht allein am Waldrand. Groß: Sein Mund öffnet sich und schließt sich wieder. Stille. Detail:
+          seine zitternden Hände. Noemi sieht sie, nimmt die Laterne und drückt sie ihm in die Hand. Schnitt. Totale: die alte
+          Brücke, die beiden gehen nebeneinander, man hört nur Schritte und eine leise Melodie.
+
+          Schreib für die Filmklub-Zeitung vier bis sechs Sätze: Was macht der Film anders, was zeigt er nur anders, und was
+          bewirkt das?
         points:
-          - text: Ich habe die Szene des Buchs und die Filmfassung beschrieben.
-            source: /buchfilm/zwei-treppen/#uebung
-          - text: Ich nenne die Art des Unterschieds (gleich, verändert, weggelassen, hinzugefügt).
+          - text: "Juris Angst ist dieselbe: Im Buch sagt er sie, im Film zeigen Hände und Schweigen sie (gezeigt statt erzählt)."
             source: /buchfilm/zwei-treppen/#regel
-          - text: Ich begründe, was dadurch anders wirkt.
+          - text: "Noemis Erzählen an der Brücke fehlt im Film. Die beiden gehen nur nebeneinander."
+            source: /buchfilm/zwei-treppen/#regel
+          - text: "Ich sage, was das bewirkt, zum Beispiel: Man weiß nicht mehr, dass Noemi selbst Angst hatte, und die Nähe der beiden zeigt sich nur durch das gemeinsame Gehen."
             source: /buchfilm/aenderungen-bewerten/#regel
+          - text: "Ich nenne mindestens ein Mittel des Films (etwa Stille, Detail, leise Melodie) und was es erzählt."
+            source: /schnitt/ton/#stille
         solution: |
-          Im Buch liest die Figur den Brief in der Nacht. Im Film liest sie ihn am Morgen auf dem Schulweg (verändert).
-          Das kann die Spannung nehmen, weil niemand schläft und nichts heimlich geschieht.
+          „Juri hat im Film Angst wie im Buch, aber er sagt es nicht: Man sieht es an seinen zitternden Händen, und die
+          Stille lässt uns warten. Noemi gibt ihm wie im Buch die Laterne. Weggelassen ist, dass sie an der Brücke erzählt,
+          früher selbst Angst gehabt zu haben. Dadurch wirkt ihr Mut wie selbstverständlich, und wir erfahren weniger über
+          sie. Die leise Melodie zeigt, dass es den beiden zusammen besser geht.“

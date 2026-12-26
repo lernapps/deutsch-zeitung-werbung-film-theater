@@ -8,39 +8,41 @@ scope: |
   beste Idee des Jahres) und Aufforderungen (Probiert das aus!). Nicht jedes Adjektiv wertet: „neu“, „rot“ oder
   „800 Meter lang“ kann man nachprüfen. Informieren heißt nicht automatisch wahr, werten heißt nicht falsch.
 blocks:
+  - type: text
+    text: |
+      Du weißt, dass Texte informieren oder überzeugen können. In der Medienwoche schreibt eure Klasse die Schülerzeitung „Pausenfunk“. Wer liest, will wissen: Ist das
+      so passiert, oder findet das nur jemand? Wenn du beides in deinen Texten vermischst, halten Leute deine Meinung
+      für eine Tatsache. Und wenn du es in fremden Texten nicht erkennst, übernimmst du eine Meinung, ohne es zu merken.
   - type: section
     id: einstieg
-    title: Drei Sätze für den Pausenfunk
+    title: Zwei Nachrichten im Klassenchat
     blocks:
-      - type: text
-        text:
-          Eine Nachricht ist ein Zeitungstext, der berichtet, was geschehen ist. Die Redaktion schreibt eine Nachricht über
-          den neuen Radweg. Drei Entwürfe liegen auf dem Tisch, sie unterscheiden sich nur in einzelnen Wörtern.
+      - type: example
+        title: Am selben Nachmittag geschrieben (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Ida:** „Der Stadtrat hat heute den Radweg an der Schule beschlossen.“
+
+              **Tom:** „Endlich hat der Stadtrat den tollen Radweg beschlossen!“
       - type: single-choice
         id: nachrichtensatz
-        text: Die Redaktion braucht einen Satz für eine Nachricht. Welcher passt?
+        text: "Beide melden denselben Beschluss. Die Redaktion braucht einen Satz für eine Nachricht. Warum eignet sich Idas Satz besser?"
         options:
-          - text: Der Stadtrat hat am Dienstag den Radweg beschlossen.
+          - text: Toms Satz sagt zusätzlich, wie er den Beschluss findet.
             correct: true
-            info: "Jeder, der bei der Sitzung war, würde diesen Satz genauso sagen."
-          - text: Der Stadtrat hat endlich den Radweg beschlossen.
+            info: "„Endlich“ und „toll“ zeigen: Tom hat gewartet und freut sich. Ob das alle so sehen, ist offen."
+          - text: Toms Satz ist zu lang, und eine Nachricht braucht kurze Sätze.
             correct: false
-            info: "„Endlich“ sagt, dass jemand schon lange darauf gewartet hat. Das ist eine Meinung."
-          - text: Der Stadtrat hat den tollen Radweg beschlossen.
+            info: "Die Sätze sind fast gleich lang. Vergleiche, welche Wörter nur bei Tom stehen."
+          - text: Toms Satz enthält eine Angabe, die noch niemand geprüft hat.
             correct: false
-            info: "„Tollen“ sagt, wie jemand den Radweg findet."
-        explanation: "Eine Nachricht informiert. Sie sagt, was geschehen ist, und überlässt das Urteil den Lesenden."
+            info: "Dass beschlossen wurde, melden beide. Der Unterschied liegt in Toms zusätzlichen Wörtern."
+        explanation: "Zwei Wörter machen aus der Meldung eine Meldung mit Meinung."
   - type: section
     id: regel
     title: Informieren und werten
     blocks:
-      - type: text
-        text: |
-          Ein Satz **informiert**, wenn er sagt, was ist oder was geschehen ist: wer, was, wann, wo und wie viel. Er **wertet**, wenn er zeigt, wie jemand das findet,
-          oder dich dazu drängt, es auch so zu sehen.
-
-          So prüfst du es, mit der **Zeugenprobe**: Stell dir viele Zeugen vor, die alles gesehen haben. Würde jeder den
-          Satz genauso sagen, oder könnte man ihn nachprüfen? Dann informiert er. Sagt ihn nur, wer es so sieht, dann wertet er.
       - type: definition
         term: informieren
         explanation: Sagen, was ist oder was geschehen ist, so dass man es nachprüfen kann.
@@ -49,37 +51,32 @@ blocks:
         explanation:
           "Zeigen, wie jemand etwas findet, zum Beispiel gut, schlecht oder zu spät, oder dazu drängen, es auch so zu
           sehen."
-      - type: table
-        caption: Welche Signale zeigen, dass ein Satz wertet?
-        header: [Signal, Beispiel]
-        rows:
-          - [wertendes Adjektiv, ein **kluger** Plan]
-          - ["Wörter wie endlich, leider, zum Glück", "**Leider** fällt das Fest aus."]
-          - ["Superlativ (höchste Steigerung) oder Übertreibung", die **beste** Idee des Jahres]
-          - [Aufforderung oder Forderung, "**Kommt alle!**"]
-          - ["Ein Satz, der sagt, was sein **sollte**", Daran **muss** sich etwas ändern.]
-      - type: example
-        title: Vorsicht, typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „Der **neue** Radweg ist **800 Meter lang**.“ Hier stehen Adjektive, und trotzdem informiert der Satz: „Neu“
-              und „800 Meter lang“ kann man nachprüfen. Nicht jedes Adjektiv wertet. Frag immer mit der Zeugenprobe.
+      - type: text
+        text: |
+          Toms Wörter „endlich“ und „toll“ sagen nichts über den Radweg, was man nachsehen könnte. Sie sagen etwas über
+          Tom. Ob ein Satz so etwas tut, prüfst du mit der **Zeugenprobe**: Stell dir viele Zeugen vor, die alles gesehen
+          haben. Würde jeder den Satz genauso sagen? Dann informiert er. Sagt ihn nur, wer es so sieht, dann wertet er.
 
-              Auch nicht jeder Superlativ wertet: „der **längste** Fluss“ kann man messen. Und wer eine fremde Meinung
-              berichtet („Die Bürgermeisterin nannte den Radweg überfällig.“), informiert: Dass sie das gesagt hat, kann
-              man nachprüfen.
+          Verraten wird eine Wertung oft durch ein wertendes Adjektiv (ein **kluger** Plan), durch Wörter wie
+          **endlich**, **leider** oder **zum Glück**, durch eine Übertreibung (die **beste** Idee des Jahres; so eine höchste Steigerung heißt Superlativ), durch eine
+          Aufforderung (**Kommt alle!**) oder durch einen Satz, der sagt, was sein **sollte**. Diese Wörter sind aber nur
+          Hinweise. Nicht jedes Adjektiv wertet: Dass ein Radweg **neu** und **800 Meter lang** ist, kann jeder
+          nachprüfen. Auch ein Superlativ kann informieren, etwa „der **längste** Fluss“, denn man kann messen. Und wer
+          eine fremde Meinung berichtet („Die Bürgermeisterin nannte den Radweg überfällig.“), informiert: Dass sie das
+          gesagt hat, lässt sich prüfen.
 
-              Und noch etwas: Ein informierender Satz kann falsch sein, und eine Meinung kann gut begründet sein. Hier
-              fragen wir nur, was der Satz tut.
+          Informieren heißt übrigens nicht, dass etwas wahr ist, und werten heißt nicht, dass es falsch ist. Hier fragst
+          du nur, was der Satz tut.
+
+          **Merke: Die Zeugenprobe entscheidet, nicht das einzelne Wort.**
   - type: section
     id: finden
     title: Signale finden
     blocks:
       - type: text
         text:
-          "Lena aus der Redaktion hat für den Pausenfunk einen Entwurf geschrieben. Die Redaktion will wissen, wo ihre
-          Meinung steht."
+          "Die Probe hilft erst, wenn du sie auf ganze Texte anwendest. Lena aus der Redaktion hat einen Entwurf über den neuen
+          Trinkbrunnen geschrieben, und die Redaktion will wissen, wo ihre Meinung steht."
       - type: vue-component
         id: meinung-markieren
         component: MarkingExercise
@@ -223,23 +220,29 @@ blocks:
         explanation: "Ein Vergleich mit Zahlen informiert. Erst ein Wort wie „leider“ oder „viel zu teuer“ würde werten."
   - type: section
     id: selbst
-    title: Dein Satz für den Pausenfunk
+    title: Milans Bericht
     blocks:
       - type: open-task
         id: sachlich-umschreiben
         task: |
-          Milan hat geschrieben: „Unsere tolle Fußballmannschaft hat gegen die Schule aus Grünberg zum Glück mit sagenhaften 3 zu 1 gewonnen, ein Wahnsinnsspiel!“
+          Milan schickt der Redaktion diesen Text (ausgedacht). Er soll als Nachricht erscheinen:
 
-          1. Schreib daraus einen Satz, der nur informiert.
-          2. Schreib danach einen eigenen Satz, in dem du deine Meinung dazu zeigst, und unterstreiche oder nenne dein Signal.
+          „Unsere tolle Mannschaft hat am Freitag zum Glück mit 3 zu 1 gegen die Schule aus Grünberg gewonnen. Endlich!
+          Der Grünberger Trainer meinte, sein Team habe unglücklich verloren. Gespielt wurde auf dem Sportplatz am
+          Mühlweg. So ein Wahnsinnsspiel hat es noch nie gegeben.“
+
+          Schreib Milan zurück: zuerst die Nachricht, wie sie erscheinen kann, dann in zwei bis drei Sätzen, was du
+          gestrichen oder behalten hast und warum. Denk an den Satz mit dem Trainer.
         points:
-          - text: In meinem ersten Satz stehen keine wertenden Wörter, auch nicht als Nomen wie „Wahnsinnsspiel“.
+          - text: "Meine Nachricht nennt, wer wann wo gegen wen wie hoch gewonnen hat: Schulmannschaft, Freitag, Sportplatz am Mühlweg, Grünberg, 3 zu 1."
             source: /nachricht/informieren-oder-werten/#regel
-          - text: Der erste Satz nennt genau, wer gegen wen gewonnen hat und wie hoch.
+          - text: "Gestrichen sind „tolle“, „zum Glück“, „Endlich“ und der Satz vom Wahnsinnsspiel, denn das zeigt nur, wie Milan das Spiel findet."
             source: /nachricht/informieren-oder-werten/#regel
-          - text: Mein zweiter Satz hat mindestens ein Signal, das ich benennen kann.
+          - text: "Den Satz mit dem Trainer habe ich behalten, und man sieht, dass das seine Meinung ist. Dass er es gesagt hat, kann man nachprüfen."
             source: /nachricht/informieren-oder-werten/#regel
         solution: |
-          Informierend: „Die Fußballmannschaft unserer Schule hat gegen die Schule aus Grünberg mit 3 zu 1 gewonnen.“
+          „Die Mannschaft unserer Schule hat am Freitag auf dem Sportplatz am Mühlweg 3 zu 1 gegen die Schule aus
+          Grünberg gewonnen. Der Grünberger Trainer meinte, sein Team habe unglücklich verloren.“
 
-          Mit Meinung zum Beispiel: „Zum Glück hat unsere Fußballmannschaft mit 3 zu 1 gewonnen.“ Das Signal ist „zum Glück“.
+          „Ich habe ‚tolle‘, ‚zum Glück‘, ‚Endlich‘ und den letzten Satz gestrichen, weil sie nur sagen, wie du das Spiel
+          findest. Der Satz mit dem Trainer bleibt: Er sagt, was jemand gemeint hat, und nennt, wer.“
