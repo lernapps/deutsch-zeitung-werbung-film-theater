@@ -66,7 +66,7 @@ blocks:
           **Merke: Erst prüfen, was wirklich anders ist, dann sagen, was es bewirkt.**
       - type: single-choice
         id: urteil
-        text: "Im Film kommt die Nachbarin nicht vor. Welches Urteil darüber ist begründet?"
+        text: "Im Buch erzählt eine Nachbarin Jonna, dass ihr Opa am See gesucht hat. Im Film kommt sie nicht vor. Welches Urteil darüber ist begründet?"
         options:
           - text: "Der Film ist schlechter, weil ihm eine Figur aus dem Buch fehlt, die man beim Lesen kennt."
             correct: false
@@ -91,7 +91,7 @@ blocks:
             text: |
               **Im Buch:** Ihrem Bruder vertraut Jonna nur halb. Sie möchte wissen, was ihr Opa am See gesucht hat, doch sie ist vorsichtig und überlegt lange. Ihre Haare sind zu einem dicken Zopf geflochten.
 
-              **Im Film:** Jonna trägt eine gelbe Regenjacke. Sie ist mutig und rudert trotz Gewitter. Sie will die Briefe allein lesen. Ihren Bruder lässt sie zu Hause.
+              **Im Film:** Jonna hat kurze Haare und trägt eine gelbe Regenjacke. Sie ist mutig und rudert trotz Gewitter. Sie will die Briefe allein lesen. Ihren Bruder lässt sie zu Hause.
       - type: vue-component
         id: karte-buch
         component: Figurenkarte

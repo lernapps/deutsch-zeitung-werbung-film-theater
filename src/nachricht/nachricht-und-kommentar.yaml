@@ -111,7 +111,7 @@ blocks:
           - text: Ja, denn wer wertet, lässt die Tatsachen weg, die nicht passen.
             correct: false
             info: Ein Kommentar braucht Tatsachen als Grund. Eine Meinung ist keine Lüge.
-          - text: Nein, er zeigt offen eine Meinung, die Tatsachen bleiben wahr.
+          - text: Nein, er zeigt offen eine Meinung, und die Tatsachen müssen stimmen.
             correct: true
             info: Der Kommentar urteilt und begründet. Erfundene Tatsachen wären auch dort falsch.
           - text: Nein, denn ein Kommentar wertet nicht, er erklärt die Lage.
@@ -220,7 +220,7 @@ blocks:
           - text: "Die Tatsachen stimmen mit der Nachricht überein: ab Februar, große Pause, Aufsicht fehlt."
             source: /nachricht/nachricht-und-kommentar/#regel
         solution: |
-          *Von Ida (ausgedacht)*
+          *Von [dein Name]*
 
-          „Dass die Bücherei ab Februar in der großen Pause zubleibt, ist ein Fehler. Viele haben zu Hause keinen ruhigen
-          Platz zum Lesen. Wenn eine Aufsicht fehlt, sollte die Schule jemanden suchen, statt die Tür zuzusperren.“
+          „Dass die Bücherei ab Februar in der großen Pause zubleibt, ist ein Fehler. Gerade in der großen Pause ist Zeit,
+          um Bücher auszuleihen. Wenn eine Aufsicht fehlt, sollte die Schule jemanden suchen, statt die Tür zuzusperren.“

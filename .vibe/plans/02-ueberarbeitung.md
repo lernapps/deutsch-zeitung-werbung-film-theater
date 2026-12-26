@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 4 }
+failedChecks: { checks-pass: 5 }
 ---
 
 # Increment: ueberarbeitung
@@ -36,7 +36,8 @@ Jede Seite sagt, wozu sie da ist, lässt zuerst etwas selbst bemerken und endet 
 - Keine neuen Bausteine, keine neuen Sachfakten; neue Texte sind ausgedacht.
 - `scope` bleibt (offene Aufgaben); je Seite an den neuen Inhalt angeglichen.
 - Fehlermeldungen von Steckbrief, Handlungstreppe und Treppenvergleich nennen keine Begründung mehr, sondern eine Probefrage (Fund der Fable-Prüfung).
-- Offen gelassen (Kleinigkeiten der Fable-Prüfung): Steckbrief-Runde mischt zwei Reportagen; Zuordnung „Begriffe“ im Drama überschneidet sich mit der Sortierung; Titelseiten-Fund lässt „das Foto“ nicht zu; kleine Schrift in der nummerierten Anzeige bei 360 px.
+- Offen gelassen (Kleinigkeiten der Fable-Prüfung): Steckbrief-Runde mischt zwei Reportagen; Titelseiten-Fund lässt „das Foto“ nicht zu; kleine Schrift in der nummerierten Anzeige bei 360 px.
+- Nach der zweiten Fable-Runde offen: „Figurenkarte Buch“ ist leicht; Glossar ohne einige erklärte Wörter (z. B. Zeugenprobe, Drehbuch); Markierübung sagt bei einem falschen Satz nur „passt nicht“ (Baustein); ungeprüft, ob die Film-Quellen „Zeitraffung“ oder „Zeitraffer“ sagen; Konsolenmeldung „Hydration … mismatches“ auf der Selbsteinschätzung.
 - Kein `lernapps update` (installiert 0.27.1, neu wäre 0.27.2): Vorlage und Werkzeug sind nicht Teil dieser Überarbeitung.
 - Lern- und Fachprüfung macht eine gemeinsame Fable-Prüfung (Vorgabe: Fable prüft zuletzt), nicht zwei Unter-Agenten.
 

@@ -41,6 +41,9 @@ blocks:
 
           **Merke: Überleg erst, was die Zuschauer bemerken sollen, und wähl dann die Größe.**
       - type: definition
+        term: Einstellung
+        explanation: "Ein Stück Film, das ohne Unterbrechung aufgenommen und gezeigt wird."
+      - type: definition
         term: Einstellungsgröße
         explanation: "Wie groß Figur und Umgebung im Bild sind, also wie viel die Kamera zeigt."
       - type: text

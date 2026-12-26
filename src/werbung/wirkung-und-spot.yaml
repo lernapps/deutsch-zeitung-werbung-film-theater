@@ -46,6 +46,8 @@ blocks:
         term: Zielgruppe
         explanation: "Die Menschen, die eine Werbung besonders ansprechen soll."
       - type: text
+        text: "Bei der Klingel haben dir Wörter wie „du“ und „Schulweg“ gezeigt, an wen Anzeige B denkt. So findest du das auch bei anderer Werbung."
+      - type: text
         text: "Die **Zielgruppe** verrät sich durch drei Fragen: Wer ist im Bild? Wer wird angesprochen (du, Sie)? Und wer bezahlt? Oft sind das nicht dieselben.\n\n**Merke: Frag, wer im Bild ist, wer angesprochen wird und wer bezahlt.**"
       - type: single-choice
         id: zielgruppe

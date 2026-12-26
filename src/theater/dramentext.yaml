@@ -67,14 +67,6 @@ blocks:
           Vor jeder Rede steht außerdem der **Figurenname**, damit klar ist, wer spricht. Er wird nicht mitgesprochen.
 
           **Merke: Frag bei jeder Zeile: Hört das Publikum diese Wörter?**
-      - type: matching
-        id: begriffe
-        text: "Welche Stelle ist was? Ordne zu."
-        pairs:
-          - { left: "Figurenname", right: "JONAS" }
-          - { left: "Figurenrede", right: "„Ich warte hier.“" }
-          - { left: "Regieanweisung", right: "(schaut auf die Uhr)" }
-        explanation: "Der Name steht davor, die Rede wird gesprochen, die Klammer sagt, was man tut."
       - type: vue-component
         id: teile-sortieren
         component: Sortieren

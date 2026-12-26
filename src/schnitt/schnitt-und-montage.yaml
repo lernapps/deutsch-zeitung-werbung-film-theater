@@ -42,9 +42,6 @@ blocks:
           denkst. Dabei trifft man zwei verschiedene Entscheidungen. Erstens den **Übergang** von einem Bild zum nächsten: hart oder weich. Zweitens, was die **Folge** der
           Bilder erzählt.
       - type: definition
-        term: Einstellung
-        explanation: "Ein Stück Film, das ohne Unterbrechung aufgenommen und gezeigt wird."
-      - type: definition
         term: Montage
         explanation: "Das Verbinden der Einstellungen zu einer Folge."
       - type: definition
