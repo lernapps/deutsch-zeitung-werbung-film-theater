@@ -43,28 +43,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Handlung eines erfundenen Buchs ordnen und mit dem Film vergleichen.
 
+Ton und Bild können erzählen, was kein Satz sagt. Das merkst du, wenn ein Buch verfilmt wird. Nach dem Kino sagt
+jemand: „Im Buch war das ganz anders!“ Aber was genau war anders, und was wurde nur anders gezeigt? Wer das
+auseinanderhält, kann über einen Film reden, statt nur „schöner“ oder „schlechter“ zu sagen.
+
+### Ein Satz und zwei Hände
+
+- Aufgabe `gezeigt` (unten)
+
+### Vier Arten von Unterschied
+
+Ein Buch erzählt mit Sätzen, ein Film zeigt Bilder und lässt Töne hören. Deshalb ist nicht jeder Unterschied im
+Wortlaut ein Unterschied in der Geschichte: Jonnas zitternde Hände sind dieselbe Angst, nur gezeigt. Für jeden
+Schritt der Handlung fragst du, ob der Film dasselbe Ereignis zeigt. Dann ist er **gleich**, auch wenn er anders
+erzählt wird. Passiert es, aber ein wichtiger Teil ist anders (wer dabei ist, wo oder wie es geschieht), ist er
+**verändert**. Fehlt es im Film, ist er **weggelassen**, steht es nur im Film, ist er **hinzugefügt**.
+
+**Merke: Such erst den Partner im Buch, und frag dann, ob wirklich etwas anderes passiert.**
+
+Wie ein Film zeigen kann, was in einer Figur vorgeht, probierst du gleich aus.
+
+- Aufgabe `gedanken-zeigen` (unten)
+
 ### Die Treppe des Buchs
 
 **Beispiel: Das Buch „Der Kompass“**
 
 Jonna ist zwölf. Auf dem Dachboden findet sie den Kompass ihres Opas. Am Abend überlegt sie lange, ob sie ihrem Bruder davon erzählen soll. Sie hat Angst, dass er lacht, und schweigt. Am nächsten Tag erzählt ihr die Nachbarin, dass der Opa mit dem Kompass am See nach vermissten Sachen suchte. Darauf rudert Jonna allein auf den ruhigen See. Sie findet eine Blechdose mit Briefen. Zu Hause zeigt sie die Briefe ihrem Bruder.
 
-In der Medienwoche hat die Klasse zwei erfundene Bücher verfilmt. Eine **Handlungstreppe** zeigt die Schritte der Handlung nacheinander, Stufe für Stufe. Der **Höhepunkt** ist der Schritt, bei dem am meisten auf dem Spiel steht und noch ungewiss ist, wie es ausgeht. Ordne die Schritte aus „Der Kompass“.
+Zum Vergleichen hilft, die Handlung als Treppe aufzubauen. Eine **Handlungstreppe** zeigt die Schritte der Handlung nacheinander, Stufe für Stufe. Der **Höhepunkt** ist der Schritt, bei dem am meisten auf dem Spiel steht und noch ungewiss ist, wie es ausgeht. Ordne die Schritte aus „Der Kompass“.
 
 - Aufgabe `buch-treppe` (unten)
-
-### Vier Arten von Unterschied
-
-So vergleichst du Ereignis für Ereignis:
-- Art | Was passiert
-- gleich | das Ereignis bleibt, auch wenn es anders erzählt wird
-- verändert | das Ereignis bleibt, ein wichtiger Teil ist anders
-- weggelassen | es fehlt im Film
-- hinzugefügt | es steht nur im Film
-
-Passiert dasselbe, aber ein Teil ist anders (wer dabei ist, wo oder wie es geschieht), dann heißt das **verändert**. Die Filmszenen bilden die zweite Treppe.
-
-- Aufgabe `gezeigt` (unten)
 
 ### Buch und Film Schritt für Schritt
 
@@ -76,9 +85,29 @@ Emil und seine Freundin Lia bauen ein Baumhaus. Ein Sturm reißt das Dach ab. Em
 
 - Aufgabe `reiher` (unten)
 
-### Deine Änderung
+### Deine Filmkritik
 
 - Aufgabe `eine-aenderung` (unten)
+
+### Aufgabe gezeigt
+
+- Aufgabe: Die Klasse hat das erfundene Buch „Der Kompass“ verfilmt. Im Buch steht „Jonna hatte Angst“, im Film hörst du kein Wort davon, du siehst nur ihre zitternden Hände. Was ist passiert?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ein hinzugefügtes Ereignis, denn die Hände stehen nicht im Buch. – Die Angst steht im Buch. Der Film zeigt sie nur.
+  - ✗ Ein weggelassenes Gefühl, weil niemand „Angst“ sagt. – Das Gefühl ist da, nur ohne das Wort.
+  - ✓ Nichts Neues: dieselbe Angst, gezeigt statt erzählt. – Der Film übersetzt Gefühle oft in sichtbare Zeichen.
+- Lösung: Nichts Neues: dieselbe Angst, gezeigt statt erzählt.
+- Erklärung: Ein Film zeigt Gedanken oft mit Gesicht, Gesten, Musik oder Stimme aus dem Off.
+- Link: [../?via=tutor#gezeigt](../?via=tutor#gezeigt)
+
+### Aufgabe gedanken-zeigen
+
+- Aufgabe: Das Buch erzählt, was in Jonna vorgeht. Womit kann der Film das zeigen? Ordne zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: „Jonna schämt sich.“ – Geste: Sie zieht die Kapuze tief ins Gesicht.; „Jonna ist traurig.“ – Musik: leise, langsame Klänge, während sie still dasitzt.; „Jonna überlegt, ob sie es sagt.“ – Groß: Der Mund geht auf und wieder zu.; „Jonna fällt ein, was sie gestern gehört hat.“ – Off: Man hört eine Stimme, deren Sprecherin nicht zu sehen ist.
+- Erklärung: Der Film braucht Bilder und Töne für das, was das Buch in Worte fasst.
+- Link: [../?via=tutor#gedanken-zeigen](../?via=tutor#gedanken-zeigen)
 
 ### Aufgabe buch-treppe
 
@@ -108,21 +137,7 @@ Emil und seine Freundin Lia bauen ein Baumhaus. Ein Sturm reißt das Dach ab. Em
   - Nr. 16: Ordne die Schritte aus „Der Kompass“ von unten nach oben. Markiere dann den Höhepunkt. - Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und schweigt aus Angst. - Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. - Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. - Die Nachbarin erzählt, dass der Opa damit am See vermisste Sachen suchte. - Jonna findet auf dem Dachboden den Kompass ihres Opas. → Lösung: 1. Jonna findet auf dem Dachboden den Kompass ihres Opas. 2. Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und schweigt aus Angst. 3. Die Nachbarin erzählt, dass der Opa damit am See vermisste Sachen suchte. 4. Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. 5. Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. Höhepunkt: Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose.
   - Nr. 17: Ordne die Schritte aus „Der Kompass“ von unten nach oben. Markiere dann den Höhepunkt. - Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. - Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und schweigt aus Angst. - Jonna findet auf dem Dachboden den Kompass ihres Opas. - Die Nachbarin erzählt, dass der Opa damit am See vermisste Sachen suchte. - Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. → Lösung: 1. Jonna findet auf dem Dachboden den Kompass ihres Opas. 2. Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und schweigt aus Angst. 3. Die Nachbarin erzählt, dass der Opa damit am See vermisste Sachen suchte. 4. Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. 5. Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. Höhepunkt: Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose.
   - Nr. 18: Ordne die Schritte aus „Der Kompass“ von unten nach oben. Markiere dann den Höhepunkt. - Jonna findet auf dem Dachboden den Kompass ihres Opas. - Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. - Die Nachbarin erzählt, dass der Opa damit am See vermisste Sachen suchte. - Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. - Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und schweigt aus Angst. → Lösung: 1. Jonna findet auf dem Dachboden den Kompass ihres Opas. 2. Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und schweigt aus Angst. 3. Die Nachbarin erzählt, dass der Opa damit am See vermisste Sachen suchte. 4. Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. 5. Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. Höhepunkt: Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose.
-  - Nr. 19: Ordne die Schritte aus „Der Kompass“ von unten nach oben. Markiere dann den Höhepunkt. - Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. - Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. - Jonna findet auf dem Dachboden den Kompass ihres Opas. - Die Nachbarin erzählt, dass der Opa damit am See vermisste Sachen suchte. - Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und schweigt aus Angst. → Lösung: 1. Jonna findet auf dem Dachboden den Kompass ihres Opas. 2. Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und schweigt aus Angst. 3. Die Nachbarin erzählt, dass der Opa damit am See vermisste Sachen suchte. 4. Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. 5. Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. Höhepunkt: Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose.
-  - Nr. 20: Ordne die Schritte aus „Der Kompass“ von unten nach oben. Markiere dann den Höhepunkt. - Die Nachbarin erzählt, dass der Opa damit am See vermisste Sachen suchte. - Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. - Jonna findet auf dem Dachboden den Kompass ihres Opas. - Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und schweigt aus Angst. - Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. → Lösung: 1. Jonna findet auf dem Dachboden den Kompass ihres Opas. 2. Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und schweigt aus Angst. 3. Die Nachbarin erzählt, dass der Opa damit am See vermisste Sachen suchte. 4. Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. 5. Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. Höhepunkt: Jonna rudert allein auf den See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose.
-- Hier stehen die Nummern 1 bis 20 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe gezeigt
-
-- Aufgabe: Im Buch steht: „Sie hatte Angst.“ Im Film sieht man ihre zitternden Hände. Was ist das?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein hinzugefügtes Ereignis, denn die Hände stehen nicht im Buch. – Die Angst steht im Buch. Der Film zeigt sie nur.
-  - ✗ Ein weggelassenes Gefühl, weil niemand „Angst“ sagt. – Das Gefühl ist da, nur ohne das Wort.
-  - ✓ Dasselbe, gezeigt statt erzählt. – Der Film übersetzt Gefühle oft in sichtbare Zeichen.
-- Lösung: Dasselbe, gezeigt statt erzählt.
-- Erklärung: Ein Film zeigt Gedanken oft mit Gesicht, Gesten, Musik oder Stimme aus dem Off.
-- Link: [../?via=tutor#gezeigt](../?via=tutor#gezeigt)
+- Hier stehen die Nummern 1 bis 18 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe vergleich
 
@@ -151,8 +166,7 @@ Emil und seine Freundin Lia bauen ein Baumhaus. Ein Sturm reißt das Dach ab. Em
   - Nr. 16: „Das Baumhaus“: Ordne jedem Schritt aus dem Buch die passende Filmszene zu (oder „fehlt im Film“) und sag, ob sie gleich oder verändert ist. 1. Emil und seine Freundin Lia bauen ein Baumhaus. 2. Ein Sturm reißt das Dach ab. 3. Emil ist so wütend, dass er denkt: Nie wieder! 4. Lia bringt neue Bretter und bietet ihm Hilfe an. 5. Sie bauen das Dach wieder auf. - Der Wind heult, Bretter fliegen, das Dach liegt im Gras. - Lias kleiner Bruder schleppt neue Bretter an. - Ein Hund klaut den Hammer, alle lachen. - Emil wirft den Hammer ins Gras und geht, ohne ein Wort. - Emil und Lia nageln zusammen Bretter in einen Baum. → Lösung: - Emil und seine Freundin Lia bauen ein Baumhaus. → Emil und Lia nageln zusammen Bretter in einen Baum. (gleich) - Ein Sturm reißt das Dach ab. → Der Wind heult, Bretter fliegen, das Dach liegt im Gras. (gleich) - Emil ist so wütend, dass er denkt: Nie wieder! → Emil wirft den Hammer ins Gras und geht, ohne ein Wort. (gleich) - Lia bringt neue Bretter und bietet ihm Hilfe an. → Lias kleiner Bruder schleppt neue Bretter an. (verändert) - Sie bauen das Dach wieder auf. → fehlt im Film Ohne Partner, also im Film hinzugefügt: Ein Hund klaut den Hammer, alle lachen.
   - Nr. 17: „Der Kompass“: Ordne jedem Schritt aus dem Buch die passende Filmszene zu (oder „fehlt im Film“) und sag, ob sie gleich oder verändert ist. 1. Jonna findet auf dem Dachboden den Kompass ihres Opas. 2. Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und hat Angst, dass er lacht. 3. Die Nachbarin erzählt ihr, dass der Opa damit am See vermisste Sachen suchte. 4. Jonna rudert allein auf den ruhigen See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. 5. Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. - Ein Reiher fliegt über den See, bevor Jonna ins Boot steigt. - Jonna sitzt abends allein, öffnet den Mund, als wolle sie ihren Bruder rufen, und schließt ihn wieder. Stille, Großaufnahme. - Auf dem Dachboden hebt Jonna einen Kompass aus einer Kiste. - Jonna rudert bei Gewitter, das Boot schaukelt, sie zieht eine Blechdose aus dem Wasser. - Jonna liest die Briefe allein am Steg. → Lösung: - Jonna findet auf dem Dachboden den Kompass ihres Opas. → Auf dem Dachboden hebt Jonna einen Kompass aus einer Kiste. (gleich) - Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und hat Angst, dass er lacht. → Jonna sitzt abends allein, öffnet den Mund, als wolle sie ihren Bruder rufen, und schließt ihn wieder. Stille, Großaufnahme. (gleich) - Die Nachbarin erzählt ihr, dass der Opa damit am See vermisste Sachen suchte. → fehlt im Film - Jonna rudert allein auf den ruhigen See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. → Jonna rudert bei Gewitter, das Boot schaukelt, sie zieht eine Blechdose aus dem Wasser. (verändert) - Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. → Jonna liest die Briefe allein am Steg. (verändert) Ohne Partner, also im Film hinzugefügt: Ein Reiher fliegt über den See, bevor Jonna ins Boot steigt.
   - Nr. 18: „Der Kompass“: Ordne jedem Schritt aus dem Buch die passende Filmszene zu (oder „fehlt im Film“) und sag, ob sie gleich oder verändert ist. 1. Jonna findet auf dem Dachboden den Kompass ihres Opas. 2. Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und hat Angst, dass er lacht. 3. Die Nachbarin erzählt ihr, dass der Opa damit am See vermisste Sachen suchte. 4. Jonna rudert allein auf den ruhigen See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. 5. Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. - Auf dem Dachboden hebt Jonna einen Kompass aus einer Kiste. - Jonna liest die Briefe allein am Steg. - Jonna rudert bei Gewitter, das Boot schaukelt, sie zieht eine Blechdose aus dem Wasser. - Ein Reiher fliegt über den See, bevor Jonna ins Boot steigt. - Jonna sitzt abends allein, öffnet den Mund, als wolle sie ihren Bruder rufen, und schließt ihn wieder. Stille, Großaufnahme. → Lösung: - Jonna findet auf dem Dachboden den Kompass ihres Opas. → Auf dem Dachboden hebt Jonna einen Kompass aus einer Kiste. (gleich) - Sie überlegt lange, ob sie ihrem Bruder davon erzählen soll, und hat Angst, dass er lacht. → Jonna sitzt abends allein, öffnet den Mund, als wolle sie ihren Bruder rufen, und schließt ihn wieder. Stille, Großaufnahme. (gleich) - Die Nachbarin erzählt ihr, dass der Opa damit am See vermisste Sachen suchte. → fehlt im Film - Jonna rudert allein auf den ruhigen See, ohne zu wissen, ob dort noch etwas liegt, und findet eine Blechdose. → Jonna rudert bei Gewitter, das Boot schaukelt, sie zieht eine Blechdose aus dem Wasser. (verändert) - Zu Hause zeigt sie ihrem Bruder die Briefe aus der Dose. → Jonna liest die Briefe allein am Steg. (verändert) Ohne Partner, also im Film hinzugefügt: Ein Reiher fliegt über den See, bevor Jonna ins Boot steigt.
-  - Nr. 19: „Das Baumhaus“: Ordne jedem Schritt aus dem Buch die passende Filmszene zu (oder „fehlt im Film“) und sag, ob sie gleich oder verändert ist. 1. Emil und seine Freundin Lia bauen ein Baumhaus. 2. Ein Sturm reißt das Dach ab. 3. Emil ist so wütend, dass er denkt: Nie wieder! 4. Lia bringt neue Bretter und bietet ihm Hilfe an. 5. Sie bauen das Dach wieder auf. - Ein Hund klaut den Hammer, alle lachen. - Lias kleiner Bruder schleppt neue Bretter an. - Emil und Lia nageln zusammen Bretter in einen Baum. - Emil wirft den Hammer ins Gras und geht, ohne ein Wort. - Der Wind heult, Bretter fliegen, das Dach liegt im Gras. → Lösung: - Emil und seine Freundin Lia bauen ein Baumhaus. → Emil und Lia nageln zusammen Bretter in einen Baum. (gleich) - Ein Sturm reißt das Dach ab. → Der Wind heult, Bretter fliegen, das Dach liegt im Gras. (gleich) - Emil ist so wütend, dass er denkt: Nie wieder! → Emil wirft den Hammer ins Gras und geht, ohne ein Wort. (gleich) - Lia bringt neue Bretter und bietet ihm Hilfe an. → Lias kleiner Bruder schleppt neue Bretter an. (verändert) - Sie bauen das Dach wieder auf. → fehlt im Film Ohne Partner, also im Film hinzugefügt: Ein Hund klaut den Hammer, alle lachen.
-- Hier stehen die Nummern 1 bis 19 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 18 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe reiher
 
@@ -168,12 +182,13 @@ Emil und seine Freundin Lia bauen ein Baumhaus. Ein Sturm reißt das Dach ab. Em
 
 ### Aufgabe eine-aenderung
 
-- Aufgabe: Wähle aus einem Buch, das du kennst, eine Szene. Beschreibe, wie ein Film sie verändern könnte, und sag, was dadurch anders wirkt.
+- Aufgabe: Du schreibst für die Zeitung des Filmklubs. Hier sind die Buchstelle und die Filmszene (beide ausgedacht): **Buch „Die Laterne“:** „Am Abend sagte Juri seiner Schwester Noemi, dass er Angst vor der Nachtwanderung habe. Noemi lachte nicht. Sie gab ihm ihre Laterne und ging neben ihm bis zur alten Brücke. Dort erzählte sie, dass sie früher auch Angst gehabt hatte.“ **Filmszene:** Totale: Juri steht allein am Waldrand. Groß: Sein Mund öffnet sich und schließt sich wieder. Stille. Detail: seine zitternden Hände. Noemi sieht sie, nimmt die Laterne und drückt sie ihm in die Hand. Schnitt. Totale: die alte Brücke, die beiden gehen nebeneinander, man hört nur Schritte und eine leise Melodie. Schreib für die Filmklub-Zeitung vier bis sechs Sätze: Was macht der Film anders, was zeigt er nur anders, und was bewirkt das?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe die Szene des Buchs und die Filmfassung beschrieben. Quelle: [/buchfilm/zwei-treppen/#uebung](../../../buchfilm/zwei-treppen/#uebung)
-  - P2 (Inhalt) Ich nenne die Art des Unterschieds (gleich, verändert, weggelassen, hinzugefügt). Quelle: [/buchfilm/zwei-treppen/#regel](../../../buchfilm/zwei-treppen/#regel)
-  - P3 (Inhalt) Ich begründe, was dadurch anders wirkt. Quelle: [/buchfilm/aenderungen-bewerten/#regel](../../../buchfilm/aenderungen-bewerten/#regel)
-- Musterantwort: Im Buch liest die Figur den Brief in der Nacht. Im Film liest sie ihn am Morgen auf dem Schulweg (verändert). Das kann die Spannung nehmen, weil niemand schläft und nichts heimlich geschieht.
+  - P1 (Inhalt) Juris Angst ist dieselbe: Im Buch sagt er sie, im Film zeigen Hände und Schweigen sie (gezeigt statt erzählt). Quelle: [/buchfilm/zwei-treppen/#regel](../../../buchfilm/zwei-treppen/#regel)
+  - P2 (Inhalt) Noemis Erzählen an der Brücke fehlt im Film. Die beiden gehen nur nebeneinander. Quelle: [/buchfilm/zwei-treppen/#regel](../../../buchfilm/zwei-treppen/#regel)
+  - P3 (Inhalt) Ich sage, was das bewirkt, zum Beispiel: Man weiß nicht mehr, dass Noemi selbst Angst hatte, und die Nähe der beiden zeigt sich nur durch das gemeinsame Gehen. Quelle: [/buchfilm/aenderungen-bewerten/#regel](../../../buchfilm/aenderungen-bewerten/#regel)
+  - P4 (Inhalt) Ich nenne mindestens ein Mittel des Films (etwa Stille, Detail, leise Melodie) und was es erzählt. Quelle: [/schnitt/ton/#stille](../../../schnitt/ton/#stille)
+- Musterantwort: „Juri hat im Film Angst wie im Buch, aber er sagt es nicht: Man sieht es an seinen zitternden Händen, und die Stille lässt uns warten. Noemi gibt ihm wie im Buch die Laterne. Weggelassen ist, dass sie an der Brücke erzählt, früher selbst Angst gehabt zu haben. Dadurch wirkt ihr Mut wie selbstverständlich, und wir erfahren weniger über sie. Die leise Melodie zeigt, dass es den beiden zusammen besser geht.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eine-aenderung](../?via=tutor#eine-aenderung)

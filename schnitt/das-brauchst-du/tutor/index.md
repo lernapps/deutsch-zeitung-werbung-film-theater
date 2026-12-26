@@ -41,6 +41,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/hoerspiel/
 
+Im Film hörst du mit, was du nicht siehst. Was Ton erzählen kann, kennst du vom Hörspiel.
+
 **Hörspiel:** Ich kann erkennen, wie Stimmen, Geräusche, Musik und Pausen eine Geschichte erzählen.
 
 - Ein **Geräusch** zeigt, wo man ist: Meeresrauschen, Schulglocke.

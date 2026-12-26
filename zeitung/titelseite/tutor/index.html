@@ -29,11 +29,11 @@
 </ul>
 <h2>Wo das Kind gerade ist</h2>
 <ul>
-<li>Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. <code>?uebung=zeilen</code>. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt <code>uebung=</code> die Aufgabe und <code>abschnitt=</code> ihren Abschnitt.</li>
+<li>Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. <code>?uebung=erster-blick</code>. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt <code>uebung=</code> die Aufgabe und <code>abschnitt=</code> ihren Abschnitt.</li>
 <li>Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.</li>
 <li>Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.</li>
 <li>„Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.</li>
-<li>Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne <code>tutor/</code> und ohne <code>?…</code>, mit der Nummer und <code>via=tutor</code>, z. B. <code>…/zeitung/titelseite/?via=tutor#zeilen</code>. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. <code>https://</code>). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“</li>
+<li>Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne <code>tutor/</code> und ohne <code>?…</code>, mit der Nummer und <code>via=tutor</code>, z. B. <code>…/zeitung/titelseite/?via=tutor#erster-blick</code>. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. <code>https://</code>). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“</li>
 </ul>
 <h2>Besondere Anforderungen</h2>
 <p>Nennt die Adresse dieser Seite <code>bedarf=</code>, gilt jeder Abschnitt, den sie nennt, mehrere durch Komma getrennt. Er geht dem oben Gesagten vor; widersprechen sich zwei, gilt der strengere. Ohne <code>bedarf=</code> gilt keiner.</p>
@@ -47,48 +47,69 @@
 </ul>
 <h2>Kontext: die Seite „Die Titelseite“</h2>
 <p>Die Teile einer Titelseite benennen und den Aufmacher wählen.</p>
-<h3>Der erste Blick</h3>
-<p>Der Pausenfunk braucht eine Titelseite. Sie entscheidet, was die Leser zuerst sehen.</p>
-<p>Aus Kapitel 1 weißt du: Eine Nachricht informiert, ein Kommentar wertet, eine Reportage lässt miterleben. Eine Zeitung mischt alle drei, und die Redaktion entscheidet, was wo steht.</p>
-<p>Bild: Titelseite der erfundenen Schülerzeitung Pausenfunk mit großer Überschrift, Foto, Texten und einem Kasten. Bildunterschrift: So könnte die Titelseite aussehen. Wie heißen ihre Teile?</p>
-<h3>Aufmacher und Vorspann</h3>
+<p>Du weißt jetzt, was Nachricht, Kommentar und Reportage tun. Aber wer eine Zeitung aufschlägt oder eine Startseite
+öffnet, liest nicht alles. Oft reicht ein kurzer Blick, und man glaubt zu wissen, was heute wichtig ist. Wer die
+Seite gestaltet hat, hat also mitentschieden, was du dir merkst.</p>
+<h3>Drei Sekunden für eine Seite</h3>
+<p>Schau drei Sekunden auf die Titelseite der erfundenen Schülerzeitung, dann beantworte die Frage darunter.</p>
+<p>Bild: Titelseite der erfundenen Schülerzeitung Pausenfunk mit großer Überschrift, Foto, Texten und einem Kasten. Bildunterschrift: So könnte die Titelseite aussehen.</p>
 <ul>
-<li><p><strong>Dachzeile</strong>: Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht.</p>
-</li>
-<li><p><strong>Schlagzeile</strong>: Die große Überschrift, die den Blick anzieht.</p>
-</li>
-<li><p><strong>Vorspann</strong>: Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen.</p>
-</li>
-<li><p><strong>Bildunterschrift</strong>: Der Satz unter einem Foto, der sagt, was darauf zu sehen ist.</p>
-</li>
-<li><p>Aufgabe <code>zeilen</code> (unten)</p>
-</li>
+<li>Aufgabe <code>erster-blick</code> (unten)</li>
+</ul>
+<h3>Warum du genau dort hinschaust</h3>
+<p>Groß, fett und weit oben: Das sieht man zuerst, und deshalb setzt die Redaktion dorthin, was sie für am
+wichtigsten hält. Ganz oben steht der Name der Zeitung. Darunter bekommt ein Text den größten Platz, und zu
+seiner großen Überschrift gehören oft kleinere Zeilen darüber und darunter.</p>
+<ul>
 <li><p><strong>Zeitungskopf</strong>: Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe.</p>
+</li>
+<li><p><strong>Aufmacher</strong>: Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile.</p>
+</li>
+<li><p><strong>Schlagzeile</strong>: Die große Überschrift, die den Blick anzieht. Sie ist nur die Überschrift, der Aufmacher ist der ganze Text.</p>
+</li>
+<li><p><strong>Dachzeile</strong>: Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht.</p>
 </li>
 <li><p><strong>Unterzeile</strong>: Eine kleinere Zeile unter der Schlagzeile. Sie ergänzt eine Einzelheit.</p>
 </li>
-<li><p><strong>Haupttext</strong>: Der lange Text nach dem Vorspann.</p>
+<li><p>Aufgabe <code>zeilen</code> (unten)</p>
+</li>
+</ul>
+<p>Die Überschriften sagen wenig. Wer mehr wissen will, liest weiter, und wer nur kurz schaut, soll trotzdem das Wichtigste mitnehmen. Dafür gibt es noch mehr Bausteine.</p>
+<ul>
+<li><p><strong>Vorspann</strong>: Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen. Danach folgt der lange Haupttext.</p>
+</li>
+<li><p><strong>Bildunterschrift</strong>: Der Satz unter einem Foto, der sagt, was darauf zu sehen ist.</p>
 </li>
 <li><p><strong>Anreißer</strong>: Ein kurzer Hinweis auf der Titelseite auf einen Text weiter hinten.</p>
 </li>
 <li><p>Aufgabe <code>teile</code> (unten)</p>
 </li>
-<li><p><strong>Meldung</strong>: Eine kurze Nachricht über ein Ereignis.</p>
-</li>
-<li><p><strong>Aufmacher</strong>: Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile.</p>
-</li>
 <li><p>Aufgabe <code>reihenfolge</code> (unten)</p>
 </li>
 </ul>
-<p>Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind davon betroffen?</p>
+<h3>Welche Meldung nach oben?</h3>
+<p>Den größten Platz bekommt nur eine Meldung. Die Redaktion fragt dafür: Ist sie neu? Wen betrifft sie, und wie
+viele? Müssen die Leser etwas tun? Was klein und unten steht, wirkt weniger wichtig, auch wenn es wahr ist.</p>
 <ul>
-<li>Aufgabe <code>aufmacher</code> (unten)</li>
+<li><p>Aufgabe <code>aufmacher</code> (unten)</p>
+</li>
+<li><p>Aufgabe <code>zwei-seiten</code> (unten)</p>
+</li>
 </ul>
-<h3>Die Aufmachung entscheidet</h3>
-<p><strong>Beispiel: Vorsicht, typischer Fehler</strong></p>
-<p>Der <strong>Aufmacher</strong> ist der ganze wichtigste Text. Die <strong>Schlagzeile</strong> ist nur seine große Überschrift.</p>
+<p><strong>Merke: Die Größe und der Platz sagen dir, was die Redaktion wichtig findet, nicht, was wichtig ist.</strong></p>
+<h3>Aufgabe erster-blick</h3>
 <ul>
-<li>Aufgabe <code>zwei-seiten</code> (unten)</li>
+<li>Aufgabe: Was siehst du auf dieser Seite wahrscheinlich zuerst, und warum?</li>
+<li>Antwortformat: eine Antwort wählen</li>
+<li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
+<li>✗ Den kleinen Kasten unten rechts, weil er einen Rahmen hat. – Der Rahmen fällt auf, aber der Kasten ist klein und steht weit unten.</li>
+<li>✗ Die Zeile unter dem Foto, weil man Bildern zuerst vertraut. – Die Zeile ist klein. Man liest sie meist erst, wenn das Foto den Blick geholt hat.</li>
+<li>✓ Die große Überschrift, weil sie groß ist und weit oben steht. – Größe und Platz lenken den Blick.</li>
+</ul>
+</li>
+<li>Lösung: Die große Überschrift, weil sie groß ist und weit oben steht.</li>
+<li>Erklärung: Die Seite entscheidet mit, was du zuerst siehst.</li>
+<li>Link: <a href="../?via=tutor#erster-blick">../?via=tutor#erster-blick</a></li>
 </ul>
 <h3>Aufgabe zeilen</h3>
 <ul>

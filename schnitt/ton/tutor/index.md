@@ -43,9 +43,21 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ton im Bild und aus dem Off, Musik und Stille, mit einem Storyboard.
 
+Bilder und ihre Folge stehen. Jetzt fehlt, was man hört. Du kennst das vom Hörspiel: Geräusche, Musik und Stille
+erzählen mit. Stell dir einen Gang durch den dunklen Flur vor, einmal mit fröhlicher Musik, einmal nur mit
+Schritten. Wer den Ton wählt, entscheidet, wie du dich beim Zuschauen fühlst.
+
+### Hören ohne zu sehen
+
+- Aufgabe `hoeren-ohne-sehen` (unten)
+
 ### Woher kommt der Ton?
 
-Im Drehbuch eurer Medienwoche steht nicht nur, was man sieht, sondern auch, was man hört.
+Das Ohr ergänzt, was das Auge nicht sieht. Ein Film kann also auch von Dingen erzählen, die gar nicht im Bild
+sind. Darum unterscheidet man zuerst, ob du die Quelle eines Tons sehen kannst oder nicht. Das steht auch im
+Drehbuch: Neben jedem Bild notiert man, was man hört.
+
+**Merke: Frag bei jedem Ton, ob du seine Quelle im Bild siehst, und was er dich erwarten lässt.**
 
 - **Ton im Bild**: Die Quelle des Tons ist zu sehen, zum Beispiel ein klingelndes Handy auf dem Tisch.
 
@@ -55,11 +67,13 @@ Im Drehbuch eurer Medienwoche steht nicht nur, was man sieht, sondern auch, was 
 
 ### Stille
 
+Auch wenn nichts zu hören ist, erzählt der Ton. Entscheidend ist, was vorher war.
+
 - Aufgabe `stille-wirkung` (unten)
 
 ### Dasselbe Bild, andere Musik
 
-Eine Figur geht allein über den leeren Hof. Einmal hörst du leise, langsame Musik, einmal fröhliche, schnelle.
+Eine Figur geht allein über den leeren Hof. Stell dir dasselbe Bild mit verschiedener Musik vor.
 
 - Aufgabe `zweimal-musik` (unten)
 
@@ -70,6 +84,18 @@ Eine Figur geht allein über den leeren Hof. Einmal hörst du leise, langsame Mu
 Bild: Storyboard mit vier Feldern: 1 Halbtotale, eine Figur vor einer Tür. 2 Groß, ein erschrockenes Gesicht. 3 Detail, ein Briefumschlag. 4 Totale, die kleine Figur vor einem Haus. Bildunterschrift: Vier Einstellungen eines kurzen Films.
 
 - Aufgabe `eigenes-storyboard` (unten)
+
+### Aufgabe hoeren-ohne-sehen
+
+- Aufgabe: Im Bild ist nur eine geschlossene Tür. Du hörst Schritte, die näher kommen. Was weißt du jetzt, obwohl niemand zu sehen ist?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Jemand kommt, denn der Ton erzählt, was das Bild nicht zeigt. – Die Schritte werden lauter. Daraus schließt du: Jemand nähert sich.
+  - ✗ Die Tür ist verschlossen, weil man sie die ganze Zeit sieht. – Ob sie verschlossen ist, erfährst du weder durch das Bild noch durch die Schritte.
+  - ✗ Nichts, denn ohne ein Bild der Person weiß man nichts über sie. – Du weißt sehr wohl etwas: Jemand nähert sich. Das sagt dir das Ohr.
+- Lösung: Jemand kommt, denn der Ton erzählt, was das Bild nicht zeigt.
+- Erklärung: Der Ton kann erzählen, was außerhalb des Bildes geschieht.
+- Link: [../?via=tutor#hoeren-ohne-sehen](../?via=tutor#hoeren-ohne-sehen)
 
 ### Aufgabe tonquelle
 
@@ -136,10 +162,7 @@ Bild: Storyboard mit vier Feldern: 1 Halbtotale, eine Figur vor einer Tür. 2 Gr
   - Nr. 54: Siehst du die Tonquelle im Bild, oder kommt der Ton von außerhalb (Off)? Ton im Bild · Ton aus dem Off - Ben schaut erschrocken zur Tür. Dahinter poltert es. - Ein Lied läuft. Dann schwenkt die Kamera zu Ben, der es auf der Gitarre spielt. - Tim dreht am Küchenradio, ein Lied setzt ein. - Lea beißt krachend in einen Apfel. - Ben sitzt stumm am Fenster. Man hört Bens Stimme: „Hätte ich bloß nichts gesagt.“ → Lösung: - Ben schaut erschrocken zur Tür. Dahinter poltert es. → Ton aus dem Off - Ein Lied läuft. Dann schwenkt die Kamera zu Ben, der es auf der Gitarre spielt. → Ton im Bild / Ton aus dem Off - Tim dreht am Küchenradio, ein Lied setzt ein. → Ton im Bild - Lea beißt krachend in einen Apfel. → Ton im Bild - Ben sitzt stumm am Fenster. Man hört Bens Stimme: „Hätte ich bloß nichts gesagt.“ → Ton aus dem Off
   - Nr. 55: Siehst du die Tonquelle im Bild, oder kommt der Ton von außerhalb (Off)? Ton im Bild · Ton aus dem Off - Tim dreht am Küchenradio, ein Lied setzt ein. - Tim schaut erschrocken zur Tür. Dahinter poltert es. - Lea sitzt stumm am Fenster. Man hört Leas Stimme: „Hätte ich bloß nichts gesagt.“ - Die Kamera zeigt die Schulglocke, sie schrillt. - Aylin beißt krachend in einen Apfel. → Lösung: - Tim dreht am Küchenradio, ein Lied setzt ein. → Ton im Bild - Tim schaut erschrocken zur Tür. Dahinter poltert es. → Ton aus dem Off - Lea sitzt stumm am Fenster. Man hört Leas Stimme: „Hätte ich bloß nichts gesagt.“ → Ton aus dem Off - Die Kamera zeigt die Schulglocke, sie schrillt. → Ton im Bild - Aylin beißt krachend in einen Apfel. → Ton im Bild
   - Nr. 56: Siehst du die Tonquelle im Bild, oder kommt der Ton von außerhalb (Off)? Ton im Bild · Ton aus dem Off - Die Kamera zeigt die Schulglocke, sie schrillt. - Ein Lied läuft. Dann schwenkt die Kamera zu Tim, der es auf der Gitarre spielt. - Aylin dreht am Küchenradio, ein Lied setzt ein. - Lea sitzt stumm am Fenster. Man hört Leas Stimme: „Hätte ich bloß nichts gesagt.“ - Lea beißt krachend in einen Apfel. → Lösung: - Die Kamera zeigt die Schulglocke, sie schrillt. → Ton im Bild - Ein Lied läuft. Dann schwenkt die Kamera zu Tim, der es auf der Gitarre spielt. → Ton im Bild / Ton aus dem Off - Aylin dreht am Küchenradio, ein Lied setzt ein. → Ton im Bild - Lea sitzt stumm am Fenster. Man hört Leas Stimme: „Hätte ich bloß nichts gesagt.“ → Ton aus dem Off - Lea beißt krachend in einen Apfel. → Ton im Bild
-  - Nr. 57: Siehst du die Tonquelle im Bild, oder kommt der Ton von außerhalb (Off)? Ton im Bild · Ton aus dem Off - Aylin sitzt stumm am Fenster. Man hört Aylins Stimme: „Hätte ich bloß nichts gesagt.“ - Tim schaut erschrocken zur Tür. Dahinter poltert es. - Ein Lied läuft. Dann schwenkt die Kamera zu Tim, der es auf der Gitarre spielt. - Ben beißt krachend in einen Apfel. - Unter Bildern vom Schulfest erklärt eine Sprecherin, was passiert. → Lösung: - Aylin sitzt stumm am Fenster. Man hört Aylins Stimme: „Hätte ich bloß nichts gesagt.“ → Ton aus dem Off - Tim schaut erschrocken zur Tür. Dahinter poltert es. → Ton aus dem Off - Ein Lied läuft. Dann schwenkt die Kamera zu Tim, der es auf der Gitarre spielt. → Ton im Bild / Ton aus dem Off - Ben beißt krachend in einen Apfel. → Ton im Bild - Unter Bildern vom Schulfest erklärt eine Sprecherin, was passiert. → Ton aus dem Off
-  - Nr. 58: Siehst du die Tonquelle im Bild, oder kommt der Ton von außerhalb (Off)? Ton im Bild · Ton aus dem Off - Aylin sitzt stumm am Fenster. Man hört Aylins Stimme: „Hätte ich bloß nichts gesagt.“ - Die Kamera zeigt die Schulglocke, sie schrillt. - Lea beißt krachend in einen Apfel. - Lea schaut erschrocken zur Tür. Dahinter poltert es. - Tim dreht am Küchenradio, ein Lied setzt ein. → Lösung: - Aylin sitzt stumm am Fenster. Man hört Aylins Stimme: „Hätte ich bloß nichts gesagt.“ → Ton aus dem Off - Die Kamera zeigt die Schulglocke, sie schrillt. → Ton im Bild - Lea beißt krachend in einen Apfel. → Ton im Bild - Lea schaut erschrocken zur Tür. Dahinter poltert es. → Ton aus dem Off - Tim dreht am Küchenradio, ein Lied setzt ein. → Ton im Bild
-  - Nr. 59: Siehst du die Tonquelle im Bild, oder kommt der Ton von außerhalb (Off)? Ton im Bild · Ton aus dem Off - Aylin dreht am Küchenradio, ein Lied setzt ein. - Tim schaut erschrocken zur Tür. Dahinter poltert es. - Aylin sitzt stumm am Fenster. Man hört Aylins Stimme: „Hätte ich bloß nichts gesagt.“ - Ein Lied läuft. Dann schwenkt die Kamera zu Ben, der es auf der Gitarre spielt. - Lea beißt krachend in einen Apfel. → Lösung: - Aylin dreht am Küchenradio, ein Lied setzt ein. → Ton im Bild - Tim schaut erschrocken zur Tür. Dahinter poltert es. → Ton aus dem Off - Aylin sitzt stumm am Fenster. Man hört Aylins Stimme: „Hätte ich bloß nichts gesagt.“ → Ton aus dem Off - Ein Lied läuft. Dann schwenkt die Kamera zu Ben, der es auf der Gitarre spielt. → Ton im Bild / Ton aus dem Off - Lea beißt krachend in einen Apfel. → Ton im Bild
-- Hier stehen die Nummern 1 bis 59 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe stille-wirkung
 
@@ -167,12 +190,13 @@ Bild: Storyboard mit vier Feldern: 1 Halbtotale, eine Figur vor einer Tür. 2 Gr
 
 ### Aufgabe eigenes-storyboard
 
-- Aufgabe: Plane ein Storyboard mit vier Feldern zu: „Jemand kommt zu spät zum Auftritt.“ Zeichne oder beschreibe jedes Feld, nenne die Einstellungsgröße, sag, was man hört (im Bild oder aus dem Off), und wie die Felder verbunden sind (Schnitt oder Überblendung).
+- Aufgabe: Die Kamerafrau Ida braucht von dir ein Storyboard mit vier Feldern zu dieser Szene (ausgedacht): „Sami wartet hinter der Bühne. Sein Handy brummt: ‚Du bist gleich dran!‘ Er läuft los. Als er auf die Bühne tritt, wird es ganz still.“ Beschreibe jedes Feld: Einstellungsgröße, was man sieht, was man hört (im Bild oder aus dem Off) und wie die Felder verbunden sind. Sag Ida am Ende, warum die Stille wichtig ist.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jedes Feld hat eine Einstellungsgröße. Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
-  - P2 (Inhalt) Zu jedem Feld steht ein Ton mit „im Bild“ oder „aus dem Off“. Quelle: [/schnitt/ton/#quellen](../../../schnitt/ton/#quellen)
-  - P3 (Inhalt) Ich habe mindestens eine Verbindung begründet. Quelle: [/schnitt/schnitt-und-montage/#einstieg](../../../schnitt/schnitt-und-montage/#einstieg)
-- Musterantwort: 1. Totale, Straße, Schritte (im Bild). Schnitt. 2. Halbnah, sie rennt, Musik aus dem Off. Überblendung. 3. Detail, die Uhr: Ticken (im Bild). Schnitt. 4. Groß, erleichtertes Gesicht, Applaus aus dem Off.
+  - P1 (Inhalt) Das Brummen oder die Nachricht ist mit dem Handy verbunden: Ich sage, ob man das Handy sieht (im Bild) oder nur hört (Off). Quelle: [/schnitt/ton/#quellen](../../../schnitt/ton/#quellen)
+  - P2 (Inhalt) Sami und das Handy sind in einer nahen Einstellung zu erkennen (Nah oder Detail), damit man die Nachricht bemerkt. Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
+  - P3 (Inhalt) Beim Auftritt wird der Ton plötzlich still, und ich sage, was das bewirken kann, etwa Spannung oder Aufregung. Quelle: [/schnitt/ton/#stille](../../../schnitt/ton/#stille)
+  - P4 (Inhalt) Jeder Wechsel zwischen den Feldern heißt Schnitt oder Überblendung, und mindestens einen begründe ich mit dem, was er erzählt. Quelle: [/schnitt/schnitt-und-montage/#regel](../../../schnitt/schnitt-und-montage/#regel)
+- Musterantwort: „1. Halbnah: Sami steht im Halbdunkel. Ton: Stimmen von der Bühne aus dem Off. Schnitt. 2. Detail: das brummende Handy, ‚Du bist gleich dran!‘ (Ton im Bild). Schnitt, weil er sofort reagiert. 3. Halbtotale: Sami läuft, Ton: Schritte im Bild, Musik aus dem Off. Schnitt, weil er ohne Pause auf der Bühne ankommt. 4. Nah: Sami im Licht. Es ist plötzlich still. Die Stille lässt die Zuschauer mit ihm warten: Was passiert jetzt?“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigenes-storyboard](../?via=tutor#eigenes-storyboard)

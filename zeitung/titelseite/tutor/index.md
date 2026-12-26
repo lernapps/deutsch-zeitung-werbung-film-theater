@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=zeilen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=erster-blick`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/zeitung/titelseite/?via=tutor#zeilen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/zeitung/titelseite/?via=tutor#erster-blick`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -43,53 +43,70 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Teile einer Titelseite benennen und den Aufmacher wählen.
 
-### Der erste Blick
+Du weißt jetzt, was Nachricht, Kommentar und Reportage tun. Aber wer eine Zeitung aufschlägt oder eine Startseite
+öffnet, liest nicht alles. Oft reicht ein kurzer Blick, und man glaubt zu wissen, was heute wichtig ist. Wer die
+Seite gestaltet hat, hat also mitentschieden, was du dir merkst.
 
-Der Pausenfunk braucht eine Titelseite. Sie entscheidet, was die Leser zuerst sehen.
+### Drei Sekunden für eine Seite
 
-Aus Kapitel 1 weißt du: Eine Nachricht informiert, ein Kommentar wertet, eine Reportage lässt miterleben. Eine Zeitung mischt alle drei, und die Redaktion entscheidet, was wo steht.
+Schau drei Sekunden auf die Titelseite der erfundenen Schülerzeitung, dann beantworte die Frage darunter.
 
-Bild: Titelseite der erfundenen Schülerzeitung Pausenfunk mit großer Überschrift, Foto, Texten und einem Kasten. Bildunterschrift: So könnte die Titelseite aussehen. Wie heißen ihre Teile?
+Bild: Titelseite der erfundenen Schülerzeitung Pausenfunk mit großer Überschrift, Foto, Texten und einem Kasten. Bildunterschrift: So könnte die Titelseite aussehen.
 
-### Aufmacher und Vorspann
+- Aufgabe `erster-blick` (unten)
 
-- **Dachzeile**: Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht.
+### Warum du genau dort hinschaust
 
-- **Schlagzeile**: Die große Überschrift, die den Blick anzieht.
-
-- **Vorspann**: Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen.
-
-- **Bildunterschrift**: Der Satz unter einem Foto, der sagt, was darauf zu sehen ist.
-
-- Aufgabe `zeilen` (unten)
+Groß, fett und weit oben: Das sieht man zuerst, und deshalb setzt die Redaktion dorthin, was sie für am
+wichtigsten hält. Ganz oben steht der Name der Zeitung. Darunter bekommt ein Text den größten Platz, und zu
+seiner großen Überschrift gehören oft kleinere Zeilen darüber und darunter.
 
 - **Zeitungskopf**: Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe.
 
+- **Aufmacher**: Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile.
+
+- **Schlagzeile**: Die große Überschrift, die den Blick anzieht. Sie ist nur die Überschrift, der Aufmacher ist der ganze Text.
+
+- **Dachzeile**: Eine kleinere Zeile über der Schlagzeile. Sie sagt, worum es geht.
+
 - **Unterzeile**: Eine kleinere Zeile unter der Schlagzeile. Sie ergänzt eine Einzelheit.
 
-- **Haupttext**: Der lange Text nach dem Vorspann.
+- Aufgabe `zeilen` (unten)
+
+Die Überschriften sagen wenig. Wer mehr wissen will, liest weiter, und wer nur kurz schaut, soll trotzdem das Wichtigste mitnehmen. Dafür gibt es noch mehr Bausteine.
+
+- **Vorspann**: Wenige Sätze unter der Überschrift, die das Wichtigste vorwegnehmen. Danach folgt der lange Haupttext.
+
+- **Bildunterschrift**: Der Satz unter einem Foto, der sagt, was darauf zu sehen ist.
 
 - **Anreißer**: Ein kurzer Hinweis auf der Titelseite auf einen Text weiter hinten.
 
 - Aufgabe `teile` (unten)
 
-- **Meldung**: Eine kurze Nachricht über ein Ereignis.
-
-- **Aufmacher**: Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile.
-
 - Aufgabe `reihenfolge` (unten)
 
-Die Redaktion fragt beim Aufmacher: Wen betrifft es? Ist es neu? Wie viele sind davon betroffen?
+### Welche Meldung nach oben?
+
+Den größten Platz bekommt nur eine Meldung. Die Redaktion fragt dafür: Ist sie neu? Wen betrifft sie, und wie
+viele? Müssen die Leser etwas tun? Was klein und unten steht, wirkt weniger wichtig, auch wenn es wahr ist.
 
 - Aufgabe `aufmacher` (unten)
 
-### Die Aufmachung entscheidet
-
-**Beispiel: Vorsicht, typischer Fehler**
-
-Der **Aufmacher** ist der ganze wichtigste Text. Die **Schlagzeile** ist nur seine große Überschrift.
-
 - Aufgabe `zwei-seiten` (unten)
+
+**Merke: Die Größe und der Platz sagen dir, was die Redaktion wichtig findet, nicht, was wichtig ist.**
+
+### Aufgabe erster-blick
+
+- Aufgabe: Was siehst du auf dieser Seite wahrscheinlich zuerst, und warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Den kleinen Kasten unten rechts, weil er einen Rahmen hat. – Der Rahmen fällt auf, aber der Kasten ist klein und steht weit unten.
+  - ✗ Die Zeile unter dem Foto, weil man Bildern zuerst vertraut. – Die Zeile ist klein. Man liest sie meist erst, wenn das Foto den Blick geholt hat.
+  - ✓ Die große Überschrift, weil sie groß ist und weit oben steht. – Größe und Platz lenken den Blick.
+- Lösung: Die große Überschrift, weil sie groß ist und weit oben steht.
+- Erklärung: Die Seite entscheidet mit, was du zuerst siehst.
+- Link: [../?via=tutor#erster-blick](../?via=tutor#erster-blick)
 
 ### Aufgabe zeilen
 

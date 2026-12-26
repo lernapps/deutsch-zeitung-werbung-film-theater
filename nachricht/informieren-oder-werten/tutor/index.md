@@ -43,47 +43,46 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Sätze auf den Regler schieben und die Signale finden, die eine Meinung zeigen.
 
-### Drei Sätze für den Pausenfunk
+Du weißt, dass Texte informieren oder überzeugen können. In der Medienwoche schreibt eure Klasse die Schülerzeitung „Pausenfunk“. Wer liest, will wissen: Ist das
+so passiert, oder findet das nur jemand? Wenn du beides in deinen Texten vermischst, halten Leute deine Meinung
+für eine Tatsache. Und wenn du es in fremden Texten nicht erkennst, übernimmst du eine Meinung, ohne es zu merken.
 
-Eine Nachricht ist ein Zeitungstext, der berichtet, was geschehen ist. Die Redaktion schreibt eine Nachricht über den neuen Radweg. Drei Entwürfe liegen auf dem Tisch, sie unterscheiden sich nur in einzelnen Wörtern.
+### Zwei Nachrichten im Klassenchat
+
+**Beispiel: Am selben Nachmittag geschrieben (ausgedacht)**
+
+**Ida:** „Der Stadtrat hat heute den Radweg an der Schule beschlossen.“
+
+**Tom:** „Endlich hat der Stadtrat den tollen Radweg beschlossen!“
 
 - Aufgabe `nachrichtensatz` (unten)
 
 ### Informieren und werten
 
-Ein Satz **informiert**, wenn er sagt, was ist oder was geschehen ist: wer, was, wann, wo und wie viel. Er **wertet**, wenn er zeigt, wie jemand das findet,
-oder dich dazu drängt, es auch so zu sehen.
-
-So prüfst du es, mit der **Zeugenprobe**: Stell dir viele Zeugen vor, die alles gesehen haben. Würde jeder den
-Satz genauso sagen, oder könnte man ihn nachprüfen? Dann informiert er. Sagt ihn nur, wer es so sieht, dann wertet er.
-
 - **informieren**: Sagen, was ist oder was geschehen ist, so dass man es nachprüfen kann.
 
 - **werten**: Zeigen, wie jemand etwas findet, zum Beispiel gut, schlecht oder zu spät, oder dazu drängen, es auch so zu sehen.
 
-Welche Signale zeigen, dass ein Satz wertet?:
-- Signal | Beispiel
-- wertendes Adjektiv | ein **kluger** Plan
-- Wörter wie endlich, leider, zum Glück | **Leider** fällt das Fest aus.
-- Superlativ (höchste Steigerung) oder Übertreibung | die **beste** Idee des Jahres
-- Aufforderung oder Forderung | **Kommt alle!**
-- Ein Satz, der sagt, was sein **sollte** | Daran **muss** sich etwas ändern.
+Toms Wörter „endlich“ und „toll“ sagen nichts über den Radweg, was man nachsehen könnte. Sie sagen etwas über
+Tom. Ob ein Satz so etwas tut, prüfst du mit der **Zeugenprobe**: Stell dir viele Zeugen vor, die alles gesehen
+haben. Würde jeder den Satz genauso sagen? Dann informiert er. Sagt ihn nur, wer es so sieht, dann wertet er.
 
-**Beispiel: Vorsicht, typischer Fehler**
+Verraten wird eine Wertung oft durch ein wertendes Adjektiv (ein **kluger** Plan), durch Wörter wie
+**endlich**, **leider** oder **zum Glück**, durch eine Übertreibung (die **beste** Idee des Jahres; so eine höchste Steigerung heißt Superlativ), durch eine
+Aufforderung (**Kommt alle!**) oder durch einen Satz, der sagt, was sein **sollte**. Diese Wörter sind aber nur
+Hinweise. Nicht jedes Adjektiv wertet: Dass ein Radweg **neu** und **800 Meter lang** ist, kann jeder
+nachprüfen. Auch ein Superlativ kann informieren, etwa „der **längste** Fluss“, denn man kann messen. Und wer
+eine fremde Meinung berichtet („Die Bürgermeisterin nannte den Radweg überfällig.“), informiert: Dass sie das
+gesagt hat, lässt sich prüfen.
 
-„Der **neue** Radweg ist **800 Meter lang**.“ Hier stehen Adjektive, und trotzdem informiert der Satz: „Neu“
-und „800 Meter lang“ kann man nachprüfen. Nicht jedes Adjektiv wertet. Frag immer mit der Zeugenprobe.
+Informieren heißt übrigens nicht, dass etwas wahr ist, und werten heißt nicht, dass es falsch ist. Hier fragst
+du nur, was der Satz tut.
 
-Auch nicht jeder Superlativ wertet: „der **längste** Fluss“ kann man messen. Und wer eine fremde Meinung
-berichtet („Die Bürgermeisterin nannte den Radweg überfällig.“), informiert: Dass sie das gesagt hat, kann
-man nachprüfen.
-
-Und noch etwas: Ein informierender Satz kann falsch sein, und eine Meinung kann gut begründet sein. Hier
-fragen wir nur, was der Satz tut.
+**Merke: Die Zeugenprobe entscheidet, nicht das einzelne Wort.**
 
 ### Signale finden
 
-Lena aus der Redaktion hat für den Pausenfunk einen Entwurf geschrieben. Die Redaktion will wissen, wo ihre Meinung steht.
+Die Probe hilft erst, wenn du sie auf ganze Texte anwendest. Lena aus der Redaktion hat einen Entwurf über den neuen Trinkbrunnen geschrieben, und die Redaktion will wissen, wo ihre Meinung steht.
 
 - Aufgabe `meinung-markieren` (unten)
 
@@ -103,20 +102,20 @@ Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu we
 
 - Aufgabe `zahl-oder-meinung` (unten)
 
-### Dein Satz für den Pausenfunk
+### Milans Bericht
 
 - Aufgabe `sachlich-umschreiben` (unten)
 
 ### Aufgabe nachrichtensatz
 
-- Aufgabe: Die Redaktion braucht einen Satz für eine Nachricht. Welcher passt?
+- Aufgabe: Beide melden denselben Beschluss. Die Redaktion braucht einen Satz für eine Nachricht. Warum eignet sich Idas Satz besser?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Stadtrat hat am Dienstag den Radweg beschlossen. – Jeder, der bei der Sitzung war, würde diesen Satz genauso sagen.
-  - ✗ Der Stadtrat hat endlich den Radweg beschlossen. – „Endlich“ sagt, dass jemand schon lange darauf gewartet hat. Das ist eine Meinung.
-  - ✗ Der Stadtrat hat den tollen Radweg beschlossen. – „Tollen“ sagt, wie jemand den Radweg findet.
-- Lösung: Der Stadtrat hat am Dienstag den Radweg beschlossen.
-- Erklärung: Eine Nachricht informiert. Sie sagt, was geschehen ist, und überlässt das Urteil den Lesenden.
+  - ✓ Toms Satz sagt zusätzlich, wie er den Beschluss findet. – „Endlich“ und „toll“ zeigen: Tom hat gewartet und freut sich. Ob das alle so sehen, ist offen.
+  - ✗ Toms Satz ist zu lang, und eine Nachricht braucht kurze Sätze. – Die Sätze sind fast gleich lang. Vergleiche, welche Wörter nur bei Tom stehen.
+  - ✗ Toms Satz enthält eine Angabe, die noch niemand geprüft hat. – Dass beschlossen wurde, melden beide. Der Unterschied liegt in Toms zusätzlichen Wörtern.
+- Lösung: Toms Satz sagt zusätzlich, wie er den Beschluss findet.
+- Erklärung: Zwei Wörter machen aus der Meldung eine Meldung mit Meinung.
 - Link: [../?via=tutor#nachrichtensatz](../?via=tutor#nachrichtensatz)
 
 ### Aufgabe meinung-markieren
@@ -183,8 +182,7 @@ Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu we
   - Nr. 12: Ordne von „informieren“ (oben) nach „werten“ (unten). 1. „Die Verkehrsbetriebe streichen ab März eine Buslinie zum Waldbad, weil pro Fahrt im Schnitt vier Menschen mitfahren. Ein Anwohner sagte, das sei „ein Jammer“. Schlimmer könnte es kaum kommen.“ 2. „Die Verkehrsbetriebe streichen ab März leider eine Buslinie zum Waldbad, weil pro Fahrt im Schnitt vier Menschen mitfahren. Schlimmer könnte es kaum kommen.“ 3. „Die Verkehrsbetriebe streichen ab März leider eine dringend nötige Buslinie zum Waldbad. Ein Anwohner sagte, das sei „ein Jammer“. Schlimmer könnte es kaum kommen.“ 4. „Die Verkehrsbetriebe streichen ab März eine dringend nötige Buslinie zum Waldbad.“ → Lösung: 1. „Die Verkehrsbetriebe streichen ab März eine dringend nötige Buslinie zum Waldbad.“: Stufe 2 von 5, näher an „informieren“ 2. „Die Verkehrsbetriebe streichen ab März eine Buslinie zum Waldbad, weil pro Fahrt im Schnitt vier Menschen mitfahren. Ein Anwohner sagte, das sei „ein Jammer“. Schlimmer könnte es kaum kommen.“: Stufe 3 von 5, in der Mitte 3. „Die Verkehrsbetriebe streichen ab März leider eine Buslinie zum Waldbad, weil pro Fahrt im Schnitt vier Menschen mitfahren. Schlimmer könnte es kaum kommen.“: Stufe 4 von 5, näher an „werten“ 4. „Die Verkehrsbetriebe streichen ab März leider eine dringend nötige Buslinie zum Waldbad. Ein Anwohner sagte, das sei „ein Jammer“. Schlimmer könnte es kaum kommen.“: Stufe 5 von 5, ganz bei „werten“
   - Nr. 13: Ordne von „informieren“ (oben) nach „werten“ (unten). 1. „Die Bücherei am Markt bekommt ab April endlich einen Leseraum mit zwölf Plätzen, zwei Sofas und einem Tisch. Er wird der größte Raum im Haus. Geht alle hin!“ 2. „Die Bücherei am Markt bekommt ab April einen Leseraum.“ 3. „Die Bücherei am Markt bekommt ab April einen traumhaften Leseraum.“ 4. „Die Bücherei am Markt bekommt ab April endlich einen traumhaften Leseraum mit zwölf Plätzen, zwei Sofas und einem Tisch. Geht alle hin!“ → Lösung: 1. „Die Bücherei am Markt bekommt ab April einen Leseraum.“: Stufe 1 von 5, ganz bei „informieren“ 2. „Die Bücherei am Markt bekommt ab April einen traumhaften Leseraum.“: Stufe 2 von 5, näher an „informieren“ 3. „Die Bücherei am Markt bekommt ab April endlich einen Leseraum mit zwölf Plätzen, zwei Sofas und einem Tisch. Er wird der größte Raum im Haus. Geht alle hin!“: Stufe 4 von 5, näher an „werten“ 4. „Die Bücherei am Markt bekommt ab April endlich einen traumhaften Leseraum mit zwölf Plätzen, zwei Sofas und einem Tisch. Geht alle hin!“: Stufe 5 von 5, ganz bei „werten“
   - Nr. 14: Ordne von „informieren“ (oben) nach „werten“ (unten). 1. „Die Bücherei am Markt bekommt ab April endlich einen traumhaften Leseraum. Er wird der größte Raum im Haus.“ 2. „Die Bücherei am Markt bekommt ab April einen traumhaften Leseraum mit zwölf Plätzen, zwei Sofas und einem Tisch.“ 3. „Die Bücherei am Markt bekommt ab April endlich einen traumhaften Leseraum mit zwölf Plätzen, zwei Sofas und einem Tisch. Er wird der größte Raum im Haus. Geht alle hin!“ 4. „Die Bücherei am Markt bekommt ab April einen Leseraum mit zwölf Plätzen, zwei Sofas und einem Tisch. Er wird der größte Raum im Haus.“ → Lösung: 1. „Die Bücherei am Markt bekommt ab April einen Leseraum mit zwölf Plätzen, zwei Sofas und einem Tisch. Er wird der größte Raum im Haus.“: Stufe 1 von 5, ganz bei „informieren“ 2. „Die Bücherei am Markt bekommt ab April einen traumhaften Leseraum mit zwölf Plätzen, zwei Sofas und einem Tisch.“: Stufe 2 von 5, näher an „informieren“ 3. „Die Bücherei am Markt bekommt ab April endlich einen traumhaften Leseraum. Er wird der größte Raum im Haus.“: Stufe 3 von 5, in der Mitte 4. „Die Bücherei am Markt bekommt ab April endlich einen traumhaften Leseraum mit zwölf Plätzen, zwei Sofas und einem Tisch. Er wird der größte Raum im Haus. Geht alle hin!“: Stufe 5 von 5, ganz bei „werten“
-  - Nr. 15: Ordne von „informieren“ (oben) nach „werten“ (unten). 1. „Die Schule hat im Mai zum Glück einen großartigen Trinkbrunnen auf dem Hof aufgestellt. Er ist der erste Brunnen auf dem Schulhof. Probiert ihn unbedingt selbst aus!“ 2. „Die Schule hat im Mai zum Glück einen großartigen Trinkbrunnen auf dem Hof aufgestellt.“ 3. „Die Schule hat im Mai zum Glück einen Trinkbrunnen auf dem Hof aufgestellt. Er ist der erste Brunnen auf dem Schulhof.“ 4. „Die Schule hat im Mai einen Trinkbrunnen auf dem Hof aufgestellt.“ → Lösung: 1. „Die Schule hat im Mai einen Trinkbrunnen auf dem Hof aufgestellt.“: Stufe 1 von 5, ganz bei „informieren“ 2. „Die Schule hat im Mai zum Glück einen Trinkbrunnen auf dem Hof aufgestellt. Er ist der erste Brunnen auf dem Schulhof.“: Stufe 2 von 5, näher an „informieren“ 3. „Die Schule hat im Mai zum Glück einen großartigen Trinkbrunnen auf dem Hof aufgestellt.“: Stufe 3 von 5, in der Mitte 4. „Die Schule hat im Mai zum Glück einen großartigen Trinkbrunnen auf dem Hof aufgestellt. Er ist der erste Brunnen auf dem Schulhof. Probiert ihn unbedingt selbst aus!“: Stufe 5 von 5, ganz bei „werten“
-- Hier stehen die Nummern 1 bis 15 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 14 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe sollte
 
@@ -212,12 +210,12 @@ Schwerer: Vier Fassungen **derselben** Meldung. Ordne sie von informierend zu we
 
 ### Aufgabe sachlich-umschreiben
 
-- Aufgabe: Milan hat geschrieben: „Unsere tolle Fußballmannschaft hat gegen die Schule aus Grünberg zum Glück mit sagenhaften 3 zu 1 gewonnen, ein Wahnsinnsspiel!“ 1. Schreib daraus einen Satz, der nur informiert. 2. Schreib danach einen eigenen Satz, in dem du deine Meinung dazu zeigst, und unterstreiche oder nenne dein Signal.
+- Aufgabe: Milan schickt der Redaktion diesen Text (ausgedacht). Er soll als Nachricht erscheinen: „Unsere tolle Mannschaft hat am Freitag zum Glück mit 3 zu 1 gegen die Schule aus Grünberg gewonnen. Endlich! Der Grünberger Trainer meinte, sein Team habe unglücklich verloren. Gespielt wurde auf dem Sportplatz am Mühlweg. So ein Wahnsinnsspiel hat es noch nie gegeben.“ Schreib Milan zurück: zuerst die Nachricht, wie sie erscheinen kann, dann in zwei bis drei Sätzen, was du gestrichen oder behalten hast und warum. Denk an den Satz mit dem Trainer.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) In meinem ersten Satz stehen keine wertenden Wörter, auch nicht als Nomen wie „Wahnsinnsspiel“. Quelle: [/nachricht/informieren-oder-werten/#regel](../../../nachricht/informieren-oder-werten/#regel)
-  - P2 (Inhalt) Der erste Satz nennt genau, wer gegen wen gewonnen hat und wie hoch. Quelle: [/nachricht/informieren-oder-werten/#regel](../../../nachricht/informieren-oder-werten/#regel)
-  - P3 (Inhalt) Mein zweiter Satz hat mindestens ein Signal, das ich benennen kann. Quelle: [/nachricht/informieren-oder-werten/#regel](../../../nachricht/informieren-oder-werten/#regel)
-- Musterantwort: Informierend: „Die Fußballmannschaft unserer Schule hat gegen die Schule aus Grünberg mit 3 zu 1 gewonnen.“ Mit Meinung zum Beispiel: „Zum Glück hat unsere Fußballmannschaft mit 3 zu 1 gewonnen.“ Das Signal ist „zum Glück“.
+  - P1 (Inhalt) Meine Nachricht nennt, wer wann wo gegen wen wie hoch gewonnen hat: Schulmannschaft, Freitag, Sportplatz am Mühlweg, Grünberg, 3 zu 1. Quelle: [/nachricht/informieren-oder-werten/#regel](../../../nachricht/informieren-oder-werten/#regel)
+  - P2 (Inhalt) Gestrichen sind „tolle“, „zum Glück“, „Endlich“ und der Satz vom Wahnsinnsspiel, denn das zeigt nur, wie Milan das Spiel findet. Quelle: [/nachricht/informieren-oder-werten/#regel](../../../nachricht/informieren-oder-werten/#regel)
+  - P3 (Inhalt) Den Satz mit dem Trainer habe ich behalten, und man sieht, dass das seine Meinung ist. Dass er es gesagt hat, kann man nachprüfen. Quelle: [/nachricht/informieren-oder-werten/#regel](../../../nachricht/informieren-oder-werten/#regel)
+- Musterantwort: „Die Mannschaft unserer Schule hat am Freitag auf dem Sportplatz am Mühlweg 3 zu 1 gegen die Schule aus Grünberg gewonnen. Der Grünberger Trainer meinte, sein Team habe unglücklich verloren.“ „Ich habe ‚tolle‘, ‚zum Glück‘, ‚Endlich‘ und den letzten Satz gestrichen, weil sie nur sagen, wie du das Spiel findest. Der Satz mit dem Trainer bleibt: Er sagt, was jemand gemeint hat, und nennt, wer.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sachlich-umschreiben](../?via=tutor#sachlich-umschreiben)

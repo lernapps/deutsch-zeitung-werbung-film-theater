@@ -43,23 +43,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus welcher Höhe die Kamera schaut und was das bewirken kann.
 
+Wie nah die Kamera kommt, habt ihr geklärt. Es gibt noch eine zweite Entscheidung: aus welcher Höhe. Denk an ein
+Kind, das ausgeschimpft wird. Ob die Kamera auf es herabschaut oder zu ihm hinauf, ändert, wie du es siehst, auch
+wenn alles andere gleich bleibt.
+
 ### Heb und senk die Kamera
 
-Dieselbe Figur, verschiedene Höhen. Achte darauf, wo der Horizont liegt.
+Dieselbe Figur, verschiedene Höhen. Achte darauf, wo der Horizont liegt und wie groß dir die Figur vorkommt.
 
 Interaktiv: Die Kamera zum Ausprobieren zeigt fünf Perspektiven: Vogelperspektive (senkrecht von oben), Aufsicht (schräg von oben), Normalsicht (Augenhöhe), Untersicht (schräg von unten), Froschperspektive (vom Boden aus).
 
-### Oben, Augenhöhe, unten
+### Die Höhe ändert den Eindruck
+
+Von unten ragt die Figur über den Horizont, von oben liegt viel Boden hinter ihr. Darum kann eine Figur, zu der
+du hinaufschaust, groß und mächtig wirken, und eine, auf die du hinabschaust, klein. Sicher ist das nicht:
+Was die Figur tut und was man hört, wirkt mit. Deshalb sagt man „**kann** wirken“.
+
+**Merke: Die Perspektive legt eine Wirkung nahe, sie legt sie nicht fest.**
 
 - **Kameraperspektive**: Die Höhe, aus der die Kamera auf das Gezeigte blickt.
 
-Fünf Perspektiven:
-- Perspektive | Blick, kann wirken
-- Vogelperspektive | senkrecht oder sehr steil von oben: verloren, klein
-- Aufsicht | schräg von oben: unterlegen
-- Normalsicht | auf Augenhöhe: nüchtern, gleich auf gleich
-- Untersicht | schräg von unten: groß, mächtig
-- Froschperspektive | vom Boden aus: riesig, bedrohlich
+Von oben nach unten heißen die Höhen: Vogelperspektive, Aufsicht, Normalsicht (Augenhöhe), Untersicht und Froschperspektive.
 
 - Aufgabe `kein-gesetz` (unten)
 
@@ -269,12 +273,13 @@ Fünf Perspektiven:
 
 ### Aufgabe absicht
 
-- Aufgabe: Ein Film zeigt, wie ein Kind zum ersten Mal allein vor die Klasse tritt. Wähle Größe und Perspektive für das Kind und für die Klasse und begründe beides.
+- Aufgabe: Mia führt Regie und fragt dich: „Ich brauche für drei Momente die Einstellung. Was schlägst du vor?“ (Szene ausgedacht) 1. Noor steht zum ersten Mal unten am Sprungturm und schaut hinauf. 2. Oben auf dem Brett zögert sie und blickt ins Wasser. 3. Später sitzen Noor und der Trainer nebeneinander am Beckenrand. Schreib Mia zu jedem Moment Größe und Perspektive und warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich nenne für beide Bilder eine Größe und eine Perspektive. Quelle: [/kamera/perspektive/#regel](../../../kamera/perspektive/#regel)
-  - P2 (Inhalt) Ich begründe mit „kann wirken“, nicht als Gesetz. Quelle: [/kamera/perspektive/#regel](../../../kamera/perspektive/#regel)
-  - P3 (Inhalt) Ich habe gesagt, was man in jedem Bild sieht. Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
-- Musterantwort: Das Kind: Nah, Aufsicht. Es kann klein und unsicher wirken. Die Klasse: Totale, Normalsicht vom Pult aus, so sieht man, wie viele ihm zuschauen.
+  - P1 (Inhalt) Moment 1: Ich zeige, wie hoch der Turm für Noor wirkt, zum Beispiel mit Untersicht auf den Turm und einer Totalen oder Halbtotalen. Quelle: [/kamera/perspektive/#regel](../../../kamera/perspektive/#regel)
+  - P2 (Inhalt) Moment 2: Ich wähle eine Perspektive, die ihre Angst zeigen kann, etwa Vogelperspektive oder Aufsicht von oben auf Noor oder das Wasser, und begründe es. Quelle: [/kamera/perspektive/#regel](../../../kamera/perspektive/#regel)
+  - P3 (Inhalt) Moment 3: Ich wähle Normalsicht, weil beide jetzt ruhig auf gleicher Höhe sitzen. Quelle: [/kamera/perspektive/#regel](../../../kamera/perspektive/#regel)
+  - P4 (Inhalt) Zu jedem Moment nenne ich eine Größe, mit der man das Wichtige sieht, etwa Nah oder Groß, wenn man Noors Gesicht lesen soll. Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
+- Musterantwort: „1: Halbtotale, Untersicht am Turm hoch. Er kann riesig wirken. 2: Nah auf Noor, Aufsicht von oben. Sie kann klein und ängstlich wirken. 3: Halbnah, Normalsicht. Die beiden reden gleich auf gleich.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#absicht](../?via=tutor#absicht)

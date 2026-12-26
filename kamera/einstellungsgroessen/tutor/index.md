@@ -43,28 +43,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wie viel die Kamera zeigt: von Weit bis Detail bestimmen und wählen.
 
+Beim Werbespot habt ihr geplant, was man sieht. Jetzt dreht ihr, und die erste Frage am Set lautet: Wie nah muss
+die Kamera ran? Stell dir vor, ein Kind versteckt heimlich einen Zettel. Filmt ihr das ganze Klassenzimmer, sieht
+es niemand. Wer die Entfernung wählt, bestimmt, worauf die Zuschauer achten.
+
 ### Stell die Kamera ein
 
-In der Medienwoche dreht ihr einen kurzen Film. Zuerst entscheidet ihr, wie nah die Kamera kommt. Drück die Knöpfe und sieh, was sich ändert.
+Drück die Knöpfe und sieh, was sich ändert. Achte auf eine Frage: Wann erkennst du, was die Figur macht, und wann erkennst du, wie es ihr geht?
 
 Interaktiv: Die Kamera zum Ausprobieren zeigt acht Einstellungsgrößen: Weit (Landschaft, Mensch winzig), Totale (ganze Figur klein), Halbtotale (Figur von Kopf bis Fuß), Amerikanisch (etwa ab den Oberschenkeln), Halbnah (etwa ab der Hüfte), Nah (Kopf und Brust), Groß (das ganze Gesicht), Detail (die Augen).
 
-### Acht Größen
+### Weit weg oder ganz nah
+
+Du hast beim Ausprobieren vermutlich gemerkt: Ganz weit weg siehst du, **wo** jemand ist, aber kaum, was er
+fühlt. Ganz nah siehst du ein Gesicht oder ein Detail, aber der Ort ist weg. Jede Stufe zeigt also etwas und
+lässt anderes weg. Die Stufen heißen **Einstellungsgrößen**, von ganz weit nach ganz nah.
+
+**Merke: Überleg erst, was die Zuschauer bemerken sollen, und wähl dann die Größe.**
+
+- **Einstellung**: Ein Stück Film, das ohne Unterbrechung aufgenommen und gezeigt wird.
 
 - **Einstellungsgröße**: Wie groß Figur und Umgebung im Bild sind, also wie viel die Kamera zeigt.
 
-Von weit nach nah:
-- Größe | Was du siehst | Kann zeigen
-- Weit | weite Landschaft, Menschen winzig | den Ort, die Figur verloren darin
-- Totale | die ganze Figur klein in der Umgebung | wo die Handlung spielt
-- Halbtotale | die Figur von Kopf bis Fuß | die Körperhaltung
-- Amerikanisch | etwa ab den Oberschenkeln | Haltung und Hände
-- Halbnah | etwa ab der Hüfte | Gesten
-- Nah | Kopf und Brust | Gesten und Miene
-- Groß | das ganze Gesicht | ein Gefühl
-- Detail | ein kleiner Teil, zum Beispiel die Augen | etwas Wichtiges
+Von weit nach nah heißen sie: Weit, Totale, Halbtotale, Amerikanisch, Halbnah, Nah, Groß und Detail.
 
-Amerikanisch und Halbnah liegen dicht beieinander. Wo ein Bild genau dazwischen liegt, zählt in dieser App beides.
+Die Grenzen sind nicht scharf. Amerikanisch und Halbnah liegen dicht beieinander. Wo ein Bild genau dazwischen liegt, zählt in dieser App beides.
 
 - Aufgabe `nah-gross-detail` (unten)
 
@@ -262,12 +265,12 @@ Amerikanisch und Halbnah liegen dicht beieinander. Wo ein Bild genau dazwischen 
 
 ### Aufgabe drei-einstellungen
 
-- Aufgabe: Eine Figur findet im Schulflur einen Brief und erschrickt. Plane drei Einstellungen, nenne ihre Größen und sag zu jeder, was man sieht.
+- Aufgabe: Jonas führt die Kamera. Im Drehbuch eures Kurzfilms steht (ausgedacht): „Ben steht allein am leeren Bahnsteig. Er liest auf seinem Handy: ‚Zug fällt aus.‘ Er schaut auf den Koffer mit dem Geschenk für seine Oma.“ Schreib Jonas eine Notiz mit drei Einstellungen: welche Größe, was man sieht und warum gerade diese Größe.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Meine drei Einstellungen haben verschiedene Größen. Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
-  - P2 (Inhalt) Ich habe zu jeder gesagt, was man sieht. Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
-  - P3 (Inhalt) Ich kann begründen, warum die nahe und die weite Einstellung an ihrer Stelle stehen. Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
-- Musterantwort: 1. Totale: der lange Flur, die Figur klein, sie bückt sich. 2. Halbnah: sie hält den Brief. 3. Groß: ihr Gesicht, die Augen weit auf. So kann man das Erschrecken mitfühlen.
+  - P1 (Inhalt) Eine Einstellung zeigt, dass Ben allein an einem Bahnsteig ist (Weit, Totale oder Halbtotale). Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
+  - P2 (Inhalt) Die Nachricht „Zug fällt aus“ kann man lesen, weil ich Detail (oder sehr nah auf das Handy) wähle. Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
+  - P3 (Inhalt) Bens Gefühl oder der Koffer kommt in einer nahen Einstellung (Nah, Groß oder Detail) vor, und ich sage, was man dort bemerkt. Quelle: [/kamera/einstellungsgroessen/#regel](../../../kamera/einstellungsgroessen/#regel)
+- Musterantwort: „1. Totale: der leere Bahnsteig, Ben klein mit seinem Koffer. So sieht man, wie allein er ist. 2. Detail: das Display mit ‚Zug fällt aus‘, damit jeder die Nachricht lesen kann. 3. Groß: Bens Gesicht, der Mund sinkt. So spürt man, wie enttäuscht er ist.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#drei-einstellungen](../?via=tutor#drei-einstellungen)

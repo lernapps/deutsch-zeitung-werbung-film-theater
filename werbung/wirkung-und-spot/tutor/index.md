@@ -43,23 +43,43 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Werbung auf den Regler legen, die Zielgruppe bestimmen und ein Drehbuch planen.
 
-### Vom Hinschauen zum Kaufen
+Du kannst jetzt an einer Anzeige sehen, was wirken soll. Ein Werbespot hat dafür mehr Mittel: Bilder, Töne und eine
+Reihenfolge. Die Klasse will beim Werbetag einen Spot drehen. Dafür müsst ihr wissen, für wen er gemacht ist, und
+was die Zuschauer nacheinander erleben sollen.
 
-Werbende wollen Schritt für Schritt etwas bewirken. Ein bekanntes, altes Modell dafür ist **AIDA**: Aufmerksamkeit, Interesse, Wunsch (englisch *desire*), Handlung (englisch *action*). Nicht jede Werbung und nicht jeder Mensch folgt diesen Schritten.
+### Zweimal dieselbe Klingel
 
-- **AIDA**: Ein altes Werbemodell: Aufmerksamkeit, Interesse, Wunsch (desire), Handlung (action).
+**Beispiel: Zwei Werbetexte für dieselbe Ware (ausgedacht)**
+
+**A:** „Fahrradklingel Bimmel. Laut, aus Metall, 6 Euro.“
+
+**B:** „Damit dich alle hören! Bimmel, die Klingel für deinen sicheren Schulweg.“
+
+- Aufgabe `klingel-zwei` (unten)
+
+### Für wen ist das gemacht?
 
 - **Zielgruppe**: Die Menschen, die eine Werbung besonders ansprechen soll.
 
-- Aufgabe `aida-schritte` (unten)
+Bei der Klingel haben dir Wörter wie „du“ und „Schulweg“ gezeigt, an wen Anzeige B denkt. So findest du das auch bei anderer Werbung.
 
-So findest du die Zielgruppe: **Wer** ist im Bild? **Wer** wird angesprochen (du, Sie)? Und **wer** bezahlt?
+Die **Zielgruppe** verrät sich durch drei Fragen: Wer ist im Bild? Wer wird angesprochen (du, Sie)? Und wer bezahlt? Oft sind das nicht dieselben.
+
+**Merke: Frag, wer im Bild ist, wer angesprochen wird und wer bezahlt.**
 
 - Aufgabe `zielgruppe` (unten)
 
+### Vom Hinschauen zum Kaufen
+
+Wer angesprochen werden soll, steht damit fest. Ein Spot braucht außerdem eine Reihenfolge: Erst soll man hinschauen, dann mehr wissen wollen, dann die Ware haben wollen und zuletzt etwas tun. Ein altes Modell dafür heißt **AIDA**. Nicht jede Werbung und nicht jeder Mensch folgt diesen Schritten.
+
+- **AIDA**: Ein altes Werbemodell: Aufmerksamkeit (attention), Interesse (interest), Wunsch (desire), Handlung (action).
+
+- Aufgabe `aida-schritte` (unten)
+
 ### Informieren oder beeinflussen?
 
-So siehst du, welche Wörter dich in einer Anzeige lenken wollen. Der zweite Regler: links informiert ein Satz (was es ist, was es kostet), rechts will er beeinflussen. Gezählt wird wie vorher: ein wertendes Wort eine Stufe (auch beim Preis, etwa „nur“ oder „unschlagbare“), ein werbender Zusatzsatz zwei. Weitere Angaben zählen nicht. Eine Stufe daneben zählt, wenn die Reihenfolge stimmt.
+Bilder und Reihenfolge lenken dich, Wörter tun es auch. Auf dem Regler siehst du, welche Wörter in einem Satz mehr wollen, als dir etwas zu sagen: links informiert ein Satz (was es ist, was es kostet), rechts will er beeinflussen. So zählen wir hier, wie beim Regler in der Zeitung: ein wertendes Wort eine Stufe (auch beim Preis, etwa „nur“ oder „unschlagbare“), ein werbender Zusatzsatz zwei. Weitere Angaben zählen nicht. Eine Stufe daneben zählt, wenn die Reihenfolge stimmt.
 
 - Aufgabe `regler-werbung` (unten)
 
@@ -69,7 +89,9 @@ So siehst du, welche Wörter dich in einer Anzeige lenken wollen. Der zweite Reg
 
 ### Ein Spot im Drehbuch
 
-Ein kurzes Drehbuch:
+Damit beim Dreh alle wissen, was zu tun ist, schreibt man vorher auf, was man in jeder Szene sieht und hört. So sieht das aus:
+
+Was sieht und hört man in diesem Spot?:
 - Szene und Bild | Ton
 - 1: Regen, ein gelber Stiefel springt in eine Pfütze. | Lautes Platschen.
 - 2: Aus der Nähe: eine trockene Socke. | Kind: „Immer noch trocken!“
@@ -77,13 +99,17 @@ Ein kurzes Drehbuch:
 
 - Aufgabe `spot` (unten)
 
-### Aufgabe aida-schritte
+### Aufgabe klingel-zwei
 
-- Aufgabe: Ein Spot für die Rollrakete. Ordne, was er nacheinander erreichen will (AIDA).
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Trommelschlag, ein Kind saust vorbei., 2. Aus der Nähe: die zwei Bremsen., 3. Freunde lachen: „Will ich auch!“, 4. Schrift: „Jetzt im Laden.“
-- Erklärung: Erst hinschauen (Aufmerksamkeit), dann mehr wissen wollen (Interesse), dann haben wollen (Wunsch), dann etwas tun (Handlung).
-- Link: [../?via=tutor#aida-schritte](../?via=tutor#aida-schritte)
+- Aufgabe: Beide verkaufen dieselbe Klingel. An wen denkt B wohl besonders, und woran merkst du das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ An Leute, die eine Klingel aus Metall suchen, denn B nennt das Material. – Das Material steht in A, nicht in B.
+  - ✓ An Kinder und Eltern, die auf den Schulweg achten, denn B spricht von Sicherheit. – „Sicherer Schulweg“ und das „du“ zeigen, wen B ansprechen will.
+  - ✗ An Leute, die sparen wollen, denn B verschweigt den Preis. – Ein fehlender Preis sagt nichts über Sparen. Schau auf die Wörter.
+- Lösung: An Kinder und Eltern, die auf den Schulweg achten, denn B spricht von Sicherheit.
+- Erklärung: Werbung wählt aus, wen sie anspricht, und wählt danach ihre Wörter.
+- Link: [../?via=tutor#klingel-zwei](../?via=tutor#klingel-zwei)
 
 ### Aufgabe zielgruppe
 
@@ -96,6 +122,14 @@ Ein kurzes Drehbuch:
 - Lösung: Kinder, die es cool finden, und Eltern, die bezahlen und auf Sicherheit achten.
 - Erklärung: Eine Werbung kann mehrere Zielgruppen ansprechen: wer benutzt und wer bezahlt.
 - Link: [../?via=tutor#zielgruppe](../?via=tutor#zielgruppe)
+
+### Aufgabe aida-schritte
+
+- Aufgabe: Ein Spot für die Rollrakete. Ordne, was er nacheinander erreichen will (AIDA).
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Trommelschlag, ein Kind saust vorbei., 2. Aus der Nähe: die zwei Bremsen., 3. Freunde lachen: „Will ich auch!“, 4. Schrift: „Jetzt im Laden.“
+- Erklärung: Erst hinschauen (Aufmerksamkeit), dann mehr wissen wollen (Interesse), dann haben wollen (Wunsch), dann etwas tun (Handlung).
+- Link: [../?via=tutor#aida-schritte](../?via=tutor#aida-schritte)
 
 ### Aufgabe regler-werbung
 
@@ -122,9 +156,7 @@ Ein kurzes Drehbuch:
   - Nr. 13: Tipp bei jedem Satz die Stufe an, die passt. Stufe 1 ist „informieren“, Stufe 5 ist „beeinflussen“. 1. „Die Rollrakete ist ein Roller mit zwei Bremsen und kostet nur noch 60 Euro. Fahr allen davon!“ 2. „Die Blubberbirne ist eine traumhafte Limonade mit Birnensaft und kostet nur 1,20 Euro.“ 3. „Der Pfützenhopser ist ein fantastischer Gummistiefel in Gelb in den Größen 28 bis 42 und kostet unschlagbare 25 Euro. Das Beste für nasse Tage!“ 4. „Der Tintenfrosch ist ein Füller für die Schule mit drei Ersatzpatronen und kostet 9 Euro. Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl.“ → Lösung: 1. „Die Rollrakete ist ein Roller mit zwei Bremsen und kostet nur noch 60 Euro. Fahr allen davon!“: Stufe 4 von 5, näher an „beeinflussen“ 2. „Die Blubberbirne ist eine traumhafte Limonade mit Birnensaft und kostet nur 1,20 Euro.“: Stufe 3 von 5, in der Mitte 3. „Der Pfützenhopser ist ein fantastischer Gummistiefel in Gelb in den Größen 28 bis 42 und kostet unschlagbare 25 Euro. Das Beste für nasse Tage!“: Stufe 5 von 5, ganz bei „beeinflussen“ 4. „Der Tintenfrosch ist ein Füller für die Schule mit drei Ersatzpatronen und kostet 9 Euro. Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl.“: Stufe 1 von 5, ganz bei „informieren“
   - Nr. 14: Tipp bei jedem Satz die Stufe an, die passt. Stufe 1 ist „informieren“, Stufe 5 ist „beeinflussen“. 1. „Die Rollrakete ist ein Roller mit zwei Bremsen und einem Ständer und kostet nur noch 60 Euro. Er hat eine Klingel, einen Gepäckhaken und einen höhenverstellbaren Lenker.“ 2. „Der Pfützenhopser ist ein fantastischer Gummistiefel in Gelb und kostet unschlagbare 25 Euro. Er hat eine feste Sohle, Innenfutter und zwei Griffschlaufen. Das Beste für nasse Tage!“ 3. „Der Tintenfrosch ist ein Füller für die Schule und kostet 9 Euro.“ 4. „Die Blubberbirne ist eine Limonade mit Birnensaft und kostet nur 1,20 Euro. Sie enthält 30 Prozent Saft, und die Flasche hat einen Schraubverschluss. Hol sie dir!“ → Lösung: 1. „Die Rollrakete ist ein Roller mit zwei Bremsen und einem Ständer und kostet nur noch 60 Euro. Er hat eine Klingel, einen Gepäckhaken und einen höhenverstellbaren Lenker.“: Stufe 2 von 5, näher an „informieren“ 2. „Der Pfützenhopser ist ein fantastischer Gummistiefel in Gelb und kostet unschlagbare 25 Euro. Er hat eine feste Sohle, Innenfutter und zwei Griffschlaufen. Das Beste für nasse Tage!“: Stufe 5 von 5, ganz bei „beeinflussen“ 3. „Der Tintenfrosch ist ein Füller für die Schule und kostet 9 Euro.“: Stufe 1 von 5, ganz bei „informieren“ 4. „Die Blubberbirne ist eine Limonade mit Birnensaft und kostet nur 1,20 Euro. Sie enthält 30 Prozent Saft, und die Flasche hat einen Schraubverschluss. Hol sie dir!“: Stufe 4 von 5, näher an „beeinflussen“
   - Nr. 15: Tipp bei jedem Satz die Stufe an, die passt. Stufe 1 ist „informieren“, Stufe 5 ist „beeinflussen“. 1. „Der Tintenfrosch ist ein genialer Füller für die Schule und kostet sagenhafte 9 Euro. Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl. Sei dabei, sonst schreiben die anderen schöner!“ 2. „Die Blubberbirne ist eine traumhafte Limonade mit Birnensaft und kostet 1,20 Euro. Sie enthält 30 Prozent Saft, und die Flasche hat einen Schraubverschluss. Hol sie dir!“ 3. „Der Pfützenhopser ist ein Gummistiefel in Gelb und kostet 25 Euro.“ 4. „Die Mondsocke ist eine Socke aus Baumwolle in drei Größen, die im Dunkeln leuchtet, und kostet schlappe 4 Euro.“ → Lösung: 1. „Der Tintenfrosch ist ein genialer Füller für die Schule und kostet sagenhafte 9 Euro. Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl. Sei dabei, sonst schreiben die anderen schöner!“: Stufe 5 von 5, ganz bei „beeinflussen“ 2. „Die Blubberbirne ist eine traumhafte Limonade mit Birnensaft und kostet 1,20 Euro. Sie enthält 30 Prozent Saft, und die Flasche hat einen Schraubverschluss. Hol sie dir!“: Stufe 4 von 5, näher an „beeinflussen“ 3. „Der Pfützenhopser ist ein Gummistiefel in Gelb und kostet 25 Euro.“: Stufe 1 von 5, ganz bei „informieren“ 4. „Die Mondsocke ist eine Socke aus Baumwolle in drei Größen, die im Dunkeln leuchtet, und kostet schlappe 4 Euro.“: Stufe 2 von 5, näher an „informieren“
-  - Nr. 16: Tipp bei jedem Satz die Stufe an, die passt. Stufe 1 ist „informieren“, Stufe 5 ist „beeinflussen“. 1. „Der Tintenfrosch ist ein genialer Füller für die Schule und kostet sagenhafte 9 Euro.“ 2. „Die Rollrakete ist ein Roller mit zwei Bremsen und kostet 60 Euro.“ 3. „Die Blubberbirne ist eine traumhafte Limonade mit Birnensaft und kostet nur 1,20 Euro. Sie enthält 30 Prozent Saft, und die Flasche hat einen Schraubverschluss. Hol sie dir!“ 4. „Der Pfützenhopser ist ein Gummistiefel in Gelb und kostet unschlagbare 25 Euro.“ → Lösung: 1. „Der Tintenfrosch ist ein genialer Füller für die Schule und kostet sagenhafte 9 Euro.“: Stufe 3 von 5, in der Mitte 2. „Die Rollrakete ist ein Roller mit zwei Bremsen und kostet 60 Euro.“: Stufe 1 von 5, ganz bei „informieren“ 3. „Die Blubberbirne ist eine traumhafte Limonade mit Birnensaft und kostet nur 1,20 Euro. Sie enthält 30 Prozent Saft, und die Flasche hat einen Schraubverschluss. Hol sie dir!“: Stufe 5 von 5, ganz bei „beeinflussen“ 4. „Der Pfützenhopser ist ein Gummistiefel in Gelb und kostet unschlagbare 25 Euro.“: Stufe 2 von 5, näher an „informieren“
-  - Nr. 17: Tipp bei jedem Satz die Stufe an, die passt. Stufe 1 ist „informieren“, Stufe 5 ist „beeinflussen“. 1. „Der Pfützenhopser ist ein Gummistiefel in Gelb in den Größen 28 bis 42 und kostet unschlagbare 25 Euro. Das Beste für nasse Tage!“ 2. „Die Rollrakete ist ein Roller mit zwei Bremsen und einem Ständer und kostet 60 Euro.“ 3. „Die Mondsocke ist eine Socke, die im Dunkeln leuchtet, und kostet schlappe 4 Euro. Sie hat eine verstärkte Ferse und ist bei 40 Grad waschbar.“ 4. „Die Blubberbirne ist eine traumhafte Limonade mit Birnensaft in der 0,5-Liter-Flasche und kostet nur 1,20 Euro. Sie enthält 30 Prozent Saft, und die Flasche hat einen Schraubverschluss. Hol sie dir!“ → Lösung: 1. „Der Pfützenhopser ist ein Gummistiefel in Gelb in den Größen 28 bis 42 und kostet unschlagbare 25 Euro. Das Beste für nasse Tage!“: Stufe 4 von 5, näher an „beeinflussen“ 2. „Die Rollrakete ist ein Roller mit zwei Bremsen und einem Ständer und kostet 60 Euro.“: Stufe 1 von 5, ganz bei „informieren“ 3. „Die Mondsocke ist eine Socke, die im Dunkeln leuchtet, und kostet schlappe 4 Euro. Sie hat eine verstärkte Ferse und ist bei 40 Grad waschbar.“: Stufe 2 von 5, näher an „informieren“ 4. „Die Blubberbirne ist eine traumhafte Limonade mit Birnensaft in der 0,5-Liter-Flasche und kostet nur 1,20 Euro. Sie enthält 30 Prozent Saft, und die Flasche hat einen Schraubverschluss. Hol sie dir!“: Stufe 5 von 5, ganz bei „beeinflussen“
-- Hier stehen die Nummern 1 bis 17 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 15 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe regler-werbung-reihe
 
@@ -151,8 +183,7 @@ Ein kurzes Drehbuch:
   - Nr. 13: Ordne von „informieren“ (oben) nach „beeinflussen“ (unten). 1. „Der Tintenfrosch ist ein Füller für die Schule mit drei Ersatzpatronen und kostet sagenhafte 9 Euro. Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl. Sei dabei, sonst schreiben die anderen schöner!“ 2. „Der Tintenfrosch ist ein Füller für die Schule und kostet 9 Euro.“ 3. „Der Tintenfrosch ist ein genialer Füller für die Schule und kostet 9 Euro.“ 4. „Der Tintenfrosch ist ein genialer Füller für die Schule mit drei Ersatzpatronen und kostet sagenhafte 9 Euro. Sei dabei, sonst schreiben die anderen schöner!“ → Lösung: 1. „Der Tintenfrosch ist ein Füller für die Schule und kostet 9 Euro.“: Stufe 1 von 5, ganz bei „informieren“ 2. „Der Tintenfrosch ist ein genialer Füller für die Schule und kostet 9 Euro.“: Stufe 2 von 5, näher an „informieren“ 3. „Der Tintenfrosch ist ein Füller für die Schule mit drei Ersatzpatronen und kostet sagenhafte 9 Euro. Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl. Sei dabei, sonst schreiben die anderen schöner!“: Stufe 4 von 5, näher an „beeinflussen“ 4. „Der Tintenfrosch ist ein genialer Füller für die Schule mit drei Ersatzpatronen und kostet sagenhafte 9 Euro. Sei dabei, sonst schreiben die anderen schöner!“: Stufe 5 von 5, ganz bei „beeinflussen“
   - Nr. 14: Ordne von „informieren“ (oben) nach „beeinflussen“ (unten). 1. „Der Tintenfrosch ist ein genialer Füller für die Schule und kostet sagenhafte 9 Euro. Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl.“ 2. „Der Tintenfrosch ist ein genialer Füller für die Schule mit drei Ersatzpatronen und kostet 9 Euro.“ 3. „Der Tintenfrosch ist ein genialer Füller für die Schule mit drei Ersatzpatronen und kostet sagenhafte 9 Euro. Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl. Sei dabei, sonst schreiben die anderen schöner!“ 4. „Der Tintenfrosch ist ein Füller für die Schule mit drei Ersatzpatronen und kostet 9 Euro. Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl.“ → Lösung: 1. „Der Tintenfrosch ist ein Füller für die Schule mit drei Ersatzpatronen und kostet 9 Euro. Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl.“: Stufe 1 von 5, ganz bei „informieren“ 2. „Der Tintenfrosch ist ein genialer Füller für die Schule mit drei Ersatzpatronen und kostet 9 Euro.“: Stufe 2 von 5, näher an „informieren“ 3. „Der Tintenfrosch ist ein genialer Füller für die Schule und kostet sagenhafte 9 Euro. Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl.“: Stufe 3 von 5, in der Mitte 4. „Der Tintenfrosch ist ein genialer Füller für die Schule mit drei Ersatzpatronen und kostet sagenhafte 9 Euro. Er hat eine Kappe, einen Metallclip und eine Feder aus Stahl. Sei dabei, sonst schreiben die anderen schöner!“: Stufe 5 von 5, ganz bei „beeinflussen“
   - Nr. 15: Ordne von „informieren“ (oben) nach „beeinflussen“ (unten). 1. „Der Pfützenhopser ist ein fantastischer Gummistiefel in Gelb und kostet 25 Euro. Er hat eine feste Sohle, Innenfutter und zwei Griffschlaufen.“ 2. „Der Pfützenhopser ist ein Gummistiefel in Gelb in den Größen 28 bis 42 und kostet 25 Euro. Das Beste für nasse Tage!“ 3. „Der Pfützenhopser ist ein Gummistiefel in Gelb in den Größen 28 bis 42 und kostet 25 Euro.“ 4. „Der Pfützenhopser ist ein fantastischer Gummistiefel in Gelb in den Größen 28 bis 42 und kostet unschlagbare 25 Euro. Er hat eine feste Sohle, Innenfutter und zwei Griffschlaufen. Das Beste für nasse Tage!“ → Lösung: 1. „Der Pfützenhopser ist ein Gummistiefel in Gelb in den Größen 28 bis 42 und kostet 25 Euro.“: Stufe 1 von 5, ganz bei „informieren“ 2. „Der Pfützenhopser ist ein fantastischer Gummistiefel in Gelb und kostet 25 Euro. Er hat eine feste Sohle, Innenfutter und zwei Griffschlaufen.“: Stufe 2 von 5, näher an „informieren“ 3. „Der Pfützenhopser ist ein Gummistiefel in Gelb in den Größen 28 bis 42 und kostet 25 Euro. Das Beste für nasse Tage!“: Stufe 3 von 5, in der Mitte 4. „Der Pfützenhopser ist ein fantastischer Gummistiefel in Gelb in den Größen 28 bis 42 und kostet unschlagbare 25 Euro. Er hat eine feste Sohle, Innenfutter und zwei Griffschlaufen. Das Beste für nasse Tage!“: Stufe 5 von 5, ganz bei „beeinflussen“
-  - Nr. 16: Ordne von „informieren“ (oben) nach „beeinflussen“ (unten). 1. „Die Rollrakete ist ein Roller mit zwei Bremsen und einem Ständer und kostet nur noch 60 Euro. Fahr allen davon!“ 2. „Die Rollrakete ist ein Roller mit zwei Bremsen und einem Ständer und kostet nur noch 60 Euro.“ 3. „Die Rollrakete ist ein Roller mit zwei Bremsen und kostet 60 Euro. Fahr allen davon!“ 4. „Die Rollrakete ist ein Roller mit zwei Bremsen und kostet 60 Euro.“ → Lösung: 1. „Die Rollrakete ist ein Roller mit zwei Bremsen und kostet 60 Euro.“: Stufe 1 von 5, ganz bei „informieren“ 2. „Die Rollrakete ist ein Roller mit zwei Bremsen und einem Ständer und kostet nur noch 60 Euro.“: Stufe 2 von 5, näher an „informieren“ 3. „Die Rollrakete ist ein Roller mit zwei Bremsen und kostet 60 Euro. Fahr allen davon!“: Stufe 3 von 5, in der Mitte 4. „Die Rollrakete ist ein Roller mit zwei Bremsen und einem Ständer und kostet nur noch 60 Euro. Fahr allen davon!“: Stufe 4 von 5, näher an „beeinflussen“
-- Hier stehen die Nummern 1 bis 16 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 15 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe zahlen
 
@@ -168,12 +199,13 @@ Ein kurzes Drehbuch:
 
 ### Aufgabe spot
 
-- Aufgabe: Plane einen Spot mit vier Szenen für dein erfundenes Produkt. Schreib zu jeder Szene, was man sieht und was man hört.
+- Aufgabe: Der Fahrradladen „Rundlauf“ (ausgedacht) schreibt an eure Klasse: „Macht uns einen Spot für die Klingel **Bimmel**. Sie ist aus Metall, klingt laut und kostet 6 Euro. Wir wollen Kinder auf dem Schulweg erreichen und die Eltern, die bezahlen.“ Schreib dem Laden ein Drehbuch mit vier Szenen, mit Bild und Ton, und erkläre in zwei Sätzen, wie ihr beide Gruppen ansprecht.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jede Szene hat ein Bild und einen Ton. Quelle: [/werbung/wirkung-und-spot/#drehbuch](../../../werbung/wirkung-und-spot/#drehbuch)
-  - P2 (Inhalt) Die erste Szene holt Aufmerksamkeit, die letzte sagt, was man tun soll. Quelle: [/werbung/wirkung-und-spot/#aida](../../../werbung/wirkung-und-spot/#aida)
-  - P3 (Inhalt) Ich kann sagen, welche Zielgruppe ich ansprechen will und woran man das merkt. Quelle: [/werbung/wirkung-und-spot/#aida](../../../werbung/wirkung-und-spot/#aida)
-- Musterantwort: Zielgruppe: wandernde Familien. 1: Ein Rucksack fällt in den Bach, Platschen. 2: Er treibt oben, ein Kind ruft „Der schwimmt!“. 3: Nahaufnahme trockene Brote. 4: Flasche und Rucksack im Regal, „Wupp. Ab nach draußen.“
+  - P1 (Inhalt) Szene 1 holt Aufmerksamkeit, zum Beispiel mit einem lauten Klingeln oder einem Fastzusammenstoß, der gut ausgeht. Quelle: [/werbung/wirkung-und-spot/#aida](../../../werbung/wirkung-und-spot/#aida)
+  - P2 (Inhalt) Etwas zeigt, dass die Klingel für Kinder cool ist, und etwas anderes, dass sie für Eltern Sicherheit und 6 Euro bedeutet. Quelle: [/werbung/wirkung-und-spot/#aida](../../../werbung/wirkung-und-spot/#aida)
+  - P3 (Inhalt) Die letzte Szene sagt, was man tun soll, und wo (im Laden „Rundlauf“). Quelle: [/werbung/wirkung-und-spot/#aida](../../../werbung/wirkung-und-spot/#aida)
+  - P4 (Inhalt) Ich erfinde nichts Prüfbares dazu: Kein „9 von 10 Kindern“ und keine Angabe, die der Laden nicht gemacht hat. Quelle: [/werbung/wirkung-und-spot/#regler](../../../werbung/wirkung-und-spot/#regler)
+- Musterantwort: 1. Ein Kind fährt um die Ecke, „Bimmel!“, eine Katze springt zur Seite und schaut verblüfft. Ton: helles, lautes Klingeln. 2. Aus der Nähe: die glänzende Klingel aus Metall. Ton: Freund ruft „Zeig mal!“ 3. Die Mutter nickt, das Preisschild zeigt 6 Euro. Ton: Mutter: „Man hört dich, das beruhigt.“ 4. Der Laden „Rundlauf“. Ton: „Hol dir Bimmel bei Rundlauf!“ Die Kinder gewinnen wir mit der Katze und dem Klingelton. Die Eltern erreichen wir mit dem Satz der Mutter und dem Preis.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#spot](../?via=tutor#spot)

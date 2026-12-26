@@ -41,6 +41,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/spielszene-untersuchen/, https://lernapps.net/apps/map/deutsch/c/epik-lyrik-dramatik/
 
+Eine Theaterszene ist Literatur zum Spielen. Dafür brauchst du zwei Dinge, die du schon kennst.
+
 **Spielszene untersuchen:** Ich kann sagen, wer in einer Szene spricht, was die Figuren wollen und was zwischen ihnen
 geschieht.
 

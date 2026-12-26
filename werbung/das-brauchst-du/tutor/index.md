@@ -41,6 +41,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/vergleich-und-metapher/
 
+Werbung redet oft in Bildern. Dafür musst du Vergleich und Metapher unterscheiden können.
+
 **Vergleich und Metapher:** Ich kann erkennen, ob ein Satz etwas mit „wie“ vergleicht oder ein Bild ohne „wie“ setzt.
 
 - **Vergleich:** „Die Limo ist frisch **wie** ein Morgen am See.“

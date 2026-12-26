@@ -49,11 +49,13 @@ Auf der Titelseite stehen oben der Zeitungskopf mit dem Namen der Zeitung und da
 größte Nachricht heißt Aufmacher. Zu einer Schlagzeile (der großen Überschrift) können eine Dachzeile darüber und
 eine Unterzeile darunter gehören. Der Vorspann fasst das Wichtigste in wenigen Sätzen zusammen. Unter einem Foto
 steht die Bildunterschrift. Ein Anreißer ist ein kurzer Hinweis auf einen Text weiter hinten.
+Größe und Platz zeigen, was die Redaktion wichtig findet.
 
 ### Ressorts und Online
 
-Zeitungen ordnen ihre Texte in Ressorts (Abteilungen) wie Politik, Wirtschaft, Sport, Kultur und Lokales. Eine
-Meldung kann zu zwei Ressorts passen. Online-Zeitungen werden laufend aktualisiert, haben Menüs statt Seiten, Links
+Zeitungen ordnen ihre Texte in Ressorts (Abteilungen) wie Politik, Wirtschaft, Sport, Kultur und Lokales. Das
+Ressort richtet sich nach dem Thema; Lokales sammelt, was den eigenen Ort betrifft. Eine Meldung kann zu zwei
+Ressorts passen. Online-Zeitungen werden laufend aktualisiert, haben Menüs statt Seiten, Links
 zu anderen Texten und oft Kommentarfelder. Gedruckte Zeitungen erscheinen an festen Tagen und ändern sich nach dem
 Druck nicht.
 
@@ -69,7 +71,9 @@ eine Sache für eine andere, ohne „wie“.
 Eine Werbeanzeige soll Aufmerksamkeit wecken und zum Kaufen anregen. Typische Teile sind Produktname, Slogan (ein
 kurzer, einprägsamer Spruch), Blickfang (auch Eyecatcher: was den Blick zuerst holt), Produktbild, Angaben zum
 Produkt und eine Aufforderung. Werbesprache nutzt Superlative, Vergleiche, Metaphern, Aufforderungen, Alliterationen
-(gleicher Anlaut) und Reime.
+(gleicher Anlaut), Reime,
+auch Wortneuschöpfungen und englische Wörter. Angaben wie Menge oder Preis kann man nachprüfen; anderes soll nur
+wirken.
 
 ### Wirkung und Werbespot
 
@@ -125,6 +129,8 @@ dann dasselbe Ereignis, kein neues.
 
 Eine Änderung in der Verfilmung ist nicht automatisch gut oder schlecht. Ein Urteil nennt, was verändert ist, und
 begründet mit der Wirkung auf Handlung, Figur oder Spannung.
+Wichtig ist eine Änderung, wenn die Figur dadurch anders handelt oder die Handlung anders läuft, sonst ist sie
+Nebensache.
 
 ## Drama auf der Bühne
 

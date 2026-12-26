@@ -41,6 +41,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/jugendbuch-lesen/
 
+Um Buch und Film zu vergleichen, musst du zuerst das Buch gut lesen: was passiert und wie eine Figur ist.
+
 **Jugendbuch lesen:** Ich kann die Handlung in Schritten erzählen und eine Figur beschreiben.
 
 - Die **Handlung** ist eine Folge von Ereignissen, oft mit einem Höhepunkt.

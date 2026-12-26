@@ -10,7 +10,9 @@ eine Sache für eine andere, ohne „wie“.
 Eine Werbeanzeige soll Aufmerksamkeit wecken und zum Kaufen anregen. Typische Teile sind Produktname, Slogan (ein
 kurzer, einprägsamer Spruch), Blickfang (auch Eyecatcher: was den Blick zuerst holt), Produktbild, Angaben zum
 Produkt und eine Aufforderung. Werbesprache nutzt Superlative, Vergleiche, Metaphern, Aufforderungen, Alliterationen
-(gleicher Anlaut) und Reime.
+(gleicher Anlaut), Reime,
+auch Wortneuschöpfungen und englische Wörter. Angaben wie Menge oder Preis kann man nachprüfen; anderes soll nur
+wirken.
 
 ## Wirkung und Werbespot
 

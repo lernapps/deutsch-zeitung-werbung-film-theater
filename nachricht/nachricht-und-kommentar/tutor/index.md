@@ -43,9 +43,13 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zwei Zeitungstexte zum selben Ereignis vergleichen und ihre Merkmale sortieren.
 
-### Zweimal dieselbe Linie
+Mit der Zeugenprobe prüfst du einzelne Sätze. Eine Zeitung besteht aber aus ganzen Texten, und manche davon dürfen
+werten, andere nicht. Wenn du das weißt, liest du einen Text anders, je nachdem, wo er steht, und du merkst, wann
+dir jemand eine Meinung als Bericht verkauft.
 
-Im Pausenfunk stehen zwei Texte über dieselbe Sache.
+### Zweimal dieselbe Buslinie
+
+Im Pausenfunk stehen zwei Texte über dieselbe Sache. Lies beide und achte darauf, wer etwas findet.
 
 **Beispiel: Text A**
 
@@ -58,18 +62,30 @@ Pro Fahrt fahren im Schnitt vier Menschen mit.
 
 **Die Linie 7 muss bleiben**
 
-*Von Jana Roth, Klasse 9a*
+*Von Jana Roth, Schülerin*
 
 Die Verkehrsbetriebe wollen die Linie 7 einstellen. Das ist ein schwerer Fehler. Denn wer außerhalb wohnt,
 kommt sonst nicht mehr zum Schwimmen.
 
 - Aufgabe `welcher-kommentar` (unten)
 
-### Woran du beide erkennst
+### Was die beiden trennt
+
+Text A sagt, was die Verkehrsbetriebe vorhaben, und nennt eine Zahl, die man nachprüfen kann. Er sagt nicht, ob
+das gut ist. Text B urteilt („ein schwerer Fehler“), begründet das und steht unter einem Namen. Beide Texte
+haben also verschiedene Aufgaben: A soll dich ins Bild setzen, B will, dass du mitdenkst und vielleicht
+zustimmst.
 
 - **Nachricht**: Ein Zeitungstext, der sachlich berichtet: Am Anfang stehen Wer, was, wann, wo (die W-Fragen, oft auch wie und warum), das Wichtigste zuerst.
 
 - **Kommentar**: Ein Text mit dem Namen der Person, die ihn schreibt, der eine Meinung zu einem aktuellen Ereignis sagt und begründet.
+
+Darum steht in der Nachricht das Wichtigste vorne: Wer nur den Anfang liest, weiß schon das Entscheidende. Der
+Kommentar braucht dagegen eine Begründung, denn eine Meinung ohne Grund überzeugt niemanden. Auch in ihm müssen
+die Tatsachen stimmen. In vielen Zeitungen sind Kommentare gekennzeichnet, oft mit dem Wort „Kommentar“ oder
+„Meinung“.
+
+**Merke: Frag bei jedem Zeitungstext zuerst, ob er dich ins Bild setzt oder ob jemand darin urteilt.**
 
 - Aufgabe `w-fragen-anfang` (unten)
 
@@ -83,9 +99,13 @@ kommt sonst nicht mehr zum Schwimmen.
 
 - Aufgabe `steckbrief-nk` (unten)
 
+### Aus Bericht wird Kommentar
+
+- Aufgabe `eigener-kommentar` (unten)
+
 ### Aufgabe welcher-kommentar
 
-- Aufgabe: Welcher Text ist der Kommentar, und woran erkennst du das am sichersten?
+- Aufgabe: In welchem Text urteilt jemand selbst, und woran erkennst du das am sichersten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Text A, weil er mit einer Zahl eine Meinung beweisen will. – Die Zahl lässt sich nachprüfen, und Text A sagt nicht, was er davon hält.
@@ -121,9 +141,9 @@ kommt sonst nicht mehr zum Schwimmen.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ja, denn wer wertet, lässt die Tatsachen weg, die nicht passen. – Ein Kommentar braucht Tatsachen als Grund. Eine Meinung ist keine Lüge.
-  - ✓ Nein, er zeigt offen eine Meinung, und die Tatsachen darin müssen trotzdem stimmen. – Der Kommentar urteilt und begründet. Erfundene Tatsachen wären auch dort falsch.
+  - ✓ Nein, er zeigt offen eine Meinung, und die Tatsachen müssen stimmen. – Der Kommentar urteilt und begründet. Erfundene Tatsachen wären auch dort falsch.
   - ✗ Nein, denn ein Kommentar wertet nicht, er erklärt die Lage. – Gerade die Meinung unterscheidet ihn von der Nachricht.
-- Lösung: Nein, er zeigt offen eine Meinung, und die Tatsachen darin müssen trotzdem stimmen.
+- Lösung: Nein, er zeigt offen eine Meinung, und die Tatsachen müssen stimmen.
 - Erklärung: Werten ist nicht lügen. Eine Meinung kann gut begründet sein.
 - Link: [../?via=tutor#luegt-kommentar](../?via=tutor#luegt-kommentar)
 
@@ -198,7 +218,16 @@ kommt sonst nicht mehr zum Schwimmen.
   - Nr. 24: Sortiere die Karten in die zwei Steckbriefe (Nachricht und Kommentar). Ein Steckbrief sammelt die Merkmale einer Textsorte. Tippe eine Karte und dann ein Feld an. Karten: - „Der Text bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.“ - „Der Text sagt, was gut oder schlecht ist.“ - „Das Wichtigste zuerst, Einzelheiten danach.“ - „Eine Meinung wird mit Gründen verteidigt.“ - „Die Person, die ihre Meinung sagt, ist mit Namen genannt.“ - „Schon der erste Satz sagt, wer was wann wo getan hat.“ Felder: - Nachricht - beide - Kommentar → Lösung: - „Der Text bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.“ → beide - „Der Text sagt, was gut oder schlecht ist.“ → Kommentar - „Das Wichtigste zuerst, Einzelheiten danach.“ → Nachricht - „Eine Meinung wird mit Gründen verteidigt.“ → Kommentar - „Die Person, die ihre Meinung sagt, ist mit Namen genannt.“ → Kommentar - „Schon der erste Satz sagt, wer was wann wo getan hat.“ → Nachricht
   - Nr. 25: Sortiere die Karten in die zwei Steckbriefe (Nachricht und Kommentar). Ein Steckbrief sammelt die Merkmale einer Textsorte. Tippe eine Karte und dann ein Feld an. Karten: - „Der Text steht in einer Zeitung.“ - „Das Wichtigste zuerst, Einzelheiten danach.“ - „Schon der erste Satz sagt, wer was wann wo getan hat.“ - „Der Text berichtet knapp, was geschehen ist, ohne etwas auszumalen.“ - „Was als Tatsache dasteht, muss stimmen.“ - „Die Person, die ihre Meinung sagt, ist mit Namen genannt.“ Felder: - Nachricht - beide - Kommentar → Lösung: - „Der Text steht in einer Zeitung.“ → beide - „Das Wichtigste zuerst, Einzelheiten danach.“ → Nachricht - „Schon der erste Satz sagt, wer was wann wo getan hat.“ → Nachricht - „Der Text berichtet knapp, was geschehen ist, ohne etwas auszumalen.“ → Nachricht - „Was als Tatsache dasteht, muss stimmen.“ → beide - „Die Person, die ihre Meinung sagt, ist mit Namen genannt.“ → Kommentar
   - Nr. 26: Sortiere die Karten in die zwei Steckbriefe (Nachricht und Kommentar). Ein Steckbrief sammelt die Merkmale einer Textsorte. Tippe eine Karte und dann ein Feld an. Karten: - „Die Person, die ihre Meinung sagt, ist mit Namen genannt.“ - „Der Text bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.“ - „Das Wichtigste zuerst, Einzelheiten danach.“ - „Der Text steht in einer Zeitung.“ - „Was als Tatsache dasteht, muss stimmen.“ - „Der Text berichtet knapp, was geschehen ist, ohne etwas auszumalen.“ Felder: - Nachricht - beide - Kommentar → Lösung: - „Die Person, die ihre Meinung sagt, ist mit Namen genannt.“ → Kommentar - „Der Text bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.“ → beide - „Das Wichtigste zuerst, Einzelheiten danach.“ → Nachricht - „Der Text steht in einer Zeitung.“ → beide - „Was als Tatsache dasteht, muss stimmen.“ → beide - „Der Text berichtet knapp, was geschehen ist, ohne etwas auszumalen.“ → Nachricht
-  - Nr. 27: Sortiere die Karten in die zwei Steckbriefe (Nachricht und Kommentar). Ein Steckbrief sammelt die Merkmale einer Textsorte. Tippe eine Karte und dann ein Feld an. Karten: - „Eine Meinung wird mit Gründen verteidigt.“ - „Der Text berichtet knapp, was geschehen ist, ohne etwas auszumalen.“ - „Der Text bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.“ - „Was als Tatsache dasteht, muss stimmen.“ - „Das Wichtigste zuerst, Einzelheiten danach.“ - „Der Text sagt, was gut oder schlecht ist.“ Felder: - Nachricht - beide - Kommentar → Lösung: - „Eine Meinung wird mit Gründen verteidigt.“ → Kommentar - „Der Text berichtet knapp, was geschehen ist, ohne etwas auszumalen.“ → Nachricht - „Der Text bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.“ → beide - „Was als Tatsache dasteht, muss stimmen.“ → beide - „Das Wichtigste zuerst, Einzelheiten danach.“ → Nachricht - „Der Text sagt, was gut oder schlecht ist.“ → Kommentar
-  - Nr. 28: Sortiere die Karten in die zwei Steckbriefe (Nachricht und Kommentar). Ein Steckbrief sammelt die Merkmale einer Textsorte. Tippe eine Karte und dann ein Feld an. Karten: - „Der Text berichtet knapp, was geschehen ist, ohne etwas auszumalen.“ - „Was als Tatsache dasteht, muss stimmen.“ - „Der Text bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.“ - „Schon der erste Satz sagt, wer was wann wo getan hat.“ - „Eine Meinung wird mit Gründen verteidigt.“ - „Das Wichtigste zuerst, Einzelheiten danach.“ Felder: - Nachricht - beide - Kommentar → Lösung: - „Der Text berichtet knapp, was geschehen ist, ohne etwas auszumalen.“ → Nachricht - „Was als Tatsache dasteht, muss stimmen.“ → beide - „Der Text bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.“ → beide - „Schon der erste Satz sagt, wer was wann wo getan hat.“ → Nachricht - „Eine Meinung wird mit Gründen verteidigt.“ → Kommentar - „Das Wichtigste zuerst, Einzelheiten danach.“ → Nachricht
-  - Nr. 29: Sortiere die Karten in die zwei Steckbriefe (Nachricht und Kommentar). Ein Steckbrief sammelt die Merkmale einer Textsorte. Tippe eine Karte und dann ein Feld an. Karten: - „Eine Meinung wird mit Gründen verteidigt.“ - „Der Text steht in einer Zeitung.“ - „Der Text sagt, was gut oder schlecht ist.“ - „Die Person, die ihre Meinung sagt, ist mit Namen genannt.“ - „Schon der erste Satz sagt, wer was wann wo getan hat.“ - „Der Text bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.“ Felder: - Nachricht - beide - Kommentar → Lösung: - „Eine Meinung wird mit Gründen verteidigt.“ → Kommentar - „Der Text steht in einer Zeitung.“ → beide - „Der Text sagt, was gut oder schlecht ist.“ → Kommentar - „Die Person, die ihre Meinung sagt, ist mit Namen genannt.“ → Kommentar - „Schon der erste Satz sagt, wer was wann wo getan hat.“ → Nachricht - „Der Text bezieht sich auf etwas, das gerade wirklich passiert ist oder diskutiert wird.“ → beide
-- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 26 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe eigener-kommentar
+
+- Aufgabe: Die Redakteurin Ida schreibt dir: „Wir haben nur diese Nachricht (ausgedacht). Schreib uns einen kurzen Kommentar dazu, drei bis vier Sätze.“ „Die Schulbücherei ist ab Februar in der großen Pause geschlossen. Das hat die Schule am Dienstag mitgeteilt. Eine Aufsicht fehlt.“
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich sage klar, was ich von der Schließung halte, zum Beispiel dass sie ein Fehler ist oder verständlich. Quelle: [/nachricht/nachricht-und-kommentar/#regel](../../../nachricht/nachricht-und-kommentar/#regel)
+  - P2 (Inhalt) Ich begründe mein Urteil mit etwas, das zur Bücherei passt, etwa wer sie in der Pause braucht oder dass keine Aufsicht da ist. Quelle: [/nachricht/nachricht-und-kommentar/#regel](../../../nachricht/nachricht-und-kommentar/#regel)
+  - P3 (Inhalt) Die Tatsachen stimmen mit der Nachricht überein: ab Februar, große Pause, Aufsicht fehlt. Quelle: [/nachricht/nachricht-und-kommentar/#regel](../../../nachricht/nachricht-und-kommentar/#regel)
+- Musterantwort: *Von [dein Name]* „Dass die Bücherei ab Februar in der großen Pause zubleibt, ist ein Fehler. Gerade in der großen Pause ist Zeit, um Bücher auszuleihen. Wenn eine Aufsicht fehlt, sollte die Schule jemanden suchen, statt die Tür zuzusperren.“
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigener-kommentar](../?via=tutor#eigener-kommentar)
