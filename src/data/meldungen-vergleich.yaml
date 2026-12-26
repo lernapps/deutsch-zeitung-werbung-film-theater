@@ -24,8 +24,8 @@
 - id: keine
   text: "noch keine"
 - id: falsch-szene
-  text: "Prüf noch einmal „{schritt}“: {grund}"
+  text: "Prüf noch einmal „{schritt}“: Gibt es im Film eine Szene, in der dasselbe passiert, auch wenn niemand es ausspricht?"
 - id: falsch-art
-  text: "Bei „{schritt}“ passt die Szene, aber nicht dein „gleich“ oder „verändert“: {grund}"
+  text: "Bei „{schritt}“ passt die Szene, aber nicht dein „gleich“ oder „verändert“. Vergleiche: Wer ist dabei, wo passiert es und wie?"
 - id: unbeantwortet
   text: "Wähle bei jedem Buchschritt eine Szene oder „fehlt im Film“, und dann gleich oder verändert."

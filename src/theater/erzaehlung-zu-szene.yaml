@@ -35,10 +35,8 @@ blocks:
       - type: text
         text: |
           Eine **Erzählstimme** kann in Figuren hineinschauen und sagen, was sie fühlen. Auf der Bühne gibt es diese Stimme
-          nicht. Was die Figur sagt, hört man, und was sie tut, sieht man. Darum wird aus einem Erzählersatz entweder eine
-          Rede, eine Regieanweisung oder etwas, das man sehen kann. So kann das aussehen:
-
-          **Merke: Was nur die Erzählstimme weiß, muss eine Figur sagen oder tun.**
+          nicht. Was jemand sagt, bleibt Figurenrede. Was man sieht oder hört, wird Regieanweisung. Was nur gedacht wird,
+          musst du neu gestalten: als Satz der Figur oder als Handlung. So kann das aussehen:
       - type: example
         title: So wird umgeschrieben
         blocks:
@@ -51,6 +49,8 @@ blocks:
               *(LINA steht vor der Tür. Sie zögert, die Hand in der Luft.)*
 
               **LINA:** *(leise)* Jetzt oder nie. *(Sie klopft.)*
+      - type: text
+        text: "**Merke: Was nur die Erzählstimme weiß, muss eine Figur sagen oder tun.**"
       - type: single-choice
         id: angst
         text: "In der Erzählung steht „Lina hatte Angst“. Wie kann ein Drama das zeigen, ohne eine Erzählstimme?"
@@ -114,8 +114,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
-            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ Frag dich: Was erfährst du darin, und wozu steht so etwas im Text?"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ Frag dich: Trifft das nur auf eine der beiden Textsorten zu oder auf beide?"
             unbeantwortet: "Lege zuerst jede Karte auf ein Feld."
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
@@ -159,12 +159,12 @@ blocks:
             source: /theater/dramentext/#regel
           - text: "Noras Hoffnung wird sichtbar, zum Beispiel: Sie hält ihm den Ball hin, sieht ihn an und wartet."
             source: /theater/erzaehlung-zu-szene/#regel
-          - text: "Am Ende bleibt offen oder hörbar, ob Ole etwas zugibt, ohne dass eine Stimme erklärt, was passiert."
+          - text: "Kein Satz erklärt, was Nora hofft: Man merkt es an dem, was sie sagt und tut."
             source: /theater/erzaehlung-zu-szene/#regel
         solution: |
           *(NORA kniet unter der Treppe und zieht den Ball hervor.)*
 
-          **NORA:** Ole. Seit gestern bist du sauer, weil wir verloren haben. *(Sie drückt den Ball fest.)*
+          **NORA:** Das warst du, Ole. Seit gestern bist du sauer, weil wir verloren haben. *(Sie drückt den Ball fest.)*
 
           *(OLE kommt, pfeifend. NORA schweigt und sieht ihn lange an.)*
 
@@ -175,5 +175,5 @@ blocks:
           **OLE:** *(leise)* Ich wollte ihn nur eine Nacht behalten.
       - type: text
         text:
-          "Damit endet die Medienwoche: Ihr habt eine Zeitung geplant, Werbung zerlegt, die Kamera eingestellt, Buch und
+          "Damit endet die Medienwoche: Ihr habt eine Zeitung geplant, Werbung zerlegt, die Kamera eingestellt, Schnitt und Ton geplant, Buch und
           Film verglichen und eine Szene geschrieben. Überall habt ihr gesehen, dass jemand entscheidet, was ihr seht."

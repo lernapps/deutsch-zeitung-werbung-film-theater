@@ -39,15 +39,8 @@ blocks:
       - type: definition
         term: Kameraperspektive
         explanation: "Die Höhe, aus der die Kamera auf das Gezeigte blickt."
-      - type: table
-        caption: Fünf Perspektiven
-        header: [Perspektive, "Blick, kann wirken"]
-        rows:
-          - [Vogelperspektive, "senkrecht oder sehr steil von oben: verloren, klein"]
-          - [Aufsicht, "schräg von oben: unterlegen"]
-          - [Normalsicht, "auf Augenhöhe: nüchtern, gleich auf gleich"]
-          - [Untersicht, "schräg von unten: groß, mächtig"]
-          - [Froschperspektive, "vom Boden aus: riesig, bedrohlich"]
+      - type: text
+        text: "Von oben nach unten heißen die Höhen: Vogelperspektive, Aufsicht, Normalsicht (Augenhöhe), Untersicht und Froschperspektive."
       - type: single-choice
         id: kein-gesetz
         text: "Ein kleiner Hund ist in Untersicht gefilmt, er wedelt und bellt hell. Was passt?"
@@ -130,21 +123,20 @@ blocks:
           Mia führt Regie und fragt dich: „Ich brauche für drei Momente die Einstellung. Was schlägst du vor?“ (Szene
           ausgedacht)
 
-          1. Lia verliert das Spiel und schaut zur Siegerin auf.
-          2. Die Siegerin reckt jubelnd den Pokal.
-          3. Später setzen sich beide auf die Bank und reden.
+          1. Noor steht zum ersten Mal unten am Sprungturm und schaut hinauf.
+          2. Oben auf dem Brett zögert sie und blickt ins Wasser.
+          3. Später sitzen Noor und der Trainer nebeneinander am Beckenrand.
 
           Schreib Mia zu jedem Moment Größe und Perspektive und warum.
         points:
-          - text: "Moment 1: Ich wähle die Höhe so, dass man Lias Gefühl merkt, zum Beispiel Aufsicht auf Lia, weil sie dann klein wirken kann."
+          - text: "Moment 1: Ich zeige, wie hoch der Turm für Noor wirkt, zum Beispiel mit Untersicht auf den Turm und einer Totalen oder Halbtotalen."
             source: /kamera/perspektive/#regel
-          - text: "Moment 2: Ich kann begründen, warum die Siegerin zum Beispiel in Untersicht groß wirken kann."
+          - text: "Moment 2: Ich wähle eine Perspektive, die ihre Angst zeigen kann, etwa Vogelperspektive oder Aufsicht von oben auf Noor oder das Wasser, und begründe es."
             source: /kamera/perspektive/#regel
-          - text: "Moment 3: Ich wähle Normalsicht, weil beide nun auf gleicher Höhe reden."
+          - text: "Moment 3: Ich wähle Normalsicht, weil beide jetzt ruhig auf gleicher Höhe sitzen."
             source: /kamera/perspektive/#regel
-          - text: "Zu jedem Moment nenne ich eine Größe, mit der man das Wichtige sieht, etwa Nah für die Gesichter beim Gespräch."
+          - text: "Zu jedem Moment nenne ich eine Größe, mit der man das Wichtige sieht, etwa Nah oder Groß, wenn man Noors Gesicht lesen soll."
             source: /kamera/einstellungsgroessen/#regel
         solution: |
-          „1: Nah, Aufsicht. Lia kann klein und enttäuscht wirken. 2: Halbtotale mit Pokal, Untersicht. Die Siegerin
-          kann groß und stolz wirken. 3: Halbnah, Normalsicht: Die beiden sind jetzt gleich auf gleich, und man sieht
-          ihre Gesten.“
+          „1: Halbtotale, Untersicht am Turm hoch. Er kann riesig wirken. 2: Nah auf Noor, Aufsicht von oben. Sie kann
+          klein und ängstlich wirken. 3: Halbnah, Normalsicht. Die beiden reden gleich auf gleich.“

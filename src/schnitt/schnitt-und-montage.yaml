@@ -37,9 +37,13 @@ blocks:
     blocks:
       - type: text
         text: |
-          Wie ihr Bilder verbindet und in welcher Folge, heißt **Montage**. Dabei entscheidet ihr zwei verschiedene
-          Dinge. Erstens den **Übergang** von einem Bild zum nächsten: hart oder weich. Zweitens, was die **Folge** der
+          Beim Teller und beim Gesicht hast du einen Zusammenhang gesehen, den kein Bild allein zeigt. Er entsteht, weil du
+          das zweite Bild als Antwort auf das erste verstehst. Wer die Bilder ordnet, entscheidet also mit, was du
+          denkst. Dabei trifft man zwei verschiedene Entscheidungen. Erstens den **Übergang** von einem Bild zum nächsten: hart oder weich. Zweitens, was die **Folge** der
           Bilder erzählt.
+      - type: definition
+        term: Einstellung
+        explanation: "Ein Stück Film, das ohne Unterbrechung aufgenommen und gezeigt wird."
       - type: definition
         term: Montage
         explanation: "Das Verbinden der Einstellungen zu einer Folge."
@@ -49,6 +53,8 @@ blocks:
       - type: definition
         term: Überblendung
         explanation: "Ein Bild geht weich in das nächste über; kurz sieht man beide. Sie ist ein Übergang wie der Schnitt."
+      - type: text
+        text: "Ein Schnitt ist der gewöhnliche Übergang und wirkt direkt. Eine Überblendung fällt auf und kann zeigen, dass Zeit vergangen ist oder dass jemand sich erinnert."
       - type: single-choice
         id: ueberblendung-schnitt
         text: "Zwei Bilder liegen kurz übereinander, dann ist nur noch das zweite da. Was ist das?"
@@ -63,9 +69,23 @@ blocks:
             correct: true
             info: "Die Bilder gehen ineinander über."
         explanation: "Bei der Überblendung sind für einen Moment zwei Bilder sichtbar."
+      - type: single-choice
+        id: warum-ueberblendung
+        text: "Eine alte Frau betrachtet ein Foto. Das Bild geht weich in ein Kinderzimmer von früher über. Warum passt hier eine Überblendung?"
+        options:
+          - text: "Sie kann zeigen, dass die Frau sich an früher erinnert."
+            correct: true
+            info: "Der weiche Übergang verbindet das Foto mit dem Bild von damals."
+          - text: "Sie zeigt, dass die Frau und das Zimmer im selben Raum sind."
+            correct: false
+            info: "Das Zimmer stammt aus einer anderen Zeit, nicht aus demselben Raum."
+          - text: "Sie zeigt, dass zwei Menschen abwechselnd miteinander reden."
+            correct: false
+            info: "Ein Gespräch zeigt man mit Schuss und Gegenschuss, und hier redet niemand."
+        explanation: "Der Übergang kann selbst etwas erzählen."
       - type: text
         text: |
-          Auf dieser Ebene geht es nur um den Übergang. Was eine Folge erzählt, ist die zweite Entscheidung. Sie besteht
+          Schnitt und Überblendung sagen, wie ein Bild ins nächste geht. Was eine Folge erzählt, ist die zweite Entscheidung. Sie besteht
           meist aus mehreren Schnitten.
       - type: definition
         term: Parallelmontage

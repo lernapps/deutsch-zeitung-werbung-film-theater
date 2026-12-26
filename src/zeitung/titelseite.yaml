@@ -51,6 +51,9 @@ blocks:
         term: Zeitungskopf
         explanation: "Der Name der Zeitung ganz oben, oft mit Datum oder Ausgabe."
       - type: definition
+        term: Aufmacher
+        explanation: "Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile."
+      - type: definition
         term: Schlagzeile
         explanation: "Die große Überschrift, die den Blick anzieht. Sie ist nur die Überschrift, der Aufmacher ist der ganze Text."
       - type: definition
@@ -121,9 +124,6 @@ blocks:
         text: |
           Den größten Platz bekommt nur eine Meldung. Die Redaktion fragt dafür: Ist sie neu? Wen betrifft sie, und wie
           viele? Müssen die Leser etwas tun? Was klein und unten steht, wirkt weniger wichtig, auch wenn es wahr ist.
-      - type: definition
-        term: Aufmacher
-        explanation: "Der wichtigste Text der Titelseite, meist oben und mit der größten Schlagzeile."
       - type: single-choice
         id: aufmacher
         text: Welche Meldung sollte der Aufmacher der nächsten Ausgabe sein?

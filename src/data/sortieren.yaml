@@ -38,6 +38,8 @@
               { "name": "firma", "werte": "Die Möbelfabrik Hartholz|Die Gärtnerei Sonnenblatt" },
               { "name": "zahl", "werte": "40|60|120" },
             ],
+          "auch": "lokales",
+          "grenzfall": "Arbeitsplätze sind Wirtschaft, und wenn die Firma hier ist, passt auch Lokales.",
         },
         {
           "id": "wi2",
@@ -53,10 +55,12 @@
           "hinweis": "Was haben die Genannten gemacht?",
           "woerter":
             [
-              { "name": "team", "werte": "Die Mädchenmannschaft|Der TSV Lindenfeld|Die 8b" },
+              { "name": "team", "werte": "Die Volleyball-AG|Der TSV Lindenfeld|Das Team Blitz" },
               { "name": "ergebnis", "werte": "3 : 1|2 : 0|4 : 2" },
-              { "name": "gegner", "werte": "Grünberg|Ebersbach|die 8a" },
+              { "name": "gegner", "werte": "Grünberg|Ebersbach|die Schulauswahl" },
             ],
+          "auch": "lokales",
+          "grenzfall": "Ein Wettkampf (Sport), bei dem auch jemand von hier dabei sein kann (Lokales).",
         },
         {
           "id": "sp2",
@@ -119,8 +123,8 @@
           "fach": "lokales",
           "hinweis": "Wer entscheidet hier, worüber und wo?",
           "woerter": [{ "name": "ort", "werte": "Lindenfeld|Grünberg|Ebersbach" }],
-          "auch": "politik",
-          "grenzfall": "Es betrifft den Ort (Lokales) und ist zugleich eine Entscheidung des Stadtrats (Politik).",
+          "auch": "politik, sport",
+          "grenzfall": "Es betrifft den Ort (Lokales), der Stadtrat entscheidet (Politik) und es geht um eine Sporthalle (Sport).",
         },
         {
           "id": "g2",
@@ -145,8 +149,8 @@
           "text": "Eintritt ins Stadion wird teurer",
           "fach": "wirtschaft",
           "hinweis": "Was ändert sich: das Spiel oder etwas anderes?",
-          "auch": "sport",
-          "grenzfall": "Es geht um Geld (Wirtschaft), rund um den Sport.",
+          "auch": "sport, lokales",
+          "grenzfall": "Es geht um Geld (Wirtschaft) rund um den Sport, vielleicht an unserem Ort.",
         },
         {
           "id": "n2",
@@ -214,10 +218,10 @@
         {
           "id": "su3",
           "text": "Keiner schreibt schöner als der Tintenfrosch.",
-          "fach": "superlativ",
+          "fach": "vergleich",
           "hinweis": "Lies den Satz laut. Was fällt an den Wörtern auf: ihr Klang, ein Bild, ihre Form oder eine Bitte?",
-          "auch": "vergleich",
-          "grenzfall": "„schöner als“ vergleicht, und zusammen mit „Keiner“ heißt es: Er ist der schönste.",
+          "auch": "superlativ",
+          "grenzfall": "„schöner als“ vergleicht. Zusammen mit „Keiner“ wirkt der Satz wie ein Superlativ: Er soll der schönste sein.",
         },
         {
           "id": "vg1",
@@ -342,21 +346,21 @@
       [
         {
           "id": "sn1",
-          "text": "{wer}s Hand an der Klinke. Ohne Übergang ist sofort die Straße zu sehen.",
+          "text": "{wer}s Hand an der Klinke, dann die Straße. Kein Augenblick zeigt beides.",
           "fach": "schnitt",
           "hinweis": "Stell dir die beiden Bilder vor: Was sieht man genau in dem Moment, in dem das eine zum anderen wird?",
           "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
         },
         {
           "id": "sn2",
-          "text": "Ein Teller fällt. Auf einen Schlag füllt {wer}s erschrockenes Gesicht das Bild.",
+          "text": "Ein Teller fällt, dann {wer}s Gesicht. Die beiden Bilder liegen nirgends übereinander.",
           "fach": "schnitt",
           "hinweis": "Stell dir die beiden Bilder vor: Was sieht man genau in dem Moment, in dem das eine zum anderen wird?",
           "woerter": [{ "name": "wer", "werte": "Lea|Tim|Aylin|Ben" }],
         },
         {
           "id": "sn3",
-          "text": "Die Schulglocke. Mit einem Mal sieht man den leeren Hof.",
+          "text": "Die Schulglocke, dann der leere Hof. Der Wechsel passiert in einem einzigen Augenblick.",
           "fach": "schnitt",
           "hinweis": "Stell dir die beiden Bilder vor: Was sieht man genau in dem Moment, in dem das eine zum anderen wird?",
         },
@@ -589,7 +593,7 @@
       [
         { "id": "rede", "name": "bleibt als Figurenrede" },
         { "id": "regie", "name": "wird zur Regieanweisung" },
-        { "id": "zeigen", "name": "Gedanke: muss neu gestaltet werden" },
+        { "id": "zeigen", "name": "muss neu gestaltet werden" },
       ],
     "karten":
       [
@@ -632,19 +636,19 @@
       [
         {
           "id": "v1",
-          "text": "Aussehen: im Buch ein dicker Zopf, im Film eine gelbe Regenjacke.",
+          "text": "Aussehen: im Buch ein dicker Zopf, im Film kurze Haare.",
           "fach": "neben",
           "hinweis": "Vergleiche Buch und Film: Handelt Jonna dadurch anders, oder passiert etwas anderes?",
         },
         {
           "id": "v2",
-          "text": "Eigenschaften: im Buch vorsichtig, im Film mutig.",
+          "text": "Verhalten: im Buch wartet sie, bis sie mehr weiß, im Film rudert sie sogar bei Gewitter los.",
           "fach": "wichtig",
           "hinweis": "Vergleiche Buch und Film: Handelt Jonna dadurch anders, oder passiert etwas anderes?",
         },
         {
           "id": "v3",
-          "text": "Wünsche: im Buch will sie wissen, was ihr Opa gesucht hat, im Film will sie die Briefe allein lesen.",
+          "text": "Nachbarin: im Buch erzählt sie Jonna, wo der Opa suchte, im Film kommt sie nicht vor.",
           "fach": "wichtig",
           "hinweis": "Vergleiche Buch und Film: Handelt Jonna dadurch anders, oder passiert etwas anderes?",
         },

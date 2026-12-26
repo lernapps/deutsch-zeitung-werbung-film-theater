@@ -45,6 +45,9 @@ Vorbild: Kapitel „Wandel“ in lernapps/deutsch-sprache-und-wirkung. Jede Inha
    2 bis 4 Kontrollpunkte nennen den Inhalt, der an diesem Material drinstehen muss; die Musterlösung erfüllt genau
    diese Punkte.
 
+- Rückmeldungen der Komponenten (Vorlagen in den Seiten) stellen eine Probefrage; sie setzen nicht den `grund` aus den
+  Daten ein, weil er die Lösung nennt.
+- Keine Klassen wie „8b“ in Texten: AG, Team oder Schülerin statt Klassenbezeichnung.
 - Wiederholungen (`das-brauchst-du`) beginnen mit einem Satz zum Wozu.
 - Geschichte: Die Klasse macht eine Medienwoche. Alle Orte, Personen, Zeitungen, Marken, Produkte und Filme sind
   erfunden.

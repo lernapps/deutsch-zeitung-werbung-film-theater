@@ -103,7 +103,7 @@ blocks:
     title: Dasselbe Bild, andere Musik
     blocks:
       - type: text
-        text: "Eine Figur geht allein über den leeren Hof. Einmal hörst du leise, langsame Musik, einmal fröhliche, schnelle."
+        text: "Eine Figur geht allein über den leeren Hof. Stell dir dasselbe Bild mit verschiedener Musik vor."
       - type: single-choice
         id: zweimal-musik
         text: "Zuerst läuft leise, langsame Musik. Welche Deutung legt das am ehesten nahe?"
@@ -155,5 +155,5 @@ blocks:
         solution: |
           „1. Halbnah: Sami steht im Halbdunkel. Ton: Stimmen von der Bühne aus dem Off. Schnitt. 2. Detail: das brummende
           Handy, ‚Du bist gleich dran!‘ (Ton im Bild). Schnitt, weil er sofort reagiert. 3. Halbtotale: Sami läuft, Ton:
-          Schritte im Bild, Musik aus dem Off. Überblendung. 4. Nah: Sami im Licht. Es ist plötzlich still. Die Stille
+          Schritte im Bild, Musik aus dem Off. Schnitt, weil er ohne Pause auf der Bühne ankommt. 4. Nah: Sami im Licht. Es ist plötzlich still. Die Stille
           lässt die Zuschauer mit ihm warten: Was passiert jetzt?“

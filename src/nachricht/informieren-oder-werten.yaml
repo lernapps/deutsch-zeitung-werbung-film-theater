@@ -10,7 +10,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Eure Klasse macht eine Medienwoche und schreibt die Schülerzeitung „Pausenfunk“. Wer liest, will wissen: Ist das
+      Du weißt, dass Texte informieren oder überzeugen können. In der Medienwoche schreibt eure Klasse die Schülerzeitung „Pausenfunk“. Wer liest, will wissen: Ist das
       so passiert, oder findet das nur jemand? Wenn du beides in deinen Texten vermischst, halten Leute deine Meinung
       für eine Tatsache. Und wenn du es in fremden Texten nicht erkennst, übernimmst du eine Meinung, ohne es zu merken.
   - type: section
@@ -58,7 +58,7 @@ blocks:
           haben. Würde jeder den Satz genauso sagen? Dann informiert er. Sagt ihn nur, wer es so sieht, dann wertet er.
 
           Verraten wird eine Wertung oft durch ein wertendes Adjektiv (ein **kluger** Plan), durch Wörter wie
-          **endlich**, **leider** oder **zum Glück**, durch eine Übertreibung (die **beste** Idee des Jahres), durch eine
+          **endlich**, **leider** oder **zum Glück**, durch eine Übertreibung (die **beste** Idee des Jahres, eine höchste Steigerung), durch eine
           Aufforderung (**Kommt alle!**) oder durch einen Satz, der sagt, was sein **sollte**. Diese Wörter sind aber nur
           Hinweise. Nicht jedes Adjektiv wertet: Dass ein Radweg **neu** und **800 Meter lang** ist, kann jeder
           nachprüfen. Auch ein Superlativ kann informieren, etwa „der **längste** Fluss“, denn man kann messen. Und wer
@@ -238,10 +238,10 @@ blocks:
             source: /nachricht/informieren-oder-werten/#regel
           - text: "Gestrichen sind „tolle“, „zum Glück“, „Endlich“ und der Satz vom Wahnsinnsspiel, denn das zeigt nur, wie Milan das Spiel findet."
             source: /nachricht/informieren-oder-werten/#regel
-          - text: "Den Satz mit dem Trainer habe ich behalten dürfen, aber so, dass man sieht, dass er das meint. Dass er es gesagt hat, kann man nachprüfen."
+          - text: "Den Satz mit dem Trainer habe ich behalten, und man sieht, dass das seine Meinung ist. Dass er es gesagt hat, kann man nachprüfen."
             source: /nachricht/informieren-oder-werten/#regel
         solution: |
-          „Die Fußballmannschaft unserer Schule hat am Freitag auf dem Sportplatz am Mühlweg 3 zu 1 gegen die Schule aus
+          „Die Mannschaft unserer Schule hat am Freitag auf dem Sportplatz am Mühlweg 3 zu 1 gegen die Schule aus
           Grünberg gewonnen. Der Grünberger Trainer meinte, sein Team habe unglücklich verloren.“
 
           „Ich habe ‚tolle‘, ‚zum Glück‘, ‚Endlich‘ und den letzten Satz gestrichen, weil sie nur sagen, wie du das Spiel

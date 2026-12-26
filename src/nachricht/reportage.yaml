@@ -1,5 +1,5 @@
 title: Reportage
-description: "Eine Reportage an ihren Merkmalen erkennen und drei Texte zum selben Ereignis auf den Regler legen."
+description: "Eine Reportage an ihren Merkmalen erkennen und von Nachricht und Kommentar unterscheiden."
 competencies: [reportage]
 scope: |
   Eine Reportage berichtet über ein wirkliches Ereignis so, dass man es miterlebt: Sie beginnt oft mit einer Szene,
@@ -8,7 +8,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du kennst jetzt die Nachricht, die berichtet, und den Kommentar, der urteilt. Stell dir vor, deine Klasse hat im
+      Du kennst jetzt die Nachricht, die berichtet, und den Kommentar, der urteilt. Stell dir vor, deine AG hat im
       Schulgarten geerntet und die Leser des „Pausenfunks“ waren nicht dabei. „40 Kilo Kartoffeln“ sagt ihnen, wie viel
       es war, aber nicht, wie der Morgen war. Dafür gibt es eine dritte Art von Text.
   - type: section
@@ -16,13 +16,13 @@ blocks:
     title: Ein Ereignis, zwei Texte
     blocks:
       - type: text
-        text: "Die Klasse 8b hat Kartoffeln geerntet. Lies beide Texte und frag dich: Wo wärst du lieber dabei gewesen, und woran liegt das?"
+        text: "Die Garten-AG hat Kartoffeln geerntet. Lies beide Texte und frag dich: Wo wärst du lieber dabei gewesen, und woran liegt das?"
       - type: example
         title: Text A
         blocks:
           - type: text
             text:
-              "Die Klasse 8b hat am Freitag im Schulgarten 40 Kilogramm Kartoffeln geerntet. Sie hatte die Knollen im April
+              "Die Garten-AG hat am Freitag im Schulgarten 40 Kilogramm Kartoffeln geerntet. Sie hatte die Knollen im April
               gesetzt."
       - type: example
         title: Text B
@@ -119,8 +119,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
-            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ Frag dich: Was erfährst du darin, und wozu steht so etwas im Text?"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ Frag dich: Trifft das nur auf eine der beiden Textsorten zu oder auf beide?"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
@@ -159,8 +159,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
-            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ Frag dich: Was erfährst du darin, und wozu steht so etwas im Text?"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ Frag dich: Trifft das nur auf eine der beiden Textsorten zu oder auf beide?"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
@@ -191,11 +191,11 @@ blocks:
         task: |
           Du warst beim Sportfest, die Leser des „Pausenfunks“ nicht. In deinem Notizblock steht (ausgedacht):
 
-          - Staffellauf der 6b, Sandbahn hinter der Turnhalle, Freitagvormittag
+          - Staffellauf von Team Blitz, Sandbahn hinter der Turnhalle, Freitagvormittag
           - Sand knirscht, jemand ruft „Lauf, Lina, lauf!“
           - Emre drückt Lina den Stab in die Hand, seine Hände sind nass
           - die Uhr zeigt am Ziel 1:58
-          - Die 6b läuft besser als alle anderen Klassen der Welt
+          - Team Blitz läuft besser als alle anderen Teams der Welt
 
           Schreib den Anfang einer Reportage (drei bis vier Sätze), damit die Leser sich die Szene vorstellen können.
         points:
@@ -203,8 +203,8 @@ blocks:
             source: /nachricht/reportage/#regel
           - text: "Man kann etwas fühlen oder hören: die nassen Hände, den knirschenden Sand oder den Ruf in wörtlicher Rede."
             source: /nachricht/reportage/#regel
-          - text: "Die Notiz „besser als alle anderen Klassen der Welt“ steht nicht als meine Aussage im Text. Das kann keiner nachprüfen, es wäre eine Wertung."
+          - text: "Die Notiz „besser als alle anderen Teams der Welt“ steht nicht als meine Aussage im Text. Das kann keiner nachprüfen, es wäre eine Wertung."
             source: /nachricht/reportage/#regel
         solution: |
           „Emres Hände sind nass, als er Lina den Stab hineindrückt. Unter ihren Schuhen knirscht der Sand hinter der
-          Turnhalle, und vom Rand ruft jemand: ‚Lauf, Lina, lauf!‘ Wenige Augenblicke später zeigt die Uhr am Ziel 1:58.“
+          Turnhalle, und vom Rand ruft jemand: ‚Lauf, Lina, lauf!‘ Am Ziel zeigt die Uhr 1:58.“

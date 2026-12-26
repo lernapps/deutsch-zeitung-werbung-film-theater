@@ -133,13 +133,13 @@ blocks:
         id: welcher-monolog
         text: Drei Ausschnitte. Welcher ist ein Monolog?
         options:
-          - text: "MIA: Wo warst du? JONAS: Im Keller, ganz allein."
+          - text: "MIA: Wo warst du so lange? JONAS: Im Keller, ganz allein, eine Stunde."
             correct: false
             info: "Hier antwortet jemand: Das ist ein Dialog."
-          - text: "MIA (allein, sieht auf den Schlüssel): Wenn ich aufschließe, weiß ich es. Will ich das?"
+          - text: "MIA (sieht auf den Schlüssel): Wenn ich aufschließe, weiß ich es. Will ich das?"
             correct: true
             info: Niemand antwortet, Mia spricht ihre Gedanken aus.
-          - text: (JONAS kommt herein. MIA versteckt schnell den Schlüssel.)
+          - text: "(JONAS kommt herein. MIA versteckt schnell den Schlüssel in der Tasche.)"
             correct: false
             info: "Hier spricht niemand: Das ist eine Regieanweisung."
         explanation: Im Monolog spricht eine Figur allein.
@@ -181,6 +181,8 @@ blocks:
           year: 1804
         source: https://projekt-gutenberg.org/authors/friedrich-schiller/books/friedrich-schiller-wilhelm-tell/chapter/15
         licence: gemeinfrei
+      - type: text
+        text: "Worthilfen: „Vollend ich’s“ heißt „bringe ich es zu Ende“, „erlangen“ heißt hier „erreichen“, „wehret“ heißt „hindert“."
       - type: single-choice
         id: monolog
         text: Warum ist das ein Monolog?

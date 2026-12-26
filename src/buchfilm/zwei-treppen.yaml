@@ -25,10 +25,38 @@ blocks:
           - text: Ein weggelassenes Gefühl, weil niemand „Angst“ sagt.
             correct: false
             info: "Das Gefühl ist da, nur ohne das Wort."
-          - text: Dasselbe, gezeigt statt erzählt.
+          - text: "Nichts Neues: dieselbe Angst, gezeigt statt erzählt."
             correct: true
             info: "Der Film übersetzt Gefühle oft in sichtbare Zeichen."
         explanation: "Ein Film zeigt Gedanken oft mit Gesicht, Gesten, Musik oder Stimme aus dem Off."
+  - type: section
+    id: regel
+    title: Vier Arten von Unterschied
+    blocks:
+      - type: text
+        text: |
+          Ein Buch erzählt mit Sätzen, ein Film zeigt Bilder und lässt Töne hören. Deshalb ist nicht jeder Unterschied im
+          Wortlaut ein Unterschied in der Geschichte: Jonnas zitternde Hände sind dieselbe Angst, nur gezeigt. Für jeden
+          Schritt der Handlung fragst du, ob der Film dasselbe Ereignis zeigt. Dann ist er **gleich**, auch wenn er anders
+          erzählt wird. Passiert es, aber ein wichtiger Teil ist anders (wer dabei ist, wo oder wie es geschieht), ist er
+          **verändert**. Fehlt es im Film, ist er **weggelassen**, steht es nur im Film, ist er **hinzugefügt**.
+
+          **Merke: Such erst den Partner im Buch, und frag dann, ob wirklich etwas anderes passiert.**
+      - type: text
+        text: "Wie ein Film zeigen kann, was in einer Figur vorgeht, probierst du gleich aus."
+      - type: matching
+        id: gedanken-zeigen
+        text: "Das Buch erzählt, was in Jonna vorgeht. Womit kann der Film das zeigen? Ordne zu."
+        pairs:
+          - left: „Jonna schämt sich.“
+            right: "Geste: Sie zieht die Kapuze tief ins Gesicht."
+          - left: „Jonna ist traurig.“
+            right: "Musik: leise, langsame Klänge, während sie still dasitzt."
+          - left: „Jonna überlegt, ob sie es sagt.“
+            right: "Groß: Der Mund geht auf und wieder zu."
+          - left: „Jonna fällt ein, was sie gestern gehört hat.“
+            right: "Off: Man hört eine Stimme, deren Sprecherin nicht zu sehen ist."
+        explanation: "Der Film braucht Bilder und Töne für das, was das Buch in Worte fasst."
   - type: section
     id: buch
     title: Die Treppe des Buchs
@@ -45,7 +73,7 @@ blocks:
               auf den ruhigen See. Sie findet eine Blechdose mit Briefen. Zu Hause zeigt sie die Briefe ihrem Bruder."
       - type: text
         text:
-          "In der Medienwoche hat die Klasse zwei erfundene Bücher verfilmt. Eine **Handlungstreppe** zeigt die Schritte der
+          "Zum Vergleichen hilft, die Handlung als Treppe aufzubauen. Eine **Handlungstreppe** zeigt die Schritte der
           Handlung nacheinander, Stufe für Stufe. Der **Höhepunkt** ist der Schritt, bei dem am meisten auf dem Spiel
           steht und noch ungewiss ist, wie es ausgeht. Ordne die Schritte aus „Der Kompass“."
       - type: vue-component
@@ -72,7 +100,7 @@ blocks:
             lehre: Lehre
             gelegt: Schritt gelegt.
             zurueck: Schritt zurückgelegt.
-            falschFolge: "„{schritt}“ liegt noch falsch. {grund}"
+            falschFolge: "„{schritt}“ liegt noch falsch. Was muss vorher passiert sein, damit dieser Schritt möglich ist?"
             falschHoehepunkt: "„{schritt}“ ist nicht der Höhepunkt. {grund}"
             falschFuss: "{was} stimmt noch nicht."
             falschLehre: "{lehre}: {grund}"
@@ -80,26 +108,6 @@ blocks:
         examples:
           accepted: [{ answer: { "folge": ["a", "b", "c", "d", "e"], "hoehepunkt": "d" }, seed: 1 }]
           rejected: [{ answer: { "folge": ["b", "a", "c", "d", "e"], "hoehepunkt": "d" }, seed: 1 }]
-  - type: section
-    id: regel
-    title: Vier Arten von Unterschied
-    blocks:
-      - type: table
-        caption: So vergleichst du Ereignis für Ereignis
-        header: [Art, Was passiert]
-        rows:
-          - [gleich, "das Ereignis bleibt, auch wenn es anders erzählt wird"]
-          - [verändert, "das Ereignis bleibt, ein wichtiger Teil ist anders"]
-          - [weggelassen, "es fehlt im Film"]
-          - [hinzugefügt, "es steht nur im Film"]
-      - type: text
-        text: |
-          Ein Buch erzählt mit Sätzen, ein Film zeigt Bilder und lässt Töne hören. Deshalb ist nicht jeder Unterschied im
-          Wortlaut ein Unterschied in der Geschichte. Die Filmszenen bilden eine zweite Treppe neben der des Buchs, und
-          für jeden Schritt fragst du, ob sein Partner dasselbe Ereignis ist. Passiert dasselbe, aber ein Teil ist anders
-          (wer dabei ist, wo oder wie es geschieht), dann heißt das **verändert**.
-
-          **Merke: Such erst den Partner im Buch, und frag dann, ob wirklich etwas anderes passiert.**
   - type: section
     id: uebung
     title: Buch und Film Schritt für Schritt
@@ -160,9 +168,9 @@ blocks:
           Noemi lachte nicht. Sie gab ihm ihre Laterne und ging neben ihm bis zur alten Brücke. Dort erzählte sie, dass sie
           früher auch Angst gehabt hatte.“
 
-          **Filmszene:** Totale: Juri steht allein am Waldrand, der Mund öffnet sich und schließt sich wieder. Stille. Nah:
-          Noemi sieht seine zitternden Hände, nimmt die Laterne und drückt sie ihm in die Hand. Schnitt. Detail: die alte
-          Brücke. Die beiden gehen nebeneinander, man hört nur Schritte und eine leise Melodie.
+          **Filmszene:** Totale: Juri steht allein am Waldrand. Groß: Sein Mund öffnet sich und schließt sich wieder. Stille. Detail:
+          seine zitternden Hände. Noemi sieht sie, nimmt die Laterne und drückt sie ihm in die Hand. Schnitt. Totale: die alte
+          Brücke, die beiden gehen nebeneinander, man hört nur Schritte und eine leise Melodie.
 
           Schreib für die Filmklub-Zeitung vier bis sechs Sätze: Was macht der Film anders, was zeigt er nur anders, und was
           bewirkt das?

@@ -47,8 +47,8 @@ blocks:
       - type: text
         text: |
           Eine Anzeige mischt zwei Dinge. Die **Angaben**, etwa Saftanteil, Menge und Preis, kannst du messen oder
-          nachschauen. Alles andere soll **wirken**: ein großer Name, ein kurzer Spruch, ein lachendes Gesicht, ein roter
-          Knopf mit „Greif zu!“. Das ist nicht gelogen, denn es behauptet meist gar nichts, was man prüfen könnte. Es soll
+          nachschauen. Alles andere soll **wirken**: ein großer Name, ein kurzer Spruch, eine Werbefigur wie die lachende Birne, ein roter
+          Knopf mit „Hol sie dir!“. Das ist nicht gelogen, denn es behauptet meist gar nichts, was man prüfen könnte. Es soll
           dich aber dazu bringen, hinzusehen, dir etwas zu merken und zu kaufen.
       - type: definition
         term: Slogan
@@ -96,7 +96,7 @@ blocks:
       - type: text
         text: |
           Wirken sollen auch die Wörter. Ein **Vergleich** stellt etwas mit „wie“ oder „als“ neben etwas anderes („frisch
-          wie ein Bach“), eine **Metapher** nennt etwas, was es gar nicht ist („ein Sommer in der Flasche“). Beide setzen
+          wie ein Bach“), eine **Metapher** sagt eine Sache für eine andere („ein Sommer in der Flasche“). Beide setzen
           ein Bild in deinen Kopf. Eine **Aufforderung** („Hol sie dir!“) sagt dir, was du tun sollst. Ein **Reim**
           („Trink die Birne, kühl die Stirne“) klingt nach und bleibt hängen. **Englische Wörter** („so fresh“) sollen
           modern wirken. Und dann gibt es noch diese drei:
@@ -174,6 +174,6 @@ blocks:
           - text: "Ich habe etwas genannt, das auf dem Plakat fehlt, etwa was in den Keksen ist oder wie groß sie sind."
             source: /werbung/anzeige/#regel
         solution: |
-          „Prüfen kannst du nur, dass es 8 Stück für 2,49 Euro sind. ‚Stark wie ein Tiger‘ ist ein Vergleich und soll dich
+          „Mich überzeugt es noch nicht. Prüfen kannst du nur, dass es 8 Stück für 2,49 Euro sind. ‚Stark wie ein Tiger‘ ist ein Vergleich und soll dich
           an Kraft denken lassen, obwohl ein Keks dich nicht stärker macht. ‚Die leckersten der Welt‘ ist ein Superlativ,
           den niemand prüfen kann. Schau erst auf die Packung, wie groß die Taler sind und was drin ist.“

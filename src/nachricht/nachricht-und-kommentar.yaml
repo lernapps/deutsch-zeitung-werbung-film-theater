@@ -35,13 +35,13 @@ blocks:
             text: |
               **Die Linie 7 muss bleiben**
 
-              *Von Jana Roth, Klasse 9a*
+              *Von Jana Roth, Schülerin*
 
               Die Verkehrsbetriebe wollen die Linie 7 einstellen. Das ist ein schwerer Fehler. Denn wer außerhalb wohnt,
               kommt sonst nicht mehr zum Schwimmen.
       - type: single-choice
         id: welcher-kommentar
-        text: Welcher Text ist der Kommentar, und woran erkennst du das am sichersten?
+        text: In welchem Text urteilt jemand selbst, und woran erkennst du das am sichersten?
         options:
           - text: "Text A, weil er mit einer Zahl eine Meinung beweisen will."
             correct: false
@@ -111,7 +111,7 @@ blocks:
           - text: Ja, denn wer wertet, lässt die Tatsachen weg, die nicht passen.
             correct: false
             info: Ein Kommentar braucht Tatsachen als Grund. Eine Meinung ist keine Lüge.
-          - text: Nein, er zeigt offen eine Meinung, und die Tatsachen darin müssen trotzdem stimmen.
+          - text: Nein, er zeigt offen eine Meinung, die Tatsachen bleiben wahr.
             correct: true
             info: Der Kommentar urteilt und begründet. Erfundene Tatsachen wären auch dort falsch.
           - text: Nein, denn ein Kommentar wertet nicht, er erklärt die Lage.
@@ -139,8 +139,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
-            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ Frag dich: Was erfährst du darin, und wozu steht so etwas im Text?"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ Frag dich: Trifft das nur auf eine der beiden Textsorten zu oder auf beide?"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
@@ -177,8 +177,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
-            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ Frag dich: Was erfährst du darin, und wozu steht so etwas im Text?"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ Frag dich: Trifft das nur auf eine der beiden Textsorten zu oder auf beide?"
             unbeantwortet: Lege zuerst jede Karte auf ein Feld.
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
@@ -200,3 +200,27 @@ blocks:
                 ordnung: nachricht
                 gruende: kommentar
               seed: 1
+  - type: section
+    id: selbst
+    title: Aus Bericht wird Kommentar
+    blocks:
+      - type: open-task
+        id: eigener-kommentar
+        task: |
+          Die Redakteurin Ida schreibt dir: „Wir haben nur diese Nachricht (ausgedacht). Schreib uns einen kurzen
+          Kommentar dazu, drei bis vier Sätze.“
+
+          „Die Schulbücherei ist ab Februar in der großen Pause geschlossen. Das hat die Schule am Dienstag mitgeteilt.
+          Eine Aufsicht fehlt.“
+        points:
+          - text: "Ich sage klar, was ich von der Schließung halte, zum Beispiel dass sie ein Fehler ist oder verständlich."
+            source: /nachricht/nachricht-und-kommentar/#regel
+          - text: "Ich begründe mein Urteil mit etwas, das zur Bücherei passt, etwa wer sie in der Pause braucht oder dass keine Aufsicht da ist."
+            source: /nachricht/nachricht-und-kommentar/#regel
+          - text: "Die Tatsachen stimmen mit der Nachricht überein: ab Februar, große Pause, Aufsicht fehlt."
+            source: /nachricht/nachricht-und-kommentar/#regel
+        solution: |
+          *Von Ida (ausgedacht)*
+
+          „Dass die Bücherei ab Februar in der großen Pause zubleibt, ist ein Fehler. Viele haben zu Hause keinen ruhigen
+          Platz zum Lesen. Wenn eine Aufsicht fehlt, sollte die Schule jemanden suchen, statt die Tür zuzusperren.“

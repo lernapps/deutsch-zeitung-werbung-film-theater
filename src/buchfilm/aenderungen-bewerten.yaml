@@ -10,6 +10,19 @@ blocks:
       Du kannst jetzt sagen, was ein Film verändert. Die nächste Frage stellt sich sofort, wenn ihr über den Film
       streitet: Ist das gut so? „Gefällt mir“ überzeugt niemanden. Wer sagt, **was** anders ist und **was das bewirkt**,
       kann über einen Film diskutieren, ohne nur laut zu sein.
+  # reading-text
+  - type: example
+    title: "Zum Nachlesen: „Der Kompass“ im Buch und im Film"
+    blocks:
+      - type: text
+        text: |
+          **Buch:** Jonna findet den Kompass ihres Opas. Sie überlegt lange, ob sie es ihrem Bruder sagt, und schweigt. Die
+          Nachbarin erzählt ihr, dass der Opa damit am See suchte. Jonna rudert allein auf den ruhigen See und findet eine
+          Blechdose mit Briefen. Zu Hause zeigt sie die Briefe ihrem Bruder.
+
+          **Film:** Jonna hebt den Kompass aus einer Kiste. Abends will sie den Bruder rufen und lässt es. Ein Reiher fliegt
+          über den See. Jonna rudert bei Gewitter und zieht die Dose aus dem Wasser. Sie liest die Briefe allein am Steg.
+          Eine Nachbarin kommt nicht vor.
   - type: section
     id: einstieg
     title: Zwei Urteile
@@ -45,35 +58,24 @@ blocks:
           Kim nennt ein Urteil und prüft die Änderung nicht einmal: Auch im Buch rudert Jonna allein. Arda nennt die
           Änderung, sagt, was sie mit der Figur macht, und wägt ab. Ein begründetes Urteil hat also diese Teile: Änderung
           richtig beschreiben, Wirkung auf Figur, Handlung oder Spannung nennen, und auch sehen, was dagegen spricht.
+          Nicht jeder Unterschied wiegt gleich schwer: **Wichtig** ist er, wenn die Figur dadurch anders handelt oder die
+          Handlung anders läuft, sonst ist er eine **Nebensache**.
 
           **Merke: Erst prüfen, was wirklich anders ist, dann sagen, was es bewirkt.**
       - type: single-choice
         id: urteil
-        text: "Welches Urteil über die Änderung „Jonna liest die Briefe allein statt mit ihrem Bruder“ ist begründet?"
+        text: "Im Film kommt die Nachbarin nicht vor. Welches Urteil darüber ist begründet?"
         options:
-          - text: "Jonna wirkt selbstständiger, doch die Nähe zum Bruder geht verloren."
+          - text: "Der Film ist schlechter, weil ihm eine Figur aus dem Buch fehlt, die man beim Lesen kennt."
+            correct: false
+            info: "Das sagt nur, dass etwas fehlt, nicht was das bewirkt."
+          - text: "Die Handlung wird knapper, doch man erfährt nicht, wie Jonna darauf kommt, am See zu suchen."
             correct: true
             info: "Änderung und Wirkung stehen beide da, auch ein Verlust."
-          - text: "Der Film ist schlechter, weil er an dieser Stelle vom Buch abweicht."
+          - text: "Die Änderung ist gut, weil ein Film mit weniger Figuren beim Drehen deutlich leichter zu machen ist."
             correct: false
-            info: "Das sagt nur, dass er anders ist, nicht was das bewirkt."
-          - text: "Die Änderung ist gut, weil ein Steg am See ein schönes Bild ergibt."
-            correct: false
-            info: "Ein schönes Bild sagt nichts darüber, was sich an Jonna oder der Handlung ändert."
+            info: "Wie schwer der Dreh ist, sagt nichts über Handlung, Figur oder Spannung."
         explanation: "Ein begründetes Urteil verbindet die Änderung mit ihrer Wirkung."
-      - type: matching
-        id: gedanken-zeigen
-        text: "Das Buch erzählt, was in Jonna vorgeht. Womit kann der Film das zeigen? Ordne zu."
-        pairs:
-          - left: „Jonna schämt sich.“
-            right: "Geste: Sie zieht die Kapuze tief ins Gesicht."
-          - left: „Jonna vermisst den Opa.“
-            right: "Musik: leise Klänge, während sie ein altes Foto hält."
-          - left: „Jonna überlegt, ob sie es sagt.“
-            right: "Großaufnahme: Der Mund geht auf und wieder zu."
-          - left: „Jonna fällt ein, was die Nachbarin sagte.“
-            right: "Off: Man hört die Stimme der Nachbarin, sie ist nicht zu sehen."
-        explanation: "Der Film braucht Bilder und Töne für das, was das Buch in Worte fasst."
   - type: section
     id: figur
     title: Eine Figur, zwei Karten
@@ -85,7 +87,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Im Buch:** Jonnas Haare sind zu einem dicken Zopf geflochten. Sie ist vorsichtig und überlegt lange. Sie möchte wissen, was ihr Opa am See gesucht hat. Ihrem Bruder vertraut sie nur halb.
+              **Im Buch:** Ihrem Bruder vertraut Jonna nur halb. Sie möchte wissen, was ihr Opa am See gesucht hat, doch sie ist vorsichtig und überlegt lange. Ihre Haare sind zu einem dicken Zopf geflochten.
 
               **Im Film:** Jonna trägt eine gelbe Regenjacke. Sie ist mutig und rudert trotz Gewitter. Sie will die Briefe allein lesen. Ihren Bruder lässt sie zu Hause.
       - type: vue-component

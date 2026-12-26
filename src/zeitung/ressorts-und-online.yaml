@@ -10,7 +10,7 @@ blocks:
   - type: text
     text: |
       Die Titelseite zeigt das Wichtigste, der Rest der Zeitung braucht eine Ordnung. Sonst findet niemand, was er sucht,
-      etwa das Ergebnis vom Spiel. Wenn du weißt, wie Redaktionen sortieren, findest du Texte schneller und merkst, dass
+      etwa das Ergebnis vom Spiel. Und online kann sich ein Text sogar noch ändern. Wenn du weißt, wie Redaktionen sortieren, findest du Texte schneller und merkst, dass
       auch die Einordnung eine Entscheidung ist.
   - type: section
     id: ressorts
@@ -27,7 +27,7 @@ blocks:
           - text: "Weil es bei Zeitungen egal ist, wo eine Meldung steht."
             correct: false
             info: "Egal ist es nicht: Die Leser suchen Texte nach Ressorts."
-          - text: "Weil sie nach Verschiedenem fragen: Worum geht es, wer entscheidet, wo passiert es?"
+          - text: "Weil sie nach Verschiedenem fragen: Thema, Entscheider oder Ort."
             correct: true
             info: "Die Halle hat mit Sport zu tun, der Stadtrat entscheidet, und es passiert am Ort."
           - text: "Weil eine Meldung über Geld zu jedem Ressort passen kann."
@@ -87,28 +87,6 @@ blocks:
     blocks:
       - type: text
         text: "Gedruckt steht alles an seinem festen Platz. Online kann die Redaktion einen Text noch ändern, wenn sie mehr weiß, und das hat Folgen dafür, wie du ihn liest."
-      - type: table
-        caption: Wie unterscheiden sich gedruckte und Online-Zeitung?
-        header: [Vergleich, gedruckt, online]
-        rows:
-          - [Erscheinen, an festen Tagen, "jederzeit, oft mehrmals am Tag"]
-          - [Ändern, nach dem Druck nicht mehr, Texte werden aktualisiert]
-          - [Ordnung, Seiten und Ressorts, "Menü, Startseite und Suche"]
-          - [Zusätze, Fotos, "Links, Videos, Kommentare"]
-      - type: single-choice
-        id: fehler-online
-        text: "In einem Online-Artikel steht plötzlich eine neue Zahl. Unten: „aktualisiert um 14 Uhr“. Was bedeutet das?"
-        options:
-          - text: "Die gedruckte Ausgabe ist heute ein zweites Mal erschienen."
-            correct: false
-            info: "Gedrucktes ändert sich nicht mehr, und davon steht da nichts."
-          - text: "Jemand hat den Text heimlich und ohne Hinweis geändert."
-            correct: false
-            info: "Der Hinweis „aktualisiert“ macht die Änderung gerade sichtbar."
-          - text: "Die Redaktion hat den Text geändert und zeigt das offen an."
-            correct: true
-            info: "Online kann man ändern. Der Hinweis macht es sichtbar."
-        explanation: "Online-Texte können nachträglich geändert werden. Seriöse Redaktionen weisen darauf hin."
       - type: single-choice
         id: breaking
         text:
@@ -125,6 +103,28 @@ blocks:
             correct: false
             info: Dann stünden dort auch drei Verletzte.
         explanation: "Online ist schneller, gedruckt ist später und abgeschlossen."
+      - type: table
+        caption: Wie unterscheiden sich gedruckte und Online-Zeitung?
+        header: [Vergleich, gedruckt, online]
+        rows:
+          - [Erscheinen, an festen Tagen, "jederzeit, oft mehrmals am Tag"]
+          - [Ändern, nach dem Druck nicht mehr, Texte werden aktualisiert]
+          - [Ordnung, Seiten und Ressorts, "Menü, Startseite und Suche"]
+          - [Zusätze, Fotos, "Links, Videos, Kommentare der Leser"]
+      - type: single-choice
+        id: fehler-online
+        text: "In einem Online-Artikel steht plötzlich eine neue Zahl. Unten: „aktualisiert um 14 Uhr“. Was bedeutet das?"
+        options:
+          - text: "Die gedruckte Ausgabe ist heute ein zweites Mal erschienen."
+            correct: false
+            info: "Gedrucktes ändert sich nicht mehr, und davon steht da nichts."
+          - text: "Jemand hat den Text heimlich und ohne Hinweis geändert."
+            correct: false
+            info: "Der Hinweis „aktualisiert“ macht die Änderung gerade sichtbar."
+          - text: "Die Redaktion hat den Text geändert und zeigt das offen an."
+            correct: true
+            info: "Online kann man ändern. Der Hinweis macht es sichtbar."
+        explanation: "Online-Texte können nachträglich geändert werden. Seriöse Redaktionen weisen darauf hin."
   - type: section
     id: selbst
     title: Deine Titelseite
@@ -134,11 +134,11 @@ blocks:
         task: |
           Die Chefredakteurin vom „Pausenfunk“ schreibt dir: „Am Montag erscheint die neue Ausgabe. Wir haben vier
           Meldungen (alle ausgedacht). Sag mir, welche der Aufmacher wird, und schreib Dachzeile, Schlagzeile und Vorspann.
-          Sag auch, in welches Ressort die anderen drei kommen und warum.“
+          Sag auch, was mit den anderen drei Meldungen geschieht (in welches Ressort oder ob wir sie weglassen) und warum.“
 
           1. Ab Montag ist die Bushaltestelle vor der Schule wegen Bauarbeiten geschlossen. Die Ersatzhaltestelle ist am
              Rathaus.
-          2. Die 8b hat beim Fußballturnier in Ebersbach den ersten Platz gemacht.
+          2. Die Fußball-AG hat beim Fußballturnier in Ebersbach den ersten Platz gemacht.
           3. Die Theater-AG zeigt am 12. März in der Aula ein neues Stück.
           4. Unter einem Tisch in Raum 14 klebt ein alter Kaugummi.
         points:
@@ -151,7 +151,8 @@ blocks:
           - text: "Den Kaugummi habe ich weggelassen oder ganz klein gesetzt: Er betrifft fast niemanden."
             source: /zeitung/titelseite/#regel
         solution: |
-          Aufmacher: Meldung 1. Dachzeile: „Bauarbeiten vor der Schule“. Schlagzeile: „Haltestelle zieht um“. Vorspann:
+          Aufmacher ist Meldung 1: Sie ist neu, betrifft alle, die mit dem Bus kommen, und sie müssen ab Montag woanders
+          einsteigen. Dachzeile: „Bauarbeiten vor der Schule“. Schlagzeile: „Haltestelle zieht um“. Vorspann:
           „Ab Montag halten die Busse nicht mehr vor der Schule. Wegen der Bauarbeiten steigt ihr am Rathaus ein und aus.“
 
           Das Turnier kommt zu Sport, das Stück zu Kultur (es passt auch zu Lokales, weil es in unserer Aula ist). Den
